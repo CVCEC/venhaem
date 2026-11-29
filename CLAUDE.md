@@ -70,5 +70,6 @@ HTML/CSS/JS thuần; dữ liệu bài trong const BAI_HOC đầu script; chạm/
 - Sau khi đẩy lên, liệt kê link để tôi kiểm tra trên iPad.
 - Khi chép CLAUDE.md vào một kho đã có CLAUDE.md, giữ lại các dòng NGOẠI LỆ RIÊNG của kho đó.
 
-## Riêng kho này (venhaem.cvcec.org – Về Nhà Em)
+## Riêng kho này (venhaem.cvcec.org – Ẩm thực Việt, trước là Về Nhà Em)
+- Từ 29-11-2026 (CVCEC): góc "Ẩm thực Việt – Học tiếng Việt qua món ăn" thuộc Làng học tập Trâu Con, KHÔNG thuộc Lộ trình 15+. Chương trình chuyến đi về Việt Nam tạm ẩn trong index.html (section hidden data-tam-an="chuyen-di-ve-viet-nam", phần mở đầu cũ trong <template data-tam-an="hero-chuyen-di">); không xoá. Liên hệ trên trang dùng contact@cvcec.org.
 - Song ngữ (29-11-2026): trang vốn tiếng Anh kèm nhãn tiếng Việt. Khi người học chọn English (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"; script nhỏ đặt html[data-vne-nn]), các nhãn chỉ có tiếng Việt đổi sang tiếng Anh qua cặp .vne-vi/.vne-en (Món N → Dish N, thẻ trò chơi, nhãn đôi trong Vào Bếp, dải điều khoản). Tên món, từ, các bước tiếng Việt, lời Trâu Con trong bong bóng và nhãn tiếng Việt đã gắn lang="vi" ở trang chủ giữ nguyên. Giữ chế độ chỉ xem và ghi chú điều khoản.
