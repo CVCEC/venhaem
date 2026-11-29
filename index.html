@@ -239,6 +239,8 @@ dialog#dish-dlg::backdrop{background:rgba(35,36,38,.55)}
 .press-list .date{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .press-list .hl{font-size:16px;font-weight:600;line-height:1.35;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .press-list .hl:hover{text-decoration-color:var(--wood)}
+/* Vùng chạm ≥ 44px cho link chữ (nguồn báo, email): đệm dọc nở vùng chạm mà không đổi dòng */
+.press-list .hl,.terms-strip a,a[href^="mailto:"]{padding-block:14px}
 @media (max-width:860px){.press-list{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.press-list{grid-template-columns:1fr}.school-top{grid-template-columns:110px 1fr}}
 
