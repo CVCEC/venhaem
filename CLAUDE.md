@@ -69,3 +69,6 @@ HTML/CSS/JS thuần; dữ liệu bài trong const BAI_HOC đầu script; chạm/
 - Làm từng trang một; không sửa nội dung bài học khi không được yêu cầu.
 - Sau khi đẩy lên, liệt kê link để tôi kiểm tra trên iPad.
 - Khi chép CLAUDE.md vào một kho đã có CLAUDE.md, giữ lại các dòng NGOẠI LỆ RIÊNG của kho đó.
+
+## Riêng kho này (venhaem.cvcec.org – Về Nhà Em)
+- Song ngữ (29-11-2026): trang vốn tiếng Anh kèm nhãn tiếng Việt. Khi người học chọn English (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"; script nhỏ đặt html[data-vne-nn]), các nhãn chỉ có tiếng Việt đổi sang tiếng Anh qua cặp .vne-vi/.vne-en (Món N → Dish N, thẻ trò chơi, nhãn đôi trong Vào Bếp, dải điều khoản). Tên món, từ, các bước tiếng Việt, lời Trâu Con trong bong bóng và nhãn tiếng Việt đã gắn lang="vi" ở trang chủ giữ nguyên. Giữ chế độ chỉ xem và ghi chú điều khoản.

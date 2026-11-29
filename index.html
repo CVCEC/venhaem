@@ -314,7 +314,25 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 .terms-box hr{border:0;border-top:1px solid var(--line);margin:12px 0}
 .print-only{display:none}
 @media print{body>*:not(.print-only){display:none !important}.print-only{display:block !important;padding:40px;font:18px/1.6 system-ui,sans-serif;text-align:center;color:#000}}
-</style>
+
+/* Song ngữ: nhãn đổi theo ngôn ngữ người học chọn */
+html[data-vne-nn="en"] .vne-vi{display:none !important}
+html:not([data-vne-nn="en"]) .vne-en{display:none !important}</style>
+<script>
+/* Song ngữ (29-11-2026): trang vốn song ngữ (tiếng Anh kèm nhãn tiếng Việt). Khi người học chọn English
+   (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi, dải điều khoản)
+   đổi sang tiếng Anh qua cặp .vne-vi/.vne-en. Trang chạy trước bộ mẫu (defer) nên lúc đầu đọc khoá
+   "ttv-ngon-ngu" của bộ mẫu (chỉ đọc). Tên món, từ, câu tiếng Việt giữ nguyên. */
+(function(){
+  function nn(){if(window.TTV&&TTV.ngonNgu)return TTV.ngonNgu()==='en'?'en':'vi';try{return localStorage.getItem('ttv-ngon-ngu')==='en'?'en':'vi'}catch(e){return 'vi'}}
+  function gan(){document.documentElement.setAttribute('data-vne-nn',nn())}
+  gan();
+  document.addEventListener('ttv-ngon-ngu',gan);
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(gan,0)});
+  window.addEventListener('load',gan);
+  window.VNE_NN=nn;
+})();
+</script>
 
 <div class="wrap">
 <header class="top">
@@ -326,7 +344,7 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
     <a class="btn btn-primary" href="#register">Register</a>
   </nav>
 </header>
-<p class="terms-strip" role="note"><span lang="vi"><b>Chỉ để xem</b> · phi lợi nhuận · không dùng vào mục đích thương mại, không sao chép, tải xuống khi chưa được CVCEC đồng ý · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span><a href="#terms">Điều khoản · Terms of use ↓</a></p>
+<p class="terms-strip" role="note"><span class="vne-vi" lang="vi"><b>Chỉ để xem</b> · phi lợi nhuận · không dùng vào mục đích thương mại, không sao chép, tải xuống khi chưa được CVCEC đồng ý · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span><span class="vne-en" lang="en"><b>View only</b> · non-profit · no commercial use, no copying or downloading without CVCEC’s permission · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span><a href="#terms"><span class="vne-vi" lang="vi">Điều khoản · </span>Terms of use ↓</a></p>
 
 <main id="top">
 <section class="hero ttv-canh" aria-labelledby="h-title">
@@ -530,35 +548,35 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
       <ol class="dishes" aria-label="Eight dishes">
         <li><button class="dish" type="button" data-dish="0" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/nem.jpg" width="800" height="600" loading="lazy" alt="Nem rán: crispy fried spring rolls, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 1 · Hà Nội</span><span class="dvi" lang="vi">Nem rán</span><span class="den">Crispy fried spring rolls</span><span class="ptag p-pork">Pork</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 1 · Hà Nội</span><span class="dvi" lang="vi">Nem rán</span><span class="den">Crispy fried spring rolls</span><span class="ptag p-pork">Pork</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="1" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/bunmoc.jpg" width="800" height="600" loading="lazy" alt="Bún mọc: pork-ball noodle soup, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 2 · Hà Nội</span><span class="dvi" lang="vi">Bún mọc</span><span class="den">Pork-ball noodle soup</span><span class="ptag p-pork">Pork</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 2 · Hà Nội</span><span class="dvi" lang="vi">Bún mọc</span><span class="den">Pork-ball noodle soup</span><span class="ptag p-pork">Pork</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="2" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/phoga.jpg" width="800" height="600" loading="lazy" alt="Phở gà: chicken pho, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 3 · Hà Nội</span><span class="dvi" lang="vi">Phở gà</span><span class="den">Chicken pho</span><span class="ptag p-chicken">Chicken</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 3 · Hà Nội</span><span class="dvi" lang="vi">Phở gà</span><span class="den">Chicken pho</span><span class="ptag p-chicken">Chicken</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="3" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/comga.jpg" width="800" height="600" loading="lazy" alt="Cơm gà Hội An: Hội An chicken rice, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 4 · Hội An</span><span class="dvi" lang="vi">Cơm gà Hội An</span><span class="den">Hội An chicken rice</span><span class="ptag p-chicken">Chicken</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 4 · Hội An</span><span class="dvi" lang="vi">Cơm gà Hội An</span><span class="den">Hội An chicken rice</span><span class="ptag p-chicken">Chicken</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="4" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/phocuon.jpg" width="800" height="600" loading="lazy" alt="Phở cuốn: beef pho rolls, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 5 · Hà Nội</span><span class="dvi" lang="vi">Phở cuốn</span><span class="den">Beef pho rolls</span><span class="ptag p-beef">Beef</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 5 · Hà Nội</span><span class="dvi" lang="vi">Phở cuốn</span><span class="den">Beef pho rolls</span><span class="ptag p-beef">Beef</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="5" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/bolalot.jpg" width="800" height="600" loading="lazy" alt="Bò lá lốt: beef in betel leaves, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 6 · Cả nước</span><span class="dvi" lang="vi">Bò lá lốt</span><span class="den">Beef in betel leaves</span><span class="ptag p-beef">Beef</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 6 · <span class="vne-vi" lang="vi">Cả nước</span><span class="vne-en" lang="en">Nationwide</span></span><span class="dvi" lang="vi">Bò lá lốt</span><span class="den">Beef in betel leaves</span><span class="ptag p-beef">Beef</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="6" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/comchay.jpg" width="800" height="600" loading="lazy" alt="Mâm cơm chay: a vegetarian family meal, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 7 · Hà Nội</span><span class="dvi" lang="vi">Mâm cơm chay</span><span class="den">A vegetarian family meal</span><span class="ptag p-vegetarian">Vegetarian</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 7 · Hà Nội</span><span class="dvi" lang="vi">Mâm cơm chay</span><span class="den">A vegetarian family meal</span><span class="ptag p-vegetarian">Vegetarian</span></span>
         </button></li>
         <li><button class="dish" type="button" data-dish="7" aria-haspopup="dialog">
           <span class="thumb"><img src="img/dish/xeochay.jpg" width="800" height="600" loading="lazy" alt="Bánh xèo chay: vegetarian sizzling crêpes, as typically served"></span>
-          <span class="dish-meta"><span class="num">Món 8 · Miền Trung</span><span class="dvi" lang="vi">Bánh xèo chay</span><span class="den">Vegetarian sizzling crêpes</span><span class="ptag p-vegetarian">Vegetarian</span></span>
+          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 8 · <span class="vne-vi" lang="vi">Miền Trung</span><span class="vne-en" lang="en">Central Vietnam</span></span><span class="dvi" lang="vi">Bánh xèo chay</span><span class="den">Vegetarian sizzling crêpes</span><span class="ptag p-vegetarian">Vegetarian</span></span>
         </button></li>
       </ol>
       <p class="photo-note">Dish photos show how each dish is typically served.</p>
@@ -757,8 +775,8 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
   function el(id){return document.getElementById(id)}
   function openDish(i,btn){
     var d=DISHES[i];
-    el('dlg-num').textContent='Món '+(i+1);
-    el('dlg-title').textContent=d.vi; el('dlg-en').textContent=d.en; el('dlg-region').textContent=d.region; el('dlg-protein').textContent=d.protein;
+    el('dlg-num').innerHTML='<span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> '+(i+1);
+    el('dlg-title').textContent=d.vi; el('dlg-en').textContent=d.en; var RG={'Cả nước':'Nationwide','Miền Trung':'Central Vietnam'};el('dlg-region').innerHTML=RG[d.region]?'<span class="vne-vi" lang="vi">'+d.region+'</span><span class="vne-en" lang="en">'+RG[d.region]+'</span>':d.region; el('dlg-protein').textContent=d.protein;
     el('dlg-blurb').textContent=d.blurb; el('dlg-team').textContent=d.team;
     var im=btn.querySelector('img'); var ph=el('dlg-photo'); ph.src=im.getAttribute('src'); ph.alt=im.alt;
     var ul=el('dlg-words'); ul.innerHTML='';
