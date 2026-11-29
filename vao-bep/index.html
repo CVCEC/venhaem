@@ -61,6 +61,10 @@ header.top{display:flex;justify-content:flex-end;align-items:center;gap:16px;pad
 .seg button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 
 /* tap-to-hear */
+/* Vùng chạm ≥ 44px: ô đánh dấu bọc trong nhãn viên thuốc; link chữ nở vùng chạm bằng đệm dọc (không đổi dòng) */
+.chk{display:inline-flex;width:fit-content;max-width:100%;gap:10px;align-items:center;min-height:44px;min-width:44px;padding:0 14px 0 10px;margin:2px 0 6px;border-radius:999px;font-size:14.5px;cursor:pointer;touch-action:manipulation}
+.chk input{width:24px;height:24px;margin:0;flex:none;cursor:pointer}
+.terms-strip a,a[href^="mailto:"]{padding-block:14px}
 [data-say]{cursor:pointer;border-radius:6px;transition:background .15s ease}
 [data-say]:hover{background:color-mix(in srgb,var(--straw) 22%,transparent)}
 [data-say].speaking{background:color-mix(in srgb,var(--straw) 40%,transparent)}
@@ -638,7 +642,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <div class="bye">
         <img class="trau" src="img/trau-con.png" width="609" height="720" alt="Trâu Con waving goodbye.">
         <div>
-          <div class="bubble"><b lang="vi" data-say="Giỏi lắm! Hẹn gặp các bạn ở món tiếp theo nhé!">Giỏi lắm! Hẹn gặp các bạn ở món tiếp theo nhé!</b><span>Well done! See you at the next dish.</span></div>
+          <div class="bubble" id="bye-say" aria-live="polite">${byeSay(d)}</div>
           <p><a class="btn btn-primary" href="#${next.id}">Next: ${esc(next.vi)} →</a></p>
         </div>
       </div>
@@ -660,8 +664,15 @@ if (typeof module!=='undefined') module.exports={splitTone};
     Object.entries(tabs).forEach(([k,id])=>document.getElementById(id).onclick=()=>{stop();show(k)});
     refreshStars(d); show('order');
   }
+  /* Lời Trâu Con cuối món: chỉ khen khi món đã có sao; 0 sao thì động viên thử lại */
+  function byeSay(d){
+    return dishStars(d.id)>0
+      ? '<b lang="vi" data-say="Giỏi lắm! Hẹn gặp các bạn ở món tiếp theo nhé!">Giỏi lắm! Hẹn gặp các bạn ở món tiếp theo nhé!</b><span>Well done! See you at the next dish.</span>'
+      : '<b lang="vi" data-say="Mình thử lại nhé!">Mình thử lại nhé!</b><span>Let’s try again!</span>';
+  }
   function refreshStars(d){
     const s=STARS[d.id]||{};
+    const bye=document.getElementById('bye-say'); if(bye) bye.innerHTML=byeSay(d);
     document.querySelectorAll('[data-st]').forEach(el=>{const n=s[el.dataset.st]||0;el.textContent=n?('★'.repeat(n)):''});
     const t=document.getElementById('total'); if(t) t.textContent='Your stars for this dish: '+dishStars(d.id)+' of 9';
   }
@@ -682,7 +693,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
     const draw=(msg)=>{
       el.innerHTML=`<h3><span class="vne-vi" lang="vi">Xếp thứ tự · </span>Put the steps in order</h3>
         <p class="muted">Tap the steps in the order you cook them. Tap a step in your list to send it back.</p>
-        <label style="display:flex;gap:8px;align-items:center;font-size:14.5px;min-height:44px;cursor:pointer"><input type="checkbox" id="hint" style="width:22px;height:22px;margin:0" ${hints?'checked':''}> Show English hints</label>
+        <label class="chk"><input type="checkbox" id="hint" ${hints?'checked':''}> Show English hints</label>
         <div class="cols">
           <div><span class="lbl">Steps to place</span><ul class="pick${d.photos?' with-ph':''}">${pool.map(i=>`<li><button type="button" data-p="${i}">${d.photos?`<img class="gth" src="${d.photos[i]}" width="800" height="600" alt="">`:''}<span class="txt"><span class="vi" lang="vi">${esc(d.steps[i][0])}</span>${hints?`<span class="en">${esc(d.steps[i][1])}</span>`:''}</span></button></li>`).join('')||'<li class="muted" style="font-size:14px">All steps placed.</li>'}</ul></div>
           <div><span class="lbl">Your order</span><ol class="slots">${d.steps.map((s,k)=>picked[k]!==undefined?`<li><button type="button" data-q="${k}" class="${d.photos?'with-ph ':''}${locked.has(k)?'right':(wrongSet.has(k)?'wrong':'')}">${d.photos?`<img class="gth" src="${d.photos[picked[k]]}" width="800" height="600" alt="">`:''}<span class="vi" lang="vi">${esc(d.steps[picked[k]][0])}</span></button></li>`:`<li class="empty">Step ${k+1}</li>`).join('')}</ol></div>
@@ -704,7 +715,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
           ghiKetQua(d,'order',dungLan1,d.steps.length,n,batDau);
           draw({html:`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Well done!</span> <small>Correct, in ${attempts} ${attempts===1?'try':'tries'}.</small></div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div>`});
         } else {
-          draw({html:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Not yet.</span> <small>Try again: ${d.steps.length-wrong.size} of ${d.steps.length} are in the right place (green). Tap the red ones to move them.</small></div>`});
+          draw({html:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again!</span> <small>${d.steps.length-wrong.size} of ${d.steps.length} are in the right place (green). Tap the red ones to move them.</small></div>`});
         }
       };
     };
@@ -734,7 +745,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       el.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
         if(answered) return; answered=true;
         const ok=+b.dataset.o===t; if(ok) score++;
-        const f=ok?`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Well done!</span> <small>“${esc(d.words[t][0])}” means ${esc(d.words[t][1])}.</small></div>`:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Not yet.</span> <small>It was “${esc(d.words[t][0])}”, ${esc(d.words[t][1])}.</small></div>`;
+        const f=ok?`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Well done!</span> <small>“${esc(d.words[t][0])}” means ${esc(d.words[t][1])}.</small></div>`:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again!</span> <small>It was “${esc(d.words[t][0])}”, ${esc(d.words[t][1])}.</small></div>`;
         const pickedIdx=+b.dataset.o; draw(f);
         el.querySelectorAll('[data-o]').forEach(x=>{const i=+x.dataset.o;if(i===t)x.classList.add('right');else if(i===pickedIdx)x.classList.add('wrong')});
       });
