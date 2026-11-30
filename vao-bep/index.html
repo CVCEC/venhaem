@@ -84,13 +84,6 @@ header.top{display:flex;justify-content:flex-end;align-items:center;gap:16px;pad
 /* màn chào: nền trời – mây – ruộng của bộ mẫu */
 .hello.ttv-canh{border-radius:calc(var(--r) + 6px);padding:clamp(20px,4vw,40px) clamp(14px,4vw,40px) clamp(100px,13vw,140px);margin-top:4px}
 
-.howto{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:h}
-.howto li{background:var(--card);border-radius:var(--r-sm);padding:16px;display:flex;flex-direction:column;gap:4px;min-width:0;counter-increment:h}
-.howto li::before{content:counter(h);font-family:var(--f-display);font-weight:800;font-size:15px;width:28px;height:28px;border-radius:50%;background:var(--straw);color:var(--btn-ink);display:grid;place-items:center;margin-bottom:4px}
-.howto b{font-weight:600}
-.howto span{font-size:15px;color:var(--ink-soft)}
-@media (max-width:820px){.howto{grid-template-columns:1fr 1fr}}
-@media (max-width:440px){.howto{grid-template-columns:1fr}}
 
 .grid{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .grid li{min-width:0}
@@ -259,7 +252,9 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 
 /* Song ngữ: nhãn đổi theo ngôn ngữ người học chọn */
 html[data-vne-nn="en"] .vne-vi{display:none !important}
-html:not([data-vne-nn="en"]) .vne-en{display:none !important}</style>
+html:not([data-vne-nn="en"]) .vne-en{display:none !important}
+.so-tay-dong{margin:12px 0 0}
+.so-tay-dong a{text-decoration:none}</style>
 <script>
 /* Song ngữ (29-11-2026): trang vốn song ngữ (tiếng Anh kèm nhãn tiếng Việt). Khi người học chọn English
    (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi, dải điều khoản)
@@ -527,18 +522,8 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <div>
         <div class="bubble"><b lang="vi" data-say="Các bạn ơi, vào bếp cùng mình nhé!">Các bạn ơi, vào bếp cùng mình nhé!</b><span>Hi everyone, come into the kitchen with me!</span></div>
         <h1 id="h1" lang="vi">${say('Vào Bếp Nhà Em')}</h1>
-        <p class="lede">Cook, listen and speak your way through eight Vietnamese home dishes. Every lesson is explained in English, with Vietnamese steps you can hear, read and say.</p>
+        <p class="so-tay-dong"><a class="ttv-nut-phu ttv-nut-nho" href="https://vietclass.cvcec.org/guide-book/#goc-venhaem" data-ttv-so-tay="venhaem"><span class="vne-vi" lang="vi">Sổ tay hướng dẫn</span><span class="vne-en" lang="en">Guide book</span></a></p>
       </div>
-    </section>
-    <section aria-labelledby="how-h">
-      <p class="eyebrow">Each lesson</p>
-      <h2 id="how-h">Listen, learn, cook, play</h2>
-      <ol class="howto">
-        <li><b>Listen</b><span>Hear how to make the dish in English, then the steps read aloud in Vietnamese.</span></li>
-        <li><b>Learn the words</b><span>Key ingredients and verbs. Tap each word to hear it.</span></li>
-        <li><b>Follow the steps</b><span>Short Vietnamese steps you can hear, with a plain English line.</span></li>
-        <li><b>Play</b><span>Three games: put the steps in order, listen and choose, say it aloud. Up to 9 stars per dish.</span></li>
-      </ol>
     </section>
     <section aria-labelledby="dish-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Tám món · </span>Eight dishes</p>
