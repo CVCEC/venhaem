@@ -32,6 +32,7 @@ window.AM_AI = {
 "Luộc gà với gừng và hành nướng.": "a0ce04f96d59",
 "Lọc nước dùng và nêm nước mắm.": "796ffe8510fc",
 "Mâm cơm chay": "5d506cdb09ff",
+"Mình thử lại nhé!": "2721419c6e61",
 "Nem rán": "f1c8fe79d252",
 "Ngâm miến và mộc nhĩ cho mềm.": "c8e9d82df4c8",
 "Ninh xương lợn để lấy nước dùng trong.": "d04650c9f7c1",
