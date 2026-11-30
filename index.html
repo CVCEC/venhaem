@@ -319,7 +319,9 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 
 /* Song ngữ: nhãn đổi theo ngôn ngữ người học chọn */
 html[data-vne-nn="en"] .vne-vi{display:none !important}
-html:not([data-vne-nn="en"]) .vne-en{display:none !important}</style>
+html:not([data-vne-nn="en"]) .vne-en{display:none !important}
+.so-tay-dong{margin:14px 0 0}
+.so-tay-dong a{text-decoration:none}</style>
 <script>
 /* Song ngữ (29-11-2026): trang vốn song ngữ (tiếng Anh kèm nhãn tiếng Việt). Khi người học chọn English
    (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi, dải điều khoản)
@@ -354,11 +356,12 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}</style>
     <p class="eyebrow"><span class="vne-vi" lang="vi">Làng học tập Trâu Con · Góc Ẩm thực</span><span class="vne-en" lang="en">Trâu Con's Learning Village · Food corner</span></p>
     <h1 id="h-title"><span class="vne-vi" lang="vi">Ẩm thực Việt</span><span class="vne-en" lang="en">Vietnamese Food</span></h1>
     <p class="translation"><span class="vne-vi" lang="vi">Học tiếng Việt qua món ăn</span><span class="vne-en" lang="en">Learn Vietnamese through food</span></p>
-    <p class="lede"><span class="vne-vi" lang="vi">Cùng Trâu Con nghe tên món, học từ, rồi vào bếp nấu từng bước. Tám món ngon từ khắp Việt Nam đang chờ các bạn!</span><span class="vne-en" lang="en">Hear each dish's name, learn its words, then cook step by step with Trâu Con. Eight tasty dishes from all over Vietnam are waiting for you!</span></p>
     <div class="cta-row">
       <a class="btn btn-primary" href="vao-bep/"><span class="vne-vi" lang="vi">Vào bếp</span><span class="vne-en" lang="en">Start cooking</span></a>
       <a class="btn btn-ghost" href="#mon"><span class="vne-vi" lang="vi">Chọn món</span><span class="vne-en" lang="en">Choose a dish</span></a>
     </div>
+    <!-- 30-11-2026 (CVCEC): phần giới thiệu, hướng dẫn chuyển sang Sổ tay hướng dẫn của cổng -->
+    <p class="so-tay-dong"><a class="ttv-nut-phu ttv-nut-nho" href="https://vietclass.cvcec.org/guide-book/#goc-venhaem" data-ttv-so-tay="venhaem"><span class="vne-vi" lang="vi">Sổ tay hướng dẫn</span><span class="vne-en" lang="en">Guide book</span></a></p>
   </div>
   <figure>
     <img src="https://mau.cvcec.org/assets/trau-cheer.png" width="318" height="384" alt="" style="max-height:320px;width:auto;margin:0 auto;display:block;object-fit:contain">
