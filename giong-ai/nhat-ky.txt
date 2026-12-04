@@ -34,3 +34,10 @@
 1.00  Nướng lại bánh mì cho giòn.  |  Nướng lại bánh mì cho giòn
 1.00  Ăn canh chua với cơm nóng.  |  ăn canh chua với cơm nóng
 1.00  Thêm đồ chua, rau mùi và ớt.  |  thêm đồ chua, rau mùi và ớt.
+Lô 12 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
+0.78  Rắc lạc rang, bẻ bánh tráng mè vào bát.  |  Rắc lạc gian, bẻ bánh tráng me vào bát.
+0.00  me  |  MÊ
+0.90  Đun lõi bắp với lá dứa để lấy nước ngọt.  |  Đun loại bắp với lá dứa để lấy nước ngọt.
+0.50  Cơm tấm  |  Cơm tẩm
+0.71  Bổ quả gấc, lấy phần thịt đỏ.  |  Bù quả gớt Lấy phần thịt đỏ
+1.00  Đun nước cốt dừa với một chút muối.  |  đun nước cốt dừa với một chút muối.
