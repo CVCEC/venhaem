@@ -1,128 +1,251 @@
 ma	giong	chu	bai
+00f7c8aa1e38	Kore	sa tế	vao-bep/bun-bo-hue
+01b64e5a2253	Kore	dừa nạo	vao-bep/xoi-gac
 02bcfd3654f7	Kore	Phở gà	vao-bep/pho-ga
-048349611ffd	Kore	rau thơm	vao-bep/pho-cuon
+0324171c2d00	Kore	bánh tráng	vao-bep/goi-cuon
+048349611ffd	Kore	rau thơm	vao-bep/bun-bo-hue,vao-bep/goi-cuon,vao-bep/pho-cuon
+057154d437a3	Kore	Rán trứng ốp la.	vao-bep/com-tam
+05c1a2de9dbd	Kore	sườn nướng	vao-bep/com-tam
+068990ef7b51	Kore	Canh chua cá	vao-bep/canh-chua
+0699fd3fa128	Kore	Xếp thịt bò, chan nước dùng, thêm sa tế và rau.	vao-bep/bun-bo-hue
+06cdb0bad265	Kore	Đun sôi nước me với dứa và cà chua.	vao-bep/canh-chua
 0729e02bca5a	Kore	Đặt nhân lên bánh đa nem rồi cuốn chặt tay.	vao-bep/nem
-0a9168fe2985	Kore	bánh phở	vao-bep/pho-cuon,vao-bep/pho-ga
+07cc05f5fdcb	Kore	Chấm gỏi cuốn với tương đen và lạc rang.	vao-bep/goi-cuon
+08afc4673740	Kore	Xào gà cho săn rồi thêm một ít nước.	vao-bep/mi-quang
+08dcca331ee9	Kore	bánh tráng mè	vao-bep/mi-quang
+09b3b01d5a8d	Kore	Cách làm Bún chả.	vao-bep/bun-cha
+0a9168fe2985	Kore	bánh phở	vao-bep/pho-bo,vao-bep/pho-cuon,vao-bep/pho-ga
+0b0a88b54149	Kore	Trần bún qua nước sôi rồi cho vào bát.	vao-bep/bun-bo-hue
 0ba0064e75b3	Kore	Cách làm Phở gà.	vao-bep/pho-ga
+0beea46e9ef9	Kore	Thả cá vào nấu đến khi chín.	vao-bep/canh-chua
+0c79749a7953	Kore	thịt ba chỉ	vao-bep/bun-cha,vao-bep/goi-cuon
 0cc31536f5c3	Kore	Xé gà, bóp với hành tây và rau răm.	vao-bep/com-ga
-0e19be8fad24	Kore	Cuốn chặt tay để nhân không bị rơi ra.	vao-bep/pho-cuon
+0ded7f08cb96	Kore	chõ	vao-bep/xoi-gac
+0e19be8fad24	Kore	Cuốn chặt tay để nhân không bị rơi ra.	vao-bep/goi-cuon,vao-bep/pho-cuon
+0e53b6df8563	Kore	Ướp thịt ba chỉ và thịt xay với hành khô, nước mắm.	vao-bep/bun-cha
 0ef17dc6f1f7	Kore	Nêm nước mắm và hạt tiêu cho vừa ăn.	vao-bep/bun-moc
+0ef76cbdc14b	Kore	Thêm đậu bắp và giá, nêm nước mắm và đường.	vao-bep/canh-chua
+1112d312925e	Kore	Cách làm Bánh mì.	vao-bep/banh-mi
 12419d2e7bf0	Kore	gạo	vao-bep/com-chay,vao-bep/com-ga
+13c67217a155	Kore	Vo gạo tấm rồi nấu cơm.	vao-bep/com-tam
 1426094a6f1d	Kore	lá lốt	vao-bep/bo-la-lot
+18112423eb0d	Kore	Luộc bắp bò cho chín rồi thái mỏng.	vao-bep/bun-bo-hue
+1a48058d698a	Kore	Bún chả	vao-bep/bun-cha
+1c1fabfeff08	Kore	dứa	vao-bep/canh-chua
+1eb81050dbb1	Kore	Rưới vài giọt xì dầu rồi ăn ngay.	vao-bep/banh-mi
+21926f8068db	Kore	Cách làm Phở bò.	vao-bep/pho-bo
+233fad930bca	Kore	Thêm đường, khuấy bột năng cho sánh.	vao-bep/che-bap
+23689a6ce3e9	Kore	Ướp sườn với sả, tỏi, nước mắm và đường.	vao-bep/com-tam
 24a0e5a2fa37	Kore	Xào gạo với mỡ gà và nghệ.	vao-bep/com-ga
-254a3bc4d7f5	Kore	đường	vao-bep/pho-cuon
+24c6bea2676a	Kore	nước chấm	vao-bep/bun-cha
+2507f0222c9b	Kore	mì	vao-bep/mi-quang
+254a3bc4d7f5	Kore	đường	vao-bep/che-bap,vao-bep/pho-cuon,vao-bep/xoi-gac
 25e2a00805f6	Kore	gà luộc	vao-bep/pho-ga
+25e76974e1ae	Kore	than hoa	vao-bep/bun-cha
 26eb8d256b52	Kore	Cuốn bánh với rau sống, chấm nước chấm chay.	vao-bep/banh-xeo-chay
 2721419c6e61	Kore	Mình thử lại nhé!	vao-bep/banh-xeo-chay,vao-bep/bo-la-lot,vao-bep/bun-moc,vao-bep/com-chay,vao-bep/com-ga,vao-bep/nem,vao-bep/pho-cuon,vao-bep/pho-ga
-296053eb112b	Kore	sả	vao-bep/bo-la-lot
+27c414600789	Kore	nồi	vao-bep/che-bap
+296053eb112b	Kore	sả	vao-bep/bo-la-lot,vao-bep/bun-bo-hue,vao-bep/com-tam
 29ac5b039ed8	Kore	Dọn mâm và mời mọi người ăn cơm.	vao-bep/com-chay
-2a59d9c59244	Kore	nghệ	vao-bep/com-ga
-2aecdb919f3e	Kore	xì dầu	vao-bep/com-chay
+2a59d9c59244	Kore	nghệ	vao-bep/com-ga,vao-bep/mi-quang
+2aecdb919f3e	Kore	xì dầu	vao-bep/banh-mi,vao-bep/com-chay
 2b6acc9ba214	Kore	Rửa sạch lá lốt rồi để ráo.	vao-bep/bo-la-lot
 2c7b9867becf	Kore	đổ	vao-bep/banh-xeo-chay
 2d3018303ffb	Kore	cuốn	vao-bep/bo-la-lot
 2fe819734109	Kore	Cách làm Bún mọc.	vao-bep/bun-moc
+316902e27db2	Kore	Bóc tôm, bổ đôi và thái mỏng thịt.	vao-bep/goi-cuon
 3203471c22d0	Kore	Đặt rau và thịt bò lên miếng bánh.	vao-bep/pho-cuon
+33547cd1d14b	Kore	đồ chua	vao-bep/banh-mi,vao-bep/com-tam
+339e269794b9	Kore	Nướng lại bánh mì cho giòn.	vao-bep/banh-mi
 33ce80814fd3	Kore	Xào nấm và đậu phụ cho thơm.	vao-bep/banh-xeo-chay
 3410360aa4a6	Kore	gà ta	vao-bep/com-ga
+34d5b8b75ad7	Kore	Ăn canh chua với cơm nóng.	vao-bep/canh-chua
 34f6f66580f7	Kore	rán	vao-bep/nem
 352b99156acd	Kore	Nấu canh rau củ với nấm.	vao-bep/com-chay
+3698cecb3fdd	Kore	Thêm đồ chua, rau mùi và ớt.	vao-bep/banh-mi
 36f33e8ee8f6	Kore	Rán đậu phụ cho vàng đều các mặt.	vao-bep/com-chay
+378bc8798987	Kore	Rắc lạc rang, bẻ bánh tráng mè vào bát.	vao-bep/mi-quang
 387077c67ba8	Kore	Các bạn ơi, vào bếp cùng mình nhé!	vao-bep/chung
+39104a2474e4	Kore	me	vao-bep/canh-chua
+39e00d5c6ba9	Kore	Đun lõi bắp với lá dứa để lấy nước ngọt.	vao-bep/che-bap
 3b9e23340306	Kore	Áp chảo đến khi lá thơm và bóng.	vao-bep/bo-la-lot
+3fa9b7644ac6	Kore	Cơm tấm	vao-bep/com-tam
 3ffdb53727c1	Kore	Xếp gà, hành lá, lá chanh lên bánh phở rồi chan nước dùng.	vao-bep/pho-ga
 43c6b6b1a83d	Kore	Trộn thịt với rau củ, miến và trứng.	vao-bep/nem
-44df69ebae0a	Kore	hành khô	vao-bep/bo-la-lot,vao-bep/nem,vao-bep/pho-ga
+44df69ebae0a	Kore	hành khô	vao-bep/bo-la-lot,vao-bep/mi-quang,vao-bep/nem,vao-bep/pho-bo,vao-bep/pho-ga
+4554058a0372	Kore	Bổ quả gấc, lấy phần thịt đỏ.	vao-bep/xoi-gac
+46424f996bbc	Kore	Đun nước cốt dừa với một chút muối.	vao-bep/che-bap
 467a0d1fdf70	Kore	Cách làm Nem rán.	vao-bep/nem
 46ef98b988d6	Kore	giò sống	vao-bep/bun-moc
+4708e1ec8863	Kore	pa tê	vao-bep/banh-mi
 47a44ffb23f8	Kore	Bày cơm, gà, dưa và tương ớt ra đĩa.	vao-bep/com-ga
 48ca6f5ab095	Kore	xương lợn	vao-bep/bun-moc
+49ac404a780a	Kore	Ướp thịt gà với nghệ, hành khô và nước mắm.	vao-bep/mi-quang
 4b7bf135e3ed	Kore	lá chanh	vao-bep/pho-ga
+4daf9dfcde24	Kore	tương đen	vao-bep/goi-cuon
 4e8a8668638f	Kore	Ăn nem với bún, rau sống và nước chấm.	vao-bep/nem
 4fd563bd13e3	Kore	Pha bột gạo với nước, bột nghệ và nước cốt dừa.	vao-bep/banh-xeo-chay
+52dd4aadb204	Kore	Phi hành lá với dầu làm mỡ hành.	vao-bep/com-tam
 534d865be901	Kore	Bước hai.	vao-bep/chung
 5525f8e688ef	Kore	tỏi	vao-bep/bo-la-lot,vao-bep/com-chay,vao-bep/pho-cuon
-5a4bb779a53e	Kore	giá	vao-bep/banh-xeo-chay
+57462619ff6e	Kore	Tắt bếp, rắc rau ngổ và tỏi phi.	vao-bep/canh-chua
+57cbbfcb9c5b	Kore	Chè bắp	vao-bep/che-bap
+58c963e9b020	Kore	Đồ xôi trong chõ khoảng ba mươi phút.	vao-bep/xoi-gac
+5a4bb779a53e	Kore	giá	vao-bep/banh-xeo-chay,vao-bep/canh-chua
+5aaba4a3fe50	Kore	Cách làm Gỏi cuốn.	vao-bep/goi-cuon
 5be1a8d980eb	Kore	ma	vao-bep/chung
 5d506cdb09ff	Kore	Mâm cơm chay	vao-bep/com-chay
+5e35aa4eee63	Kore	hoa chuối	vao-bep/bun-bo-hue
 5e8635734bf5	Kore	nấm	vao-bep/banh-xeo-chay,vao-bep/com-chay
+5e863c59564a	Kore	quế	vao-bep/pho-bo
+5f5126f5da5a	Kore	Phở bò	vao-bep/pho-bo
 617c421b2502	Kore	Trộn giò sống với mộc nhĩ và nấm hương.	vao-bep/bun-moc
 62172694a75e	Kore	Rắc lạc rang, ăn kèm bún và rau sống.	vao-bep/bo-la-lot
+62d0fe8753a5	Kore	Ninh xương bò với sả đập dập.	vao-bep/bun-bo-hue
 6393abf962b8	Kore	Đổ một muôi bột vào chảo cho kêu xèo xèo.	vao-bep/banh-xeo-chay
+6479e661f25a	Kore	gạo nếp	vao-bep/xoi-gac
 648bf47c727f	Kore	Cách làm Cơm gà Hội An.	vao-bep/com-ga
 6582143147bc	Kore	trứng	vao-bep/nem
+661043d02082	Kore	Bày cơm, sườn, trứng, dưa chuột rồi chan nước mắm.	vao-bep/com-tam
 6ac88fd85743	Kore	thịt bò xay	vao-bep/bo-la-lot
-6cd7c89aee89	Kore	bún	vao-bep/bo-la-lot,vao-bep/bun-moc
+6cc78a2ecc97	Kore	Cho hạt bắp vào nấu đến khi mềm.	vao-bep/che-bap
+6cd7c89aee89	Kore	bún	vao-bep/bo-la-lot,vao-bep/bun-bo-hue,vao-bep/bun-cha,vao-bep/bun-moc,vao-bep/goi-cuon
 6dcee06bf2ff	Kore	mã	vao-bep/chung
 6f9ab13f1883	Kore	Cách làm Bánh xèo chay.	vao-bep/banh-xeo-chay
-705afe76172a	Kore	thịt lợn xay	vao-bep/nem
+705afe76172a	Kore	thịt lợn xay	vao-bep/bun-cha,vao-bep/nem
 720233ac7bce	Kore	hành tây	vao-bep/com-ga
+74b5b2c8e65f	Kore	Luộc tôm và thịt ba chỉ cho chín.	vao-bep/goi-cuon
+751bfdfc9587	Kore	Bánh mì	vao-bep/banh-mi
 775e3130d54f	Kore	Đặt một thìa thịt lên mặt sau của lá.	vao-bep/bo-la-lot
 77e61645dba5	Kore	Pha nước chấm chua ngọt với chanh và đường.	vao-bep/pho-cuon
-796ffe8510fc	Kore	Lọc nước dùng và nêm nước mắm.	vao-bep/pho-ga
+796ffe8510fc	Kore	Lọc nước dùng và nêm nước mắm.	vao-bep/pho-bo,vao-bep/pho-ga
+7982a31c3d7e	Kore	bánh mì	vao-bep/banh-mi
 7d5218f6faec	Kore	mộc nhĩ	vao-bep/bun-moc,vao-bep/nem
+7e0d7e6e6cbe	Kore	chả lụa	vao-bep/banh-mi
 7f0256a7a41b	Kore	mà	vao-bep/chung
+80cfd17b5774	Kore	tôm	vao-bep/goi-cuon
 83aff57de198	Kore	mời	vao-bep/com-chay
+85bca7f7af7b	Kore	Ngâm me với nước ấm, lọc lấy nước chua.	vao-bep/canh-chua
 8641af4ec8eb	Kore	Đun nóng chảo với một chút dầu.	vao-bep/banh-xeo-chay
 86ffe44830be	Kore	Cuốn lá thật chặt thành từng cuộn nhỏ.	vao-bep/bo-la-lot
 8874370b6248	Kore	Thái nhỏ mộc nhĩ, cà rốt và hành khô.	vao-bep/nem
+893dad872fa6	Kore	Bún bò Huế	vao-bep/bun-bo-hue
+897968306549	Kore	hoa hồi	vao-bep/pho-bo
+8988857d12de	Kore	Chần xương bò rồi rửa sạch.	vao-bep/pho-bo
 8a3c3fad65e8	Kore	Xào nhanh thịt bò trên lửa lớn.	vao-bep/pho-cuon
 8a9d4aed0ce4	Kore	Bò lá lốt	vao-bep/bo-la-lot
 8b767afa120a	Kore	Bún mọc	vao-bep/bun-moc
 8bd80b815508	Kore	Ướp thịt bò với sả, tỏi và hành khô.	vao-bep/bo-la-lot
-8dfa6e9a4da6	Kore	chanh	vao-bep/pho-cuon,vao-bep/pho-ga
+8d5caaee530b	Kore	Chan một ít nước dùng, xếp gà và trứng lên trên.	vao-bep/mi-quang
+8dfa6e9a4da6	Kore	chanh	vao-bep/bun-bo-hue,vao-bep/pho-cuon,vao-bep/pho-ga
+8f24b7cc35bf	Kore	Múc chè ra bát, rưới nước cốt dừa lên trên.	vao-bep/che-bap
+908448763a07	Kore	Nướng chả trên than hoa cho thơm.	vao-bep/bun-cha
 92828e418b4e	Kore	cà rốt	vao-bep/nem
-93261887cc7c	Kore	xà lách	vao-bep/pho-cuon
+92dd4384bff3	Kore	thịt gà	vao-bep/mi-quang
+93261887cc7c	Kore	xà lách	vao-bep/goi-cuon,vao-bep/pho-cuon
+93a1e0e4fa69	Kore	Hoà mắm ruốc với nước, lọc vào nồi.	vao-bep/bun-bo-hue
+93f196b00b1d	Kore	Cách làm Chè bắp.	vao-bep/che-bap
 9465e3cd1fe7	Kore	Cách làm Mâm cơm chay.	vao-bep/com-chay
 94a6c241a075	Kore	Bước bốn.	vao-bep/chung
-94ad88cf1353	Kore	nước cốt dừa	vao-bep/banh-xeo-chay
+94ad88cf1353	Kore	nước cốt dừa	vao-bep/banh-xeo-chay,vao-bep/che-bap
 955a54099969	Kore	Vo gạo rồi nấu cơm.	vao-bep/com-chay
 979592b18212	Kore	bột nghệ	vao-bep/banh-xeo-chay
 991acd2f8d73	Kore	Bước ba.	vao-bep/chung
-9a1a0067f8a1	Kore	ớt	vao-bep/com-ga,vao-bep/pho-ga
+9a1a0067f8a1	Kore	ớt	vao-bep/banh-mi,vao-bep/com-ga,vao-bep/pho-ga
 9a1fbaf1fb3c	Kore	nấm hương	vao-bep/bun-moc
+9f027bae00d8	Kore	Cho rau sống và mì vào bát.	vao-bep/mi-quang
+9fe043eba1b7	Kore	ngâm	vao-bep/xoi-gac
 a0ce04f96d59	Kore	Luộc gà với gừng và hành nướng.	vao-bep/pho-ga
+a0f21f9080ba	Kore	Luộc trứng cút, bóc vỏ rồi cho vào nồi.	vao-bep/mi-quang
 a12eb9d4b492	Kore	rau muống	vao-bep/com-chay
 a14e60d81aa3	Kore	Rán nem trong dầu nóng đến khi vàng giòn.	vao-bep/nem
+a281f7bfa3ff	Kore	Cách làm Xôi gấc.	vao-bep/xoi-gac
+a8f39eb27e83	Kore	bột năng	vao-bep/che-bap
+a92e20fc20b4	Kore	Gỏi cuốn	vao-bep/goi-cuon
 a9659f3a30da	Kore	Thái mỏng thịt bò, ướp với tỏi và nước mắm.	vao-bep/pho-cuon
+a9c8533139d4	Kore	Pha nước chấm chua ngọt, thêm đu đủ và cà rốt.	vao-bep/bun-cha
 aab5a45560af	Kore	Bước năm.	vao-bep/chung
-ace842afc9e9	Kore	gừng	vao-bep/pho-ga
-aedbdcd4c42f	Kore	hành lá	vao-bep/bun-moc,vao-bep/pho-ga
+ab6c91670b8a	Kore	dưa chuột	vao-bep/banh-mi,vao-bep/com-tam
+ace842afc9e9	Kore	gừng	vao-bep/pho-bo,vao-bep/pho-ga
+adb277aad2ad	Kore	gạo tấm	vao-bep/com-tam
+adf228e9b0b2	Kore	bắp bò	vao-bep/bun-bo-hue
+ae95b0652c8d	Kore	Kẹp chả lụa và dưa chuột vào bánh.	vao-bep/banh-mi
+aedbdcd4c42f	Kore	hành lá	vao-bep/bun-moc,vao-bep/pho-bo,vao-bep/pho-ga
 b012bd0a2c75	Kore	Cho bún vào bát, chan nước dùng, rắc hành lá.	vao-bep/bun-moc
+b18596ef7d47	Kore	Cách làm Cơm tấm.	vao-bep/com-tam
 b2196ee15d87	Kore	mả	vao-bep/chung
 b26f05e4a021	Kore	Trần bánh phở qua nước sôi.	vao-bep/pho-ga
+b44d96652546	Kore	Ăn kèm bún và rau sống.	vao-bep/bun-cha
+b46de803c1ea	Kore	quả gấc	vao-bep/xoi-gac
+b4b8034be851	Kore	rau ngổ	vao-bep/canh-chua
+b597c5f27493	Kore	Mì Quảng	vao-bep/mi-quang
 b6938e485783	Kore	Xào cà chua, nêm xì dầu rồi cho đậu phụ vào.	vao-bep/com-chay
 b712594b0db8	Kore	Nấu cơm bằng nước luộc gà.	vao-bep/com-ga
+b75c6068d0ab	Kore	trứng cút	vao-bep/mi-quang
 b86efd345a50	Kore	Cách làm Phở cuốn.	vao-bep/pho-cuon
+b9725cee346d	Kore	rau sống	vao-bep/bun-cha,vao-bep/mi-quang
 b97e14b2e117	Kore	Luộc gà với chút muối, giữ lại nước luộc.	vao-bep/com-ga
 baacbc24abfd	Kore	mạ	vao-bep/chung
 bb9d26514259	Kore	miến	vao-bep/nem
 bc2cca082ef1	Kore	Bánh xèo chay	vao-bep/banh-xeo-chay
 bc4b173d634f	Kore	đậu phụ	vao-bep/banh-xeo-chay,vao-bep/com-chay
-c018f2ed4585	Kore	thịt bò	vao-bep/pho-cuon
+bd55ada06c7c	Kore	Xẻ dọc bánh mì, phết pa tê.	vao-bep/banh-mi
+c018f2ed4585	Kore	thịt bò	vao-bep/pho-bo,vao-bep/pho-cuon
+c04a6cba6f3b	Kore	tỏi phi	vao-bep/canh-chua
+c1c5e54835a8	Kore	Phi sả và ớt với dầu làm sa tế.	vao-bep/bun-bo-hue
+c2366a516c00	Kore	xương bò	vao-bep/pho-bo
 c2cc6925dcb4	Kore	bánh đa nem	vao-bep/nem
-c3a3ee25b745	Kore	cà chua	vao-bep/com-chay
+c3a3ee25b745	Kore	cà chua	vao-bep/canh-chua,vao-bep/com-chay
 c3a56e390014	Kore	Cách làm Bò lá lốt.	vao-bep/bo-la-lot
-c5bee4706e3e	Kore	đu đủ xanh	vao-bep/com-ga
+c3a5bb286cf3	Kore	Xôi gấc	vao-bep/xoi-gac
+c58223a676d3	Kore	mỡ hành	vao-bep/com-tam
+c5bee4706e3e	Kore	đu đủ xanh	vao-bep/bun-cha,vao-bep/com-ga
 c8e9d82df4c8	Kore	Ngâm miến và mộc nhĩ cho mềm.	vao-bep/nem
+c941add551c8	Kore	lá dứa	vao-bep/che-bap
+caa338f77fa9	Kore	Nhúng bánh tráng qua nước cho mềm.	vao-bep/goi-cuon
+cb436326d3f6	Kore	Xếp rau, bún, thịt và tôm lên bánh tráng.	vao-bep/goi-cuon
+ccaaa6ec20a9	Kore	nướng	vao-bep/bun-cha
+ccc821e05d44	Kore	Cách làm Mì Quảng.	vao-bep/mi-quang
 cd4be17db50e	Kore	Cho nhân và giá vào rồi gập đôi bánh.	vao-bep/banh-xeo-chay
+ced9ee0b7369	Kore	cá	vao-bep/canh-chua
 cf1e7b0be754	Kore	Bước một.	vao-bep/chung
-cfb5b221ce44	Kore	Nướng gừng và hành khô cho thơm.	vao-bep/pho-ga
+cfb5b221ce44	Kore	Nướng gừng và hành khô cho thơm.	vao-bep/pho-bo,vao-bep/pho-ga
 cffaf435473b	Kore	Thả mọc vào nồi nước dùng đang sôi.	vao-bep/bun-moc
 d04650c9f7c1	Kore	Ninh xương lợn để lấy nước dùng trong.	vao-bep/bun-moc
 d10c1d594241	Kore	mỡ gà	vao-bep/com-ga
+d1324d9f9b5b	Kore	Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi.	vao-bep/pho-bo
+d4f5c85c6070	Kore	đồ xôi	vao-bep/xoi-gac
+d5c40d2d8cba	Kore	Cho xôi vào khuôn rồi bày ra đĩa.	vao-bep/xoi-gac
 d8e24a5c4ab1	Kore	Viên hỗn hợp thành những viên mọc nhỏ.	vao-bep/bun-moc
 d91a5e844d9c	Kore	Giỏi lắm! Hẹn gặp các bạn ở món tiếp theo nhé!	vao-bep/banh-xeo-chay,vao-bep/bo-la-lot,vao-bep/bun-moc,vao-bep/com-chay,vao-bep/com-ga,vao-bep/nem,vao-bep/pho-cuon,vao-bep/pho-ga
 d9cb5a1b4653	Kore	Bước sáu.	vao-bep/chung
-dbae6af031f5	Kore	nước mắm	vao-bep/bun-moc
+dafd6baae02b	Kore	Trộn gạo nếp với gấc và một chút muối.	vao-bep/xoi-gac
+db4eac225683	Kore	Thái cà rốt và củ cải, ngâm giấm đường làm đồ chua.	vao-bep/banh-mi
+dbae6af031f5	Kore	nước mắm	vao-bep/bun-moc,vao-bep/com-tam
+dbf542dad92a	Kore	Cách làm Canh chua cá.	vao-bep/canh-chua
+dd8a48dc9161	Kore	muối	vao-bep/che-bap,vao-bep/xoi-gac
+e138a1303677	Kore	bắp	vao-bep/che-bap
 e1fd48c457e4	Kore	Vào Bếp Nhà Em	vao-bep/chung
-e7b84106e52a	Kore	rau mùi	vao-bep/pho-cuon
+e2f9d5b318ea	Kore	Thái thịt bò thật mỏng.	vao-bep/pho-bo
+e6dff4151bf2	Kore	trứng ốp la	vao-bep/com-tam
+e74234500fe4	Kore	khuấy	vao-bep/che-bap
+e7b84106e52a	Kore	rau mùi	vao-bep/banh-mi,vao-bep/pho-cuon
 e86617fed10f	Kore	Bào đu đủ xanh làm dưa chua.	vao-bep/com-ga
 eaee816256fd	Kore	bột gạo	vao-bep/banh-xeo-chay
+eb1f8f6dc74a	Kore	đậu bắp	vao-bep/canh-chua
+ed3095c917e7	Kore	Thêm đường và dừa nạo, trộn đều.	vao-bep/xoi-gac
+edd741a19a2d	Kore	Thả chả nướng vào bát nước chấm.	vao-bep/bun-cha
+ee825eff29f8	Kore	Nướng sườn trên than đến khi vàng thơm.	vao-bep/com-tam
+eeec209ede3b	Kore	Tách hạt bắp ra khỏi lõi.	vao-bep/che-bap
+ef51858e8f26	Kore	Ngâm gạo nếp trong nước qua đêm.	vao-bep/xoi-gac
 f136b380281a	Kore	Vớt gà ra, để nguội rồi xé nhỏ.	vao-bep/pho-ga
 f1c8fe79d252	Kore	Nem rán	vao-bep/nem
 f2ca7b8f8f71	Kore	hạt tiêu	vao-bep/bun-moc
-f63bb77ffdcf	Kore	lạc rang	vao-bep/bo-la-lot
+f4422bd02ceb	Kore	Ninh xương bò với gừng, hành, hoa hồi và quế.	vao-bep/pho-bo
+f5a376d45ec2	Kore	mắm ruốc	vao-bep/bun-bo-hue
+f63bb77ffdcf	Kore	lạc rang	vao-bep/bo-la-lot,vao-bep/goi-cuon,vao-bep/mi-quang
+f707ea5a1f2b	Kore	Cách làm Bún bò Huế.	vao-bep/bun-bo-hue
+f7a60a8783c9	Kore	Nặn thịt xay thành những miếng chả nhỏ.	vao-bep/bun-cha
 f9bc6f9251fe	Kore	Phở cuốn	vao-bep/pho-cuon
 fa3fcefafe95	Kore	Cơm gà Hội An	vao-bep/com-ga
 fbdd48299a87	Kore	má	vao-bep/chung
