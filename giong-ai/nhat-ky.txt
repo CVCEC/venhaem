@@ -22,3 +22,15 @@
 0.50  Bún chả  |  Bún chà
 1.00  dứa  |  Dứa
 0.88  Rưới vài giọt xì dầu rồi ăn ngay.  |  dưới vài giọt xì dầu rồi ăn ngay.
+1.00  Cách làm Phở bò.  |  Cách làm phở bò
+1.00  Thêm đường, khuấy bột năng cho sánh.  |  thêm đường, khuấy bột năng cho sánh.
+0.89  Ướp sườn với sả, tỏi, nước mắm và đường.  |  ướp sườn với xà, tỏi, nước mắm và đường.
+1.00  nước chấm  |  Nước chấm
+1.00  mì  |  MÌ
+0.00  than hoa  |  Thanh Hòa
+0.00  nồi  |  Nói.
+0.88  Bóc tôm, bổ đôi và thái mỏng thịt.  |  bóp tôm, bổ đôi và thái mỏng thịt.
+1.00  đồ chua  |  Đồ chua
+1.00  Nướng lại bánh mì cho giòn.  |  Nướng lại bánh mì cho giòn
+1.00  Ăn canh chua với cơm nóng.  |  ăn canh chua với cơm nóng
+1.00  Thêm đồ chua, rau mùi và ớt.  |  thêm đồ chua, rau mùi và ớt.
