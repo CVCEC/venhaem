@@ -11,6 +11,7 @@
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <script src="data/danh-sach-mon.js?v=20261204"></script>
 <script src="data/ve-mon.js?v=20261204"></script>
+<script src="tools/ipa.js?v=20261204"></script>
 <style>
 /* Layout: a language-textbook page. Interlinear-gloss hero, then one calm reading column
    with photo moments; brand paper, charcoal ink, straw and wood accents, sage for "kit" panels. */
@@ -198,6 +199,10 @@ fieldset{border:0;padding:0;margin:0}
 .num{font-size:12.5px;font-weight:600;letter-spacing:.03em;color:var(--ink-soft)}
 .dvi{font-family:var(--f-display);font-weight:700;font-size:20px;line-height:1.15}
 .den{font-size:14px;color:var(--ink-soft);line-height:1.35}
+/* Dòng IPA giọng Hà Nội dưới chữ tiếng Việt (CVCEC 04-12-2026; ngoại lệ riêng – phiên âm), sinh bằng tools/ipa.js.
+   Phông bộ mẫu chỉ có dải Latin/Việt nên dòng IPA dùng phông hệ thống có đủ ký tự IPA (không gọi Google Fonts). */
+.ipa{display:block;font-family:"Charis SIL","Doulos SIL","Gentium Plus","Noto Sans","DejaVu Sans","Segoe UI","Lucida Grande","Arial Unicode MS",system-ui,sans-serif;font-weight:400;font-size:13.5px;line-height:1.45;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere}
+.dlg-head .ipa{font-size:15px;margin:2px 0 4px}
 .ptag{align-self:flex-start;margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.03em;border-radius:999px;padding:2px 10px;background:var(--paper-2);color:var(--ink)}
 .ptag.p-vegetarian{background:var(--sage);color:var(--sage-ink)}
 .photo-note{margin-top:12px;font-size:13px;color:var(--ink-soft)}
@@ -419,7 +424,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
       <span class="w"><b class="em">Em</b><small>me, the younger one inviting you</small></span>
     </h1>
     <p class="translation">Come home with me.</p>
-    <p class="say">Say it: <span class="vi" lang="vi">về</span> “vay” and <span class="vi" lang="vi">nhà</span> “nyah”, both with a falling tone, then <span class="vi" lang="vi">em</span> “em”.</p>
+    <p class="say">Say it (IPA, Hanoi pronunciation): <span class="vi" lang="vi">về</span> <span class="ipa" style="display:inline">/ve˧˨/</span>, <span class="vi" lang="vi">nhà</span> <span class="ipa" style="display:inline">/ɲaː˧˨/</span>, both with a falling tone, then <span class="vi" lang="vi">em</span> <span class="ipa" style="display:inline">/ɛm˧˧/</span>.</p>
     <p class="lede">About ten days in Hanoi and Da Nang, with Vietnamese families, students and home kitchens. Learn to speak a little Vietnamese first: five top learners whose Vietnamese videos are voted best win a sponsored stay in Vietnam. We're finalising the dates with our partners.</p>
     <ul class="facts" aria-label="Key facts">
       <li>Dates: in progress with our partners</li>
@@ -698,7 +703,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
   <img class="dlg-photo" id="dlg-photo" src="img/dish/nem.jpg" width="800" height="600" alt="">
   <div class="dlg-ve" id="dlg-ve" hidden></div>
   <div class="dlg-in">
-    <div class="dlg-head"><p class="num" id="dlg-num"></p><h3 id="dlg-title" lang="vi"></h3><p class="muted" id="dlg-en"></p><div class="chips"><span class="chip" id="dlg-region"></span><span class="chip" id="dlg-protein"></span></div></div>
+    <div class="dlg-head"><p class="num" id="dlg-num"></p><h3 id="dlg-title" lang="vi"></h3><span class="ipa" id="dlg-ipa" aria-hidden="true" title="IPA (Hanoi pronunciation)"></span><p class="muted" id="dlg-en"></p><div class="chips"><span class="chip" id="dlg-region"></span><span class="chip" id="dlg-protein"></span></div></div>
     <p id="dlg-blurb"></p>
     <p class="team"><b>Teamwork:</b> <span id="dlg-team"></span></p>
     <h4>Key words</h4>
@@ -742,6 +747,8 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
   /* 04-12-2026 (CVCEC): danh sách món chia 3 miền (data/danh-sach-mon.js). Món có bài (trường "bai") là thẻ bấm mở hộp món
      như trước; món chưa có bài hiện thẻ "Sắp có". Không ghi tổng số món. */
   function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  /* Dòng IPA (giọng Hà Nội) dưới chữ tiếng Việt, sinh từ tools/ipa.js; ẩn với trình đọc màn hình */
+  function IPA(t){return window.VNE_IPA?'<span class="ipa" aria-hidden="true" title="IPA (Hanoi pronunciation)">'+esc(VNE_IPA.ipa(t))+'</span>':''}
   function VN(vi,en){return '<span class="vne-vi" lang="vi">'+esc(vi)+'</span><span class="vne-en" lang="en">'+esc(en)+'</span>'}
   var DS=window.VNE_DANH_SACH||[], MIEN=window.VNE_MIEN||[], VE=window.VNE_VE;
   function chiSo(bai){for(var k=0;k<DISHES.length;k++){if(DISHES[k].game==='vao-bep/#'+bai)return k}return -1}
@@ -758,9 +765,9 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
       return '<div class="mien" aria-labelledby="mien-'+m.id+'"><h3 class="mien-h" id="mien-'+m.id+'">'+VN(m.vi,m.en)+'</h3>'
         +(co.length?'<ol class="dishes" aria-label="'+esc(m.en)+'">'+co.map(function(p){var x=p[0],k=p[1],d=DISHES[k];
           return '<li><button class="dish" type="button" data-dish="'+k+'" aria-haspopup="dialog"><span class="thumb">'+anh(d)+'</span>'
-            +'<span class="dish-meta"><span class="num">'+VN('Món','Dish')+' '+(k+1)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="dvi" lang="vi">'+esc(d.vi)+'</span><span class="den">'+esc(d.en)+'</span><span class="ptag p-'+d.protein.toLowerCase()+'">'+esc(d.protein)+'</span></span></button></li>'}).join('')+'</ol>':'')
+            +'<span class="dish-meta"><span class="num">'+VN('Món','Dish')+' '+(k+1)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="dvi" lang="vi">'+esc(d.vi)+'</span>'+IPA(d.vi)+'<span class="den">'+esc(d.en)+'</span><span class="ptag p-'+d.protein.toLowerCase()+'">'+esc(d.protein)+'</span></span></button></li>'}).join('')+'</ol>':'')
         +(sap.length?'<ul class="sap-co" aria-label="'+esc(m.en)+': coming soon">'+sap.map(function(x){
-          return '<li><span class="dvi" lang="vi">'+esc(x.vi)+'</span><span class="den">'+esc(x.en)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="mo">'+VN(x.moVi,x.moEn)+'</span><span class="sap-tag">'+VN('Sắp có','Coming soon')+'</span></li>'}).join('')+'</ul>':'')
+          return '<li><span class="dvi" lang="vi">'+esc(x.vi)+'</span>'+IPA(x.vi)+'<span class="den">'+esc(x.en)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="mo">'+VN(x.moVi,x.moEn)+'</span><span class="sap-tag">'+VN('Sắp có','Coming soon')+'</span></li>'}).join('')+'</ul>':'')
         +'</div>';
     }).join('');
   }
@@ -777,13 +784,13 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
   function openDish(i,btn){
     var d=DISHES[i];
     el('dlg-num').innerHTML='<span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> '+(i+1);
-    el('dlg-title').textContent=d.vi; el('dlg-en').textContent=d.en; var RG={'Cả nước':'Nationwide','Miền Trung':'Central Vietnam','Miền Bắc':'Northern Vietnam','Miền Nam':'Southern Vietnam','Miền Tây':'Mekong Delta','Sài Gòn':'Saigon'};el('dlg-region').innerHTML=RG[d.region]?'<span class="vne-vi" lang="vi">'+d.region+'</span><span class="vne-en" lang="en">'+RG[d.region]+'</span>':d.region; el('dlg-protein').textContent=d.protein;
+    el('dlg-title').textContent=d.vi; el('dlg-ipa').textContent=window.VNE_IPA?VNE_IPA.ipa(d.vi):''; el('dlg-en').textContent=d.en; var RG={'Cả nước':'Nationwide','Miền Trung':'Central Vietnam','Miền Bắc':'Northern Vietnam','Miền Nam':'Southern Vietnam','Miền Tây':'Mekong Delta','Sài Gòn':'Saigon'};el('dlg-region').innerHTML=RG[d.region]?'<span class="vne-vi" lang="vi">'+d.region+'</span><span class="vne-en" lang="en">'+RG[d.region]+'</span>':d.region; el('dlg-protein').textContent=d.protein;
     el('dlg-blurb').textContent=d.blurb; el('dlg-team').textContent=d.team;
     var im=btn.querySelector('img'), ph=el('dlg-photo'), ve=el('dlg-ve'), sv=btn.querySelector('svg');
     if(im){ph.hidden=false;ve.hidden=true;ve.innerHTML='';ph.src=im.getAttribute('src');ph.alt=im.alt}
     else{ph.hidden=true;ve.hidden=false;ve.innerHTML=sv?sv.outerHTML:''}
     var ul=el('dlg-words'); ul.innerHTML='';
-    d.words.forEach(function(w){var li=document.createElement('li');var b=document.createElement('b');b.lang='vi';b.textContent=w[0];var sp=document.createElement('span');sp.textContent=w[1];li.appendChild(b);li.appendChild(sp);ul.appendChild(li)});
+    d.words.forEach(function(w){var li=document.createElement('li');var b=document.createElement('b');b.lang='vi';b.textContent=w[0];var sp=document.createElement('span');sp.textContent=w[1];li.appendChild(b);if(window.VNE_IPA){var ip=document.createElement('span');ip.className='ipa';ip.setAttribute('aria-hidden','true');ip.title='IPA (Hanoi pronunciation)';ip.textContent=VNE_IPA.ipa(w[0]);li.appendChild(ip)}li.appendChild(sp);ul.appendChild(li)});
     var g=el('dlg-game'); g.innerHTML='';
     if(d.game){var a=document.createElement('a');a.className='btn btn-primary';a.href=d.game;a.textContent='Open the lesson & games →';g.appendChild(a)}
     else{g.innerHTML='<div class="soon"><b>Learn &amp; play</b><span>The interactive game for this dish opens here before the trip.</span></div>'}

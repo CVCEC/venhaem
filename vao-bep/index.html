@@ -71,6 +71,12 @@ a[href^="mailto:"]{padding-block:14px}
 /* vùng chạm tối thiểu 44px cho chữ bấm để nghe (quy tắc 11) */
 .bubble b[data-say],.tones .vi,.steps .vi,.target .vi,.dhero h1{min-height:44px;display:flex;align-items:center}
 .vi{font-family:var(--f-display);font-weight:700}
+/* Dòng IPA giọng Hà Nội dưới chữ tiếng Việt (CVCEC 04-12-2026; ngoại lệ riêng – phiên âm). Phông bộ mẫu chỉ có dải Latin/Việt,
+   nên dòng IPA dùng phông hệ thống có đủ ký tự IPA (không gọi Google Fonts). Sinh tự động bằng tools/ipa.js. */
+.ipa{display:block;font-family:"Charis SIL","Doulos SIL","Gentium Plus","Noto Sans","DejaVu Sans","Segoe UI","Lucida Grande","Arial Unicode MS",system-ui,sans-serif;font-weight:400;font-size:14px;line-height:1.45;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere}
+.hello .ipa,.dhero .ipa{font-size:16px;margin:4px 0 6px}
+.tones .ipa{font-size:13px}
+.sounds .ipa{display:inline;font-size:14px;margin-left:6px;font-weight:400}
 
 /* home */
 .hello{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:clamp(18px,4vw,40px);align-items:center;padding-block:clamp(12px,3vw,28px) clamp(24px,4vw,40px)}
@@ -278,6 +284,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 
 <script src="am-ai.js"></script>
 <script src="../data/ve-mon.js?v=20261204"></script>
+<script src="../tools/ipa.js?v=20261204"></script>
 <script>
 const MON_AN = [
  { id:'nem', vi:'Nem rán', en:'Crispy fried spring rolls', region:'Hanoi', protein:'Pork', img:'img/dish/nem.jpg',
@@ -494,6 +501,9 @@ if (typeof module!=='undefined') module.exports={splitTone};
   const NUM=['một','hai','ba','bốn','năm','sáu','bảy','tám'];
   const app=document.getElementById('app');
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  /* Dòng IPA (giọng Hà Nội) dưới chữ tiếng Việt, sinh từ tools/ipa.js; ẩn với trình đọc màn hình */
+  const IPA_NHAN='IPA (Hanoi pronunciation)';
+  const ipa=t=>window.VNE_IPA?'<span class="ipa" aria-hidden="true" title="'+IPA_NHAN+'">'+esc(VNE_IPA.ipa(t))+'</span>':'';
   const say=(t,cls)=>'<span class="vi '+(cls||'')+'" lang="vi" data-say="'+esc(t)+'">'+esc(t)+'</span>';
   const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
   /* Ảnh món: món cũ có ảnh chụp (img); món mới (04-12-2026) dùng tranh vẽ SVG (ve, data/ve-mon.js) */
@@ -607,6 +617,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <div>
         <div class="bubble"><b lang="vi" data-say="Các bạn ơi, vào bếp cùng mình nhé!">Các bạn ơi, vào bếp cùng mình nhé!</b><span>Hi everyone, come into the kitchen with me!</span></div>
         <h1 id="h1" lang="vi">${say('Vào Bếp Nhà Em')}</h1>
+        ${ipa('Vào Bếp Nhà Em')}
         <p class="so-tay-dong"><a class="ttv-nut-phu ttv-nut-nho" href="https://vietclass.cvcec.org/guide-book/#goc-venhaem" data-ttv-so-tay="venhaem"><span class="vne-vi" lang="vi">Sổ tay hướng dẫn</span><span class="vne-en" lang="en">Guide book</span></a></p>
       </div>
     </section>
@@ -616,7 +627,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <ul class="grid">
         ${MON_AN.map((d,i)=>`<li><a class="dcard${khoaMon(i)?' locked':''}" href="${khoaMon(i)?esc(dangNhap(false))+'" target="_top':'#'+d.id}">
           ${pic(d,'loading="lazy"')}
-          <span class="meta"><span class="num">${VN('Món','Dish')} ${i+1} · ${reg(d.region)}</span><span class="name" lang="vi">${esc(d.vi)}</span><span class="en">${esc(d.en)}</span>
+          <span class="meta"><span class="num">${VN('Món','Dish')} ${i+1} · ${reg(d.region)}</span><span class="name" lang="vi">${esc(d.vi)}</span>${ipa(d.vi)}<span class="en">${esc(d.en)}</span>
           ${thuMon(i)?'<span class="try-tag">Try it</span>':''}<span class="foot"><span class="ptag p-${d.protein.toLowerCase()}">${d.protein}</span>${khoaMon(i)?'<span class="lock-tag">Sign in to learn</span>':`<span class="stars" aria-label="${dishStars(d.id)} of 9 stars">★ ${dishStars(d.id)}/9</span>`}</span></span>
         </a></li>${thuMon(i)?moiDangNhap():''}`).join('')}
       </ul>
@@ -625,26 +636,27 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <p class="eyebrow">Pronunciation guide</p>
       <h2 id="read-h">How Vietnamese sounds</h2>
       <p class="lede" style="margin-top:8px">Listen first, then read the Vietnamese with all its marks. Tap any Vietnamese word to hear it.</p>
+      <p class="lede" style="margin-top:6px">The grey line under each Vietnamese word is its <b>IPA (Hanoi pronunciation)</b>, written in the International Phonetic Alphabet. The marks after each syllable show the tone, from low <span class="ipa" style="display:inline" aria-hidden="true">˩</span> to high <span class="ipa" style="display:inline" aria-hidden="true">˥</span>; <span class="ipa" style="display:inline" aria-hidden="true">ˀ</span> means the voice catches. The small mark in <span class="ipa" style="display:inline" aria-hidden="true">p̚ t̚ k̚ c̚</span> means the final sound is held, not released. These are the same symbols as the Sound chart in Speaking practice.</p>
       <div class="guide">
         <div>
           <h3>Six tones</h3>
           <ul class="tones">
-            ${[['ma','level, steady','(none)'],['má','rising','↗'],['mà','falling, low','↘'],['mả','dipping, then up','↘↗'],['mã','rising with a catch','~↗'],['mạ','heavy, low and cut short','↓']].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span><span class="arrow">${t[2]}</span><small>${t[1]}</small></li>`).join('')}
+            ${[['ma','level, steady','(none)'],['má','rising','↗'],['mà','falling, low','↘'],['mả','dipping, then up','↘↗'],['mã','rising with a catch','~↗'],['mạ','heavy, low and cut short','↓']].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span>${ipa(t[0])}<span class="arrow">${t[2]}</span><small>${t[1]}</small></li>`).join('')}
           </ul>
         </div>
         <div>
           <h3>Sounds that surprise</h3>
           <dl class="sounds">
-            <dt>d, gi, r</dt><dd>sound like <b>z</b> in Hanoi</dd>
-            <dt>đ</dt><dd>like English <b>d</b></dd>
-            <dt>nh</dt><dd><b>ny</b>, as in "canyon"</dd>
-            <dt>ng</dt><dd>as in "si<b>ng</b>", even at the start of a word</dd>
-            <dt>ph · x · tr</dt><dd><b>f</b> · <b>s</b> · <b>ch</b></dd>
-            <dt>kh</dt><dd>like "ch" in Scottish "loch"</dd>
-            <dt>a · ă</dt><dd><b>ah</b> · ă is a short, clipped "ah"</dd>
-            <dt>ơ, â</dt><dd><b>uh</b>; ơ is longer</dd>
-            <dt>ư</dt><dd>say "oo" with a smile</dd>
-            <dt>o · ô · ê</dt><dd><b>aw</b> · <b>oh</b> · <b>ay</b></dd>
+            <dt>d, gi, r<span class="ipa" aria-hidden="true">/z/</span></dt><dd>sound like <b>z</b> in Hanoi</dd>
+            <dt>đ<span class="ipa" aria-hidden="true">/ɗ/</span></dt><dd>like English <b>d</b></dd>
+            <dt>nh<span class="ipa" aria-hidden="true">/ɲ/</span></dt><dd><b>ny</b>, as in "canyon"</dd>
+            <dt>ng<span class="ipa" aria-hidden="true">/ŋ/</span></dt><dd>as in "si<b>ng</b>", even at the start of a word</dd>
+            <dt>ph · x · tr<span class="ipa" aria-hidden="true">/f/ · /s/ · /c/</span></dt><dd><b>f</b> · <b>s</b> · <b>ch</b></dd>
+            <dt>kh<span class="ipa" aria-hidden="true">/x/</span></dt><dd>like "ch" in Scottish "loch"</dd>
+            <dt>a · ă<span class="ipa" aria-hidden="true">/aː/ · /a/</span></dt><dd><b>ah</b> · ă is a short, clipped "ah"</dd>
+            <dt>ơ, â<span class="ipa" aria-hidden="true">/əː/ · /ə/</span></dt><dd><b>uh</b>; ơ is longer</dd>
+            <dt>ư<span class="ipa" aria-hidden="true">/ɨ/</span></dt><dd>say "oo" with a smile</dd>
+            <dt>o · ô · ê<span class="ipa" aria-hidden="true">/ɔ/ · /o/ · /e/</span></dt><dd><b>aw</b> · <b>oh</b> · <b>ay</b></dd>
           </dl>
         </div>
       </div>
@@ -662,6 +674,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <div>
         <p class="num">${VN('Món','Dish')} ${idx+1} · ${reg(d.region)} · ${d.protein}</p>
         <h1 id="dn" lang="vi" data-say="${esc(d.vi)}">${esc(d.vi)}</h1>
+        ${ipa(d.vi)}
         <p class="en">${esc(d.en)}</p>
         <div class="audio" role="group" aria-label="Listen">
           <div class="row">
@@ -690,12 +703,12 @@ if (typeof module!=='undefined') module.exports={splitTone};
     <section id="sec-words" aria-labelledby="w-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Từ vựng · </span>Key words</p>
       <h2 id="w-h">Words for this dish</h2>
-      <ul class="words${d.wimg?' words-img':''}">${d.words.map((w,i)=>d.wimg?`<li data-say="${esc(w[0])}" tabindex="0" role="button" aria-label="Hear ${esc(w[0])}, ${esc(w[1])}">${card(d,i)}<span class="en">${esc(w[1])}</span></li>`:`<li>${say(w[0])}<span class="en">${esc(w[1])}</span></li>`).join('')}</ul>
+      <ul class="words${d.wimg?' words-img':''}">${d.words.map((w,i)=>d.wimg?`<li data-say="${esc(w[0])}" tabindex="0" role="button" aria-label="Hear ${esc(w[0])}, ${esc(w[1])}">${card(d,i)}${ipa(w[0])}<span class="en">${esc(w[1])}</span></li>`:`<li>${say(w[0])}${ipa(w[0])}<span class="en">${esc(w[1])}</span></li>`).join('')}</ul>
     </section>
     <section id="sec-steps" aria-labelledby="s-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Cách làm · </span>How to make it</p>
       <h2 id="s-h">${['','One','Two','Three','Four','Five','Six','Seven','Eight'][d.steps.length]||d.steps.length} steps</h2>
-      <ol class="steps${d.photos?' steps-grid':''}" id="steps">${d.steps.map((s,i)=>{const ph=d.photos&&d.photos[i];return `<li>${ph?`<img class="step-ph" src="${ph}" width="800" height="600" loading="lazy" alt="Step ${i+1}: ${esc(s[1])}">`:''}<div>${say(s[0])}<span class="en">${esc(s[1])}</span></div></li>`}).join('')}</ol>
+      <ol class="steps${d.photos?' steps-grid':''}" id="steps">${d.steps.map((s,i)=>{const ph=d.photos&&d.photos[i];return `<li>${ph?`<img class="step-ph" src="${ph}" width="800" height="600" loading="lazy" alt="Step ${i+1}: ${esc(s[1])}">`:''}<div>${say(s[0])}${ipa(s[0])}<span class="en">${esc(s[1])}</span></div></li>`}).join('')}</ol>
     </section>
     <section id="sec-play" aria-labelledby="p-h">
       <div class="play">
@@ -808,7 +821,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
         <p class="prog">Word ${r+1} of ${rounds.length} · ${score} correct</p>
         ${audioOK?`<p class="muted">Play the word, then tap the one you heard.</p><div><button class="btn btn-primary" type="button" id="hear">▶︎ Play the word</button></div>`
                  :`<p class="mode-note">No Vietnamese voice on this device, so read instead: which word means <b>${esc(d.words[t][1])}</b>?</p>`}
-        <div class="opts${d.wimg?' opts-img':''}">${opts.map(i=>`<button type="button" data-o="${i}">${d.wimg?card(d,i):`<span class="vi" lang="vi">${esc(d.words[i][0])}</span>`}${answered?`<span class="muted" style="font-size:13.5px">${esc(d.words[i][1])}</span>`:''}</button>`).join('')}</div>
+        <div class="opts${d.wimg?' opts-img':''}">${opts.map(i=>`<button type="button" data-o="${i}">${d.wimg?card(d,i):`<span class="vi" lang="vi">${esc(d.words[i][0])}</span>`}${answered?ipa(d.words[i][0])+`<span class="muted" style="font-size:13.5px">${esc(d.words[i][1])}</span>`:''}</button>`).join('')}</div>
         ${fb||''}
         ${answered?`<div><button class="btn btn-primary" type="button" id="next">${r+1<rounds.length?'Next word':'See my stars'}</button></div>`:''}`;
       const hear=el.querySelector('#hear'); if(hear) hear.onclick=()=>sayOne(d.words[t][0],'vi',null);
@@ -849,7 +862,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       const s=d.steps[r];
       el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nói theo · </span>Say it</h3>
         <p class="prog">Step ${r+1} of ${d.steps.length}</p>
-        <div class="target">${d.photos&&d.photos[r]?`<img class="tph" src="${d.photos[r]}" width="800" height="600" alt="Step ${r+1}: ${esc(s[1])}">`:''}${say(s[0])}<span class="muted" style="font-size:15px;display:block">${esc(s[1])}</span></div>
+        <div class="target">${d.photos&&d.photos[r]?`<img class="tph" src="${d.photos[r]}" width="800" height="600" alt="Step ${r+1}: ${esc(s[1])}">`:''}${say(s[0])}${ipa(s[0])}<span class="muted" style="font-size:15px;display:block">${esc(s[1])}</span></div>
         <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-ghost" type="button" id="model">▶︎ Listen first</button>${selfMode?'':'<button class="btn btn-primary" type="button" id="rec">Speak now</button>'}</div>
         ${selfMode?'':'<p style="font-size:14px"><button class="btn btn-soft btn-sm" type="button" id="self">Microphone not working? Rate yourself instead</button></p>'}
         ${selfMode?`<p class="mode-note">Automatic scoring needs your microphone, which this page can't use here. Say the sentence aloud, then rate how close you were.</p>
