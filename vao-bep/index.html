@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noimageindex, noarchive, noai, noimageai">
-<meta name="description" content="Vào Bếp Nhà Em: eight Vietnamese home dishes with English and Vietnamese audio, a pronunciation guide and games.">
+<meta name="description" content="Vào Bếp Nhà Em: Vietnamese home dishes with English and Vietnamese audio, a pronunciation guide and games.">
 <link rel="icon" href="img/trau-con.png">
 <title>Vào Bếp Nhà Em</title>
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <style>
-/* Layout: a cookbook that talks. Hub of eight dish cards; each dish opens one long lesson page
+/* Layout: a cookbook that talks. Hub of dish cards; each dish opens one long lesson page
    (about → words → steps → play) on brand paper, with tap-to-hear Vietnamese everywhere. */
 :root{
   /* Biến cũ trỏ sang bộ mẫu chung "Làng Trâu Con" (mau.cvcec.org/v1) – màu góc học venhaem */
@@ -64,7 +64,7 @@ header.top{display:flex;justify-content:flex-end;align-items:center;gap:16px;pad
 /* Vùng chạm ≥ 44px: ô đánh dấu bọc trong nhãn viên thuốc; link chữ nở vùng chạm bằng đệm dọc (không đổi dòng) */
 .chk{display:inline-flex;width:fit-content;max-width:100%;gap:10px;align-items:center;min-height:44px;min-width:44px;padding:0 14px 0 10px;margin:2px 0 6px;border-radius:999px;font-size:14.5px;cursor:pointer;touch-action:manipulation}
 .chk input{width:24px;height:24px;margin:0;flex:none;cursor:pointer}
-.terms-strip a,a[href^="mailto:"]{padding-block:14px}
+a[href^="mailto:"]{padding-block:14px}
 [data-say]{cursor:pointer;border-radius:6px;transition:background .15s ease}
 [data-say]:hover{background:color-mix(in srgb,var(--straw) 22%,transparent)}
 [data-say].speaking{background:color-mix(in srgb,var(--straw) 40%,transparent)}
@@ -233,20 +233,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .wrap>footer > *{min-width:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* Chỉ xem: hạn chế lưu ảnh, kéo thả, in trang · Terms of use */
+/* Chỉ xem: hạn chế lưu ảnh, kéo thả, in trang (lưu ý sử dụng chuyển vào Chính sách bảo mật của cổng, 04-12-2026) */
 img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.terms{margin:44px 0 8px}
-/* điều khoản: luôn thấy ngay đầu trang, kể cả trong khung của cổng */
-.terms-strip{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--straw);border-radius:12px;padding:8px 14px;font-size:14px;line-height:1.45;margin:0 0 8px}
-.terms-strip a,.terms-strip button{color:var(--wood-ink);font-weight:700}
-.terms-strip button{border:0;background:none;padding:0;cursor:pointer;text-decoration:underline;font-size:14px;min-height:44px}
-.terms-box{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--straw);border-radius:12px;padding:18px 20px;max-width:860px}
-.terms-box h2{font-family:var(--f-body);font-size:18px;font-weight:800;line-height:1.3;margin:0 0 6px}
-.terms-box h2 .en{font-weight:600;color:var(--ink-soft)}
-.terms-box p{margin:8px 0 0;font-size:15px;line-height:1.55}
-.terms-box p.en{font-size:14px;color:var(--ink-soft)}
-.terms-box a{color:var(--wood-ink);font-weight:700}
-.terms-box hr{border:0;border-top:1px solid var(--line);margin:12px 0}
 .print-only{display:none}
 @media print{body>*:not(.print-only){display:none !important}.print-only{display:block !important;padding:40px;font:18px/1.6 system-ui,sans-serif;text-align:center;color:#000}}
 
@@ -257,7 +245,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 .so-tay-dong a{text-decoration:none}</style>
 <script>
 /* Song ngữ (29-11-2026): trang vốn song ngữ (tiếng Anh kèm nhãn tiếng Việt). Khi người học chọn English
-   (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi, dải điều khoản)
+   (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi)
    đổi sang tiếng Anh qua cặp .vne-vi/.vne-en. Trang chạy trước bộ mẫu (defer) nên lúc đầu đọc khoá
    "ttv-ngon-ngu" của bộ mẫu (chỉ đọc). Tên món, từ, câu tiếng Việt giữ nguyên. */
 (function(){
@@ -278,18 +266,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
       <a href="../"><span class="vne-vi" lang="vi">Ẩm thực Việt</span><span class="vne-en" lang="en">Vietnamese Food</span></a>
     </nav>
   </header>
-  <p class="terms-strip" role="note"><span class="vne-vi" lang="vi"><b>Chỉ để xem</b> · phi lợi nhuận · không dùng vào mục đích thương mại, không sao chép, tải xuống khi chưa được CVCEC đồng ý · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span><span class="vne-en" lang="en"><b>View only</b> · non-profit · no commercial use, no copying or downloading without CVCEC’s permission · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span><button type="button" id="terms-go"><span class="vne-vi" lang="vi">Điều khoản · </span>Terms of use ↓</button></p>
   <main id="app" aria-live="polite"></main>
-  <section class="terms" id="terms" aria-labelledby="terms-title">
-    <div class="terms-box">
-      <h2 id="terms-title">Lưu ý về sử dụng tài liệu <span class="en">· Terms of use</span></h2>
-      <p lang="vi">Các bài học, hình ảnh và thẻ từ trên trang này được đăng tải nhằm phục vụ việc học, và có thể được dùng cho nghiên cứu về tiếng Việt như một ngoại ngữ. Các nhà nghiên cứu ngôn ngữ muốn tìm hiểu thêm xin liên hệ <a href="mailto:contact@cvcec.org">contact@cvcec.org</a>.</p>
-      <p lang="vi">Trang hoàn toàn <b>phi lợi nhuận</b>. Tài liệu <b>không được</b> sử dụng vào mục đích thương mại, và không được sao chép, tải xuống hay chia sẻ lại dưới bất kỳ hình thức nào khi chưa có sự đồng ý bằng văn bản của CVCEC. Việc chia sẻ đường link của trang thì luôn được hoan nghênh.</p>
-      <hr>
-      <p class="en">The lessons, photos and word cards on this site are published for learning, and may be used for research on Vietnamese as a foreign language. Language researchers who would like more information may contact <a href="mailto:contact@cvcec.org">contact@cvcec.org</a>.</p>
-      <p class="en">This site is entirely <b>non-profit</b>. The materials may <b>not</b> be used for any commercial purpose, and may not be copied, downloaded or shared in any form without written permission from CVCEC. Sharing the link to this page is always welcome.</p>
-    </div>
-  </section>
   <footer>
     <span><span class="vne-vi" lang="vi">Vào Bếp Nhà Em thuộc góc Ẩm thực Việt, Trường Tiếng Việt Của Em (CVCEC).</span><span class="vne-en" lang="en">Vào Bếp Nhà Em is part of the Vietnamese Food corner, Trường Tiếng Việt Của Em (CVCEC).</span></span>
     <span><span class="vne-vi" lang="vi">Liên hệ:</span><span class="vne-en" lang="en">Contact:</span> <span style="user-select:all">contact@cvcec.org</span></span>
@@ -507,9 +484,9 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <img src="img/trau-con.png" width="609" height="720" alt="">
       <div>
         <div class="bubble"><b lang="vi">Các bạn nấu giỏi quá! Đăng nhập để vào bếp tiếp với mình nhé.</b><span>Great cooking! Sign in to keep cooking with me.</span></div>
-        <h3 id="inv-h">Ready for all eight dishes?</h3>
+        <h3 id="inv-h">Ready for all the dishes?</h3>
         <p><span lang="vi">Về Nhà Em</span> is part of Trường Tiếng Việt Của Em, a non-profit project by CVCEC. Sign in once to:</p>
-        <ul><li>open all eight cooking lessons;</li><li>keep your stars and progress;</li><li>help us keep these materials safe for the community.</li></ul>
+        <ul><li>open all the cooking lessons;</li><li>keep your stars and progress;</li><li>help us keep these materials safe for the community.</li></ul>
         <div class="row"><a class="btn btn-primary" href="${esc(dangNhap(false))}" target="_top">Sign in to keep learning</a><a class="btn btn-ghost" href="${esc(dangNhap(true))}" target="_top">Create an account</a></div>
         <p class="note">Takes less than a minute.</p>
       </div></li>`}
@@ -526,7 +503,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       </div>
     </section>
     <section aria-labelledby="dish-h">
-      <p class="eyebrow"><span class="vne-vi" lang="vi">Tám món · </span>Eight dishes</p>
+      <p class="eyebrow"><span class="vne-vi" lang="vi">Các món ăn Việt · </span>Vietnamese dishes</p>
       <h2 id="dish-h">Choose a dish</h2>
       <ul class="grid">
         ${MON_AN.map((d,i)=>`<li><a class="dcard${khoaMon(i)?' locked':''}" href="${khoaMon(i)?esc(dangNhap(false))+'" target="_top':'#'+d.id}">
@@ -821,7 +798,6 @@ if (typeof module!=='undefined') module.exports={splitTone};
   }
   window.addEventListener('hashchange',route);
   document.addEventListener('ttv-che-do',route);
-  document.getElementById('terms-go').addEventListener('click',()=>document.getElementById('terms').scrollIntoView({block:'start'}));
   route();
 })();
 </script>
