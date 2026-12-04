@@ -2,19 +2,18 @@
  * ipa.js – Chuyển chữ tiếng Việt sang phiên âm IPA, giọng Hà Nội (Ẩm thực Việt, CVCEC 04-12-2026).
  * Tự viết cho Trường Tiếng Việt Của Em (CVCEC). Dùng chung cho trình duyệt (window.VNE_IPA) và Node (module.exports).
  *
- * Quy ước (một bộ duy nhất, ghi rõ để CVCEC soát):
- *  - Giọng Hà Nội (khớp giọng đọc Kore của trường). Ghi theo âm tiết, cách nhau bằng dấu cách, cả cụm đặt trong /…/.
- *  - Thanh điệu bằng chữ thanh Chao, đặt sau mỗi âm tiết (bảng THANH dưới đây, đổi một chỗ là đổi cả trang):
- *      ngang ˧ · huyền ˨˩ · sắc ˧˥ · hỏi ˧˩˧ · ngã ˧ˀ˥ · nặng ˨ˀ˩ʔ
+ * Quy ước (CVCEC duyệt 04-12-2026): GIỐNG thẻ "Bảng âm (IPA)" của cổng (cong-truong-tieng-viet, luyen-noi/bang-am.js
+ * và luyen-noi/cao-do.js) – ghi theo âm vị, giọng Hà Nội; tests/ipa.test.js đối chiếu với bang-am.js. Riêng ở đây
+ * KHÔNG ghi ʔ cho âm tiết không có phụ âm đầu (CVCEC 04-12-2026).
+ *  - Ghi theo âm tiết, cách nhau bằng dấu cách, cả cụm đặt trong /…/.
+ *  - Thanh (Kirby 2011, chữ thanh Chao, bảng THANH): ngang ˧˧ · huyền ˧˨ · sắc ˨˦ · hỏi ˧˩˨ · ngã ˧ˀ˥ · nặng ˨˩ˀ;
+ *    tiếng tắc (âm cuối p, t, c, ch): sắc ˦˥ · nặng ˨˩ (bảng THANH_TAC).
  *  - Âm đầu: b ɓ · c/k/q k · ch c · d z · đ ɗ · g/gh ɣ · gi z · h h · kh x · l l · m m · n n · ng/ngh ŋ · nh ɲ ·
- *    p p · ph f · qu kw · r z · s s · t t · th tʰ · tr c · v v · x s · không có âm đầu ʔ.
+ *    p p · ph f · qu kw · r z · s s · t t · th tʰ · tr c · v v · x s · không có phụ âm đầu: không ghi gì.
  *  - Âm chính: a aː · ă a · â ə · e ɛ · ê e · i/y i · o ɔ · ô o · ơ əː · u u · ư ɨ · iê/yê/ia/ya iə · uô/ua uə · ươ/ưa ɨə.
- *    a trước -u, -y đọc ngắn (au aw, ay aj); oo ɔː (xoong).
- *  - Âm đệm o/u → w (hoa hwaː˧, thuỷ tʰwi˧˩˧, qu kw).
- *  - Âm cuối: m n p t · ng ŋ · c k · -i/-y j · -o/-u w.
- *    Sau a: -nh ajŋ̟, -ch ajk̟ · sau ê: -nh əjŋ̟, -ch əjk̟ · sau i: -nh iŋ̟, -ch ik̟.
- *    Sau o, ô, u (không có âm cuối khác): -ng ŋ͡m, -c k͡p (môi khép: ong ɔŋ͡m, ông oŋ͡m, ung uŋ͡m, học hɔk͡p).
- *  - Không ghi dấu không bật hơi (p̚ t̚ k̚) cho dòng đọc nhanh gọn.
+ *    a trước -u, -y đọc ngắn (au aw, ay aj); oo ɔː (xoong, ngoài Bảng âm).
+ *  - Âm đệm o/u → w (hoa hwaː˧˧, thuỷ tʰwi˧˩˨, qu kw).
+ *  - Âm cuối: p p̚ · t t̚ · c k̚ · ch c̚ · m m · n n · ng ŋ · nh ɲ · -i/-y j · -o/-u w.
  *  - Từ ngoại lệ: bảng NGOAI_LE (khoá là âm tiết viết thường, NFC).
  */
 (function (goc, tao) {
@@ -23,12 +22,13 @@
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
 
-  var THANH = { ngang: "˧", huyen: "˨˩", sac: "˧˥", hoi: "˧˩˧", nga: "˧ˀ˥", nang: "˨ˀ˩ʔ" };
+  var THANH = { ngang: "˧˧", huyen: "˧˨", sac: "˨˦", hoi: "˧˩˨", nga: "˧ˀ˥", nang: "˨˩ˀ" };
+  var THANH_TAC = { sac: "˦˥", nang: "˨˩" }; // tiếng tắc (cao-do.js của cổng, MAU.tac.hanoi)
   var DAU_THANH = { "́": "sac", "̀": "huyen", "̉": "hoi", "̃": "nga", "̣": "nang" };
 
   var AM_DAU = ["ngh", "ng", "nh", "ch", "gh", "gi", "kh", "ph", "th", "tr", "qu",
     "b", "c", "d", "đ", "g", "h", "k", "l", "m", "n", "p", "r", "s", "t", "v", "x"];
-  var IPA_DAU = { "": "ʔ", ngh: "ŋ", ng: "ŋ", nh: "ɲ", ch: "c", gh: "ɣ", gi: "z", kh: "x", ph: "f", th: "tʰ", tr: "c",
+  var IPA_DAU = { "": "", ngh: "ŋ", ng: "ŋ", nh: "ɲ", ch: "c", gh: "ɣ", gi: "z", kh: "x", ph: "f", th: "tʰ", tr: "c",
     qu: "kw", b: "ɓ", c: "k", d: "z", "đ": "ɗ", g: "ɣ", h: "h", k: "k", l: "l", m: "m", n: "n", p: "p", r: "z",
     s: "s", t: "t", v: "v", x: "s" };
   var NGUYEN_AM = "aăâeêioôơuưy";
@@ -51,11 +51,12 @@
   };
   // Sau qu (âm đệm đã nằm trong kw): chỉ còn âm chính
   var CUM_SAU_QU = { a: ["", "aː", ""] };
-  var AM_CUOI = { "": "", m: "m", n: "n", p: "p", t: "t", ng: "ŋ", c: "k", nh: "ŋ̟", ch: "k̟" };
+  var AM_CUOI = { "": "", m: "m", n: "n", p: "p̚", t: "t̚", ng: "ŋ", c: "k̚", nh: "ɲ", ch: "c̚" };
+  var TAC = { p: 1, t: 1, c: 1, ch: 1 };
 
   // Ngoại lệ: âm tiết đọc khác quy tắc chính tả (giọng Hà Nội)
   var NGOAI_LE = {
-    "quốc": "kuək˧˥"   // qu + ôc: Hà Nội đọc kuək, không phải kwok͡p
+    "quốc": "kuək̚˦˥"   // qu + ôc: Hà Nội đọc kuək (Bảng âm không có tiếng này)
   };
 
   function nfc(s) { return String(s).normalize("NFC"); }
@@ -97,14 +98,9 @@
     if (dau === "qu" && dem) return null; // "quoa"… không có
     if (ban && cuoiChu) return null;       // bán âm cuối không đi với phụ âm cuối
     var cuoi = AM_CUOI[cuoiChu];
-    if (cuoiChu === "nh" || cuoiChu === "ch") {
-      if (chinh === "aː" || chinh === "a") chinh = "aj";
-      else if (chinh === "e") chinh = "əj";
-      else if (chinh !== "i") return null;
-    } else if ((cuoiChu === "ng" || cuoiChu === "c") && (chinh === "ɔ" || chinh === "o" || chinh === "u")) {
-      cuoi = cuoiChu === "ng" ? "ŋ͡m" : "k͡p";
-    }
-    return IPA_DAU[dau] + dem + chinh + ban + cuoi + THANH[t.thanh];
+    if ((cuoiChu === "nh" || cuoiChu === "ch") && ["aː", "e", "i"].indexOf(chinh) < 0) return null; // chỉ sau a, ê, i
+    var thanh = (TAC[cuoiChu] && THANH_TAC[t.thanh]) || THANH[t.thanh];
+    return IPA_DAU[dau] + dem + chinh + ban + cuoi + thanh;
   }
 
   /** Tách câu thành các âm tiết (bỏ dấu câu, số giữ nguyên dạng chữ). */
@@ -124,6 +120,6 @@
     return tachAmTiet(cau).filter(function (a) { return amTiet(a) === null; });
   }
 
-  return { ipa: ipa, amTiet: amTiet, khongDoc: khongDoc, tachThanh: tachThanh, THANH: THANH, NGOAI_LE: NGOAI_LE,
+  return { ipa: ipa, THANH_TAC: THANH_TAC, amTiet: amTiet, khongDoc: khongDoc, tachThanh: tachThanh, THANH: THANH, NGOAI_LE: NGOAI_LE,
     NHAN: { vi: "IPA (giọng Hà Nội)", en: "IPA (Hanoi pronunciation)" } };
 });
