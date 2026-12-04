@@ -72,3 +72,15 @@ Lô 12 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  thịt gà  |  Thịt gà
 0.88  Hoà mắm ruốc với nước, lọc vào nồi.  |  Hoa mắm ruốc với nước, lọc vào nồi.
 0.75  Cách làm Chè bắp.  |  Cách làm Che bắp
+1.00  Cho rau sống và mì vào bát.  |  Cho rau sống và mì vào bát
+0.00  ngâm  |  Nâm
+1.00  Luộc trứng cút, bóc vỏ rồi cho vào nồi.  |  Luộc trứng cút, bóc vỏ, rồi cho vào nồi
+0.75  Cách làm Xôi gấc.  |  Cách làm xôi gấp
+1.00  bột năng  |  Bột năng
+1.00  Gỏi cuốn  |  Gỏi cuốn?
+1.00  Pha nước chấm chua ngọt, thêm đu đủ và cà rốt.  |  pha nước chấm chua ngọt, thêm đu đủ và cà rốt
+1.00  dưa chuột  |  Dưa chuột
+1.00  gạo tấm  |  Gạo tấm
+1.00  bắp bò  |  Bắp bò
+1.00  Kẹp chả lụa và dưa chuột vào bánh.  |  Kẹp chả lụa và dưa chuột vào bánh
+1.00  Cách làm Cơm tấm.  |  Cách làm. Cơm tấm.
