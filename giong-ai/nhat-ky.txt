@@ -47,3 +47,15 @@ Lô 12 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để 
 1.00  Phi hành lá với dầu làm mỡ hành.  |  Phi hành lá với dầu, làm mỡ hành
 1.00  Tắt bếp, rắc rau ngổ và tỏi phi.  |  tắt bếp, rắc rau ngổ và tỏi phi.
 0.50  Chè bắp  |  Chế bắp!
+0.62  Đồ xôi trong chõ khoảng ba mươi phút.  |  Đổ sôi trong chỏ khoảng 30 phút
+1.00  Cách làm Gỏi cuốn.  |  Cách làm gỏi cuốn
+0.00  hoa chuối  |  Hóa chú ơi!
+1.00  quế  |  Quế?
+1.00  Phở bò  |  Phở bò
+0.86  Ninh xương bò với sả đập dập.  |  Ninh xương bò với xà đập dập
+1.00  gạo nếp  |  Gạo nếp
+0.90  Bày cơm, sườn, trứng, dưa chuột rồi chan nước mắm.  |  bầy cơm, sườn, trứng, dưa chuột, rồi chan nước mắm.
+1.00  Cho hạt bắp vào nấu đến khi mềm.  |  Cho hạt bắp vào nấu, đến khi mềm.
+1.00  Luộc tôm và thịt ba chỉ cho chín.  |  luộc tôm và thịt ba chỉ cho chín.
+1.00  Bánh mì  |  Bánh mì
+1.00  bánh mì  |  Bánh mì
