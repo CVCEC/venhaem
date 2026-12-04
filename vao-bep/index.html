@@ -131,6 +131,8 @@ a[href^="mailto:"]{padding-block:14px}
 .back{display:inline-flex;align-items:center;min-height:44px;gap:6px;font-weight:600;text-decoration:none;color:var(--ink);margin-top:4px}
 .dhero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,44px);align-items:center;padding-block:18px 8px}
 .dhero > *{min-width:0}
+.dcard .ve-mon{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.dhero .ve-mon{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:var(--r)}
 .dhero img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
 .dhero h1{font-size:clamp(38px,6vw,60px);font-weight:800;line-height:1.02;display:inline-block;padding:0 4px;margin-left:-4px}
 .dhero .en{font-size:19px;font-weight:500}
@@ -275,6 +277,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 <div class="print-only">Vào Bếp Nhà Em chỉ để xem trực tuyến tại venhaem.cvcec.org/vao-bep.<br>This page is for online viewing only.</div>
 
 <script src="am-ai.js"></script>
+<script src="../data/ve-mon.js?v=20261204"></script>
 <script>
 const MON_AN = [
  { id:'nem', vi:'Nem rán', en:'Crispy fried spring rolls', region:'Hanoi', protein:'Pork', img:'img/dish/nem.jpg',
@@ -372,6 +375,108 @@ const MON_AN = [
           ['Đổ một muôi bột vào chảo cho kêu xèo xèo.','Pour in a ladle of batter so it sizzles.'],
           ['Cho nhân và giá vào rồi gập đôi bánh.','Add the filling and bean sprouts, then fold the crêpe in half.'],
           ['Cuốn bánh với rau sống, chấm nước chấm chay.','Wrap it with herbs and dip it in vegetarian sauce.']] },
+ /* ---------- Đợt 04-12-2026 (CVCEC): 10 món mới, trải đều 3 miền. Chưa có ảnh chụp: dùng tranh vẽ (ve, data/ve-mon.js),
+    thẻ từ chữ (wtile). Nội dung CVCEC tự soạn. ---------- */
+ { id:'bun-cha', vi:'Bún chả', en:'Grilled pork with rice noodles', region:'Hanoi', protein:'Pork', ve:'bun-cha',
+   intro:"Bún chả is Hanoi's lunchtime favourite: little patties and slices of pork grilled over charcoal, served in a bowl of warm sweet-and-sour fish sauce with pickled green papaya and carrot, with cold rice noodles and fresh herbs on the side.",
+   meaning:"At noon the smoke from bún chả grills drifts along Hanoi's streets and tells everyone that lunch is ready. With each bite, people dip a little noodles and herbs into the bowl of pork and sauce. It's a dish for sitting together on low stools and chatting.",
+   words:[['thịt ba chỉ','pork belly'],['thịt lợn xay','minced pork'],['than hoa','charcoal'],['nướng','to grill'],['nước chấm','dipping sauce'],['đu đủ xanh','green papaya'],['bún','rice vermicelli'],['rau sống','fresh herbs and lettuce']],
+   steps:[['Ướp thịt ba chỉ và thịt xay với hành khô, nước mắm.','Marinate the pork belly and minced pork with shallots and fish sauce.'],
+          ['Nặn thịt xay thành những miếng chả nhỏ.','Shape the minced pork into small flat patties.'],
+          ['Nướng chả trên than hoa cho thơm.','Grill the pork over charcoal until fragrant.'],
+          ['Pha nước chấm chua ngọt, thêm đu đủ và cà rốt.','Mix a sweet-and-sour sauce and add papaya and carrot.'],
+          ['Thả chả nướng vào bát nước chấm.','Put the grilled pork into the bowl of sauce.'],
+          ['Ăn kèm bún và rau sống.','Eat it with rice noodles and fresh herbs.']] },
+ { id:'pho-bo', vi:'Phở bò', en:'Beef pho', region:'Hanoi', protein:'Beef', ve:'pho-bo',
+   intro:"Phở bò is beef pho: a clear broth simmered for hours from beef bones with charred ginger, shallots, star anise and cinnamon, poured over flat rice noodles and very thin slices of beef.",
+   meaning:"Beef pho is the original phở of Hanoi and the best-known Vietnamese dish in the world. In the North it's served simply, with spring onion, a squeeze of lime and a little chili. A good bowl starts long before dawn, when the cook puts the bones on to simmer.",
+   words:[['xương bò','beef bones'],['thịt bò','beef'],['bánh phở','flat rice noodles'],['hoa hồi','star anise'],['quế','cinnamon'],['gừng','ginger'],['hành khô','shallot'],['hành lá','spring onion']],
+   steps:[['Chần xương bò rồi rửa sạch.','Blanch the beef bones, then rinse them clean.'],
+          ['Nướng gừng và hành khô cho thơm.','Char the ginger and shallots until fragrant.'],
+          ['Ninh xương bò với gừng, hành, hoa hồi và quế.','Simmer the bones with ginger, shallots, star anise and cinnamon.'],
+          ['Lọc nước dùng và nêm nước mắm.','Strain the broth and season it with fish sauce.'],
+          ['Thái thịt bò thật mỏng.','Slice the beef very thinly.'],
+          ['Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi.','Put noodles and beef in a bowl and pour over the boiling broth.']] },
+ { id:'xoi-gac', vi:'Xôi gấc', en:'Red gấc sticky rice', region:'Northern Vietnam', protein:'Vegetarian', ve:'xoi-gac',
+   intro:"Xôi gấc is sticky rice steamed with the bright red flesh of gấc, a spiky fruit, so that every grain turns red-orange. It's soft, lightly sweet and often finished with grated coconut.",
+   meaning:"Red is the colour of luck in Vietnam, so xôi gấc appears at Tết, weddings and other happy days. Families place a plate of it on the ancestral altar to wish for a good year. Gấc ripens in winter, just in time for the Lunar New Year.",
+   words:[['gạo nếp','glutinous rice'],['quả gấc','gấc fruit'],['ngâm','to soak'],['đồ xôi','to steam sticky rice'],['chõ','steamer'],['muối','salt'],['đường','sugar'],['dừa nạo','grated coconut']],
+   steps:[['Ngâm gạo nếp trong nước qua đêm.','Soak the glutinous rice in water overnight.'],
+          ['Bổ quả gấc, lấy phần thịt đỏ.','Cut open the gấc fruit and scoop out the red flesh.'],
+          ['Trộn gạo nếp với gấc và một chút muối.','Mix the rice with the gấc and a little salt.'],
+          ['Đồ xôi trong chõ khoảng ba mươi phút.','Steam the rice in a steamer for about thirty minutes.'],
+          ['Thêm đường và dừa nạo, trộn đều.','Add sugar and grated coconut and mix well.'],
+          ['Cho xôi vào khuôn rồi bày ra đĩa.','Press the rice into a mould, then turn it out onto a plate.']] },
+ { id:'bun-bo-hue', vi:'Bún bò Huế', en:'Huế spicy beef noodle soup', region:'Huế', protein:'Beef', ve:'bun-bo-hue',
+   intro:"Bún bò Huế is a hearty noodle soup from the old royal city: a beef-bone broth scented with lemongrass and mắm ruốc (fermented shrimp paste), coloured red with chili oil, served with thick round rice noodles and slices of beef shank.",
+   meaning:"Huế was Vietnam's royal capital, and its cooking is known for being spicy and carefully balanced. Locals eat bún bò for breakfast and add banana flower, herbs and lime at the table. The smell of lemongrass tells you the bowl comes from Huế.",
+   words:[['bắp bò','beef shank'],['sả','lemongrass'],['mắm ruốc','fermented shrimp paste'],['sa tế','chili oil'],['bún','rice vermicelli'],['hoa chuối','banana flower'],['rau thơm','fragrant herbs'],['chanh','lime']],
+   steps:[['Ninh xương bò với sả đập dập.','Simmer the beef bones with crushed lemongrass.'],
+          ['Luộc bắp bò cho chín rồi thái mỏng.','Boil the beef shank until cooked, then slice it thinly.'],
+          ['Hoà mắm ruốc với nước, lọc vào nồi.','Mix the shrimp paste with water and strain it into the pot.'],
+          ['Phi sả và ớt với dầu làm sa tế.','Fry lemongrass and chili in oil to make chili oil.'],
+          ['Trần bún qua nước sôi rồi cho vào bát.','Dip the noodles in boiling water and put them in a bowl.'],
+          ['Xếp thịt bò, chan nước dùng, thêm sa tế và rau.','Add the beef, ladle over the broth, then top with chili oil and herbs.']] },
+ { id:'mi-quang', vi:'Mì Quảng', en:'Quảng Nam turmeric noodles', region:'Quảng Nam', protein:'Chicken', ve:'mi-quang',
+   intro:"Mì Quảng are wide, flat rice noodles tinted yellow with turmeric, served with only a little rich broth, chicken, quail eggs, roasted peanuts, herbs and a big crunchy sesame rice cracker.",
+   meaning:"This is the pride of Quảng Nam province, around Hội An and Đà Nẵng. Unlike phở, mì Quảng is not a soup: there's just enough broth to coat the noodles. People break the sesame cracker over the bowl and eat it with fresh greens.",
+   words:[['thịt gà','chicken'],['nghệ','turmeric'],['trứng cút','quail egg'],['lạc rang','roasted peanuts'],['bánh tráng mè','sesame rice cracker'],['mì','noodles'],['hành khô','shallot'],['rau sống','fresh herbs and lettuce']],
+   steps:[['Ướp thịt gà với nghệ, hành khô và nước mắm.','Marinate the chicken with turmeric, shallots and fish sauce.'],
+          ['Xào gà cho săn rồi thêm một ít nước.','Stir-fry the chicken until firm, then add a little water.'],
+          ['Luộc trứng cút, bóc vỏ rồi cho vào nồi.','Boil the quail eggs, peel them and add them to the pot.'],
+          ['Cho rau sống và mì vào bát.','Put the greens and noodles in a bowl.'],
+          ['Chan một ít nước dùng, xếp gà và trứng lên trên.','Spoon over a little broth and top with chicken and eggs.'],
+          ['Rắc lạc rang, bẻ bánh tráng mè vào bát.','Sprinkle with peanuts and break the sesame cracker over the bowl.']] },
+ { id:'che-bap', vi:'Chè bắp', en:'Sweet corn pudding', region:'Hội An', protein:'Vegetarian', ve:'che-bap',
+   intro:"Chè bắp is a warm, sweet pudding of fresh corn kernels cooked with a little tapioca starch until thick and glossy, then topped with salty-sweet coconut cream.",
+   meaning:"Chè is the Vietnamese name for a big family of sweet soups and puddings, eaten as a snack at any time of day. Chè bắp is famous in Hội An, where corn grows on the river island of Cẩm Nam. It's eaten warm on cool days and chilled in summer.",
+   words:[['bắp','corn (ngô in the North)'],['bột năng','tapioca starch'],['đường','sugar'],['nước cốt dừa','coconut milk'],['muối','salt'],['lá dứa','pandan leaf'],['nồi','pot'],['khuấy','to stir']],
+   steps:[['Tách hạt bắp ra khỏi lõi.','Cut the kernels off the corn cobs.'],
+          ['Đun lõi bắp với lá dứa để lấy nước ngọt.','Boil the cobs with pandan leaf for a sweet stock.'],
+          ['Cho hạt bắp vào nấu đến khi mềm.','Add the kernels and cook until soft.'],
+          ['Thêm đường, khuấy bột năng cho sánh.','Add sugar and stir in tapioca starch to thicken.'],
+          ['Đun nước cốt dừa với một chút muối.','Warm the coconut milk with a pinch of salt.'],
+          ['Múc chè ra bát, rưới nước cốt dừa lên trên.','Spoon the chè into bowls and pour coconut cream on top.']] },
+ { id:'banh-mi', vi:'Bánh mì', en:'Vietnamese baguette sandwich', region:'Saigon', protein:'Pork', ve:'banh-mi',
+   intro:"Bánh mì is a crisp, airy baguette split and filled with pâté, Vietnamese pork roll, pickled carrot and daikon, cucumber, coriander, chili and a few drops of soy sauce.",
+   meaning:"French bread came to Vietnam in the 1800s, and Vietnamese bakers made it lighter and crisper. In the mid-1900s, street sellers in Saigon began filling it with local flavours, and bánh mì became the city's favourite breakfast on the go. Today the word bánh mì is known around the world.",
+   words:[['bánh mì','baguette'],['pa tê','pâté'],['chả lụa','Vietnamese pork roll'],['đồ chua','pickled carrot and daikon'],['dưa chuột','cucumber (dưa leo in the South)'],['rau mùi','coriander'],['ớt','chili'],['xì dầu','soy sauce']],
+   steps:[['Thái cà rốt và củ cải, ngâm giấm đường làm đồ chua.','Cut carrot and daikon into strips and pickle them in vinegar and sugar.'],
+          ['Nướng lại bánh mì cho giòn.','Warm the baguette until crisp.'],
+          ['Xẻ dọc bánh mì, phết pa tê.','Split the baguette and spread pâté inside.'],
+          ['Kẹp chả lụa và dưa chuột vào bánh.','Fill it with pork roll and cucumber.'],
+          ['Thêm đồ chua, rau mùi và ớt.','Add the pickles, coriander and chili.'],
+          ['Rưới vài giọt xì dầu rồi ăn ngay.','Add a few drops of soy sauce and eat it right away.']] },
+ { id:'goi-cuon', vi:'Gỏi cuốn', en:'Fresh summer rolls', region:'Southern Vietnam', protein:'Shrimp', ve:'goi-cuon',
+   intro:"Gỏi cuốn are fresh, soft rolls: rice paper wrapped around shrimp, slices of boiled pork, rice vermicelli, lettuce and herbs, dipped in a thick hoisin and peanut sauce.",
+   meaning:"Nothing is fried, so the rolls are light and cool, just right for hot southern afternoons. You can see the pink shrimp through the thin rice paper. Rolling them is easy and fun to do together at the table.",
+   words:[['bánh tráng','rice paper'],['tôm','shrimp'],['thịt ba chỉ','pork belly'],['bún','rice vermicelli'],['xà lách','lettuce'],['rau thơm','fragrant herbs'],['tương đen','hoisin sauce'],['lạc rang','roasted peanuts (đậu phộng in the South)']],
+   steps:[['Luộc tôm và thịt ba chỉ cho chín.','Boil the shrimp and pork belly until cooked.'],
+          ['Bóc tôm, bổ đôi và thái mỏng thịt.','Peel and halve the shrimp, and slice the pork thinly.'],
+          ['Nhúng bánh tráng qua nước cho mềm.','Dip the rice paper in water to soften it.'],
+          ['Xếp rau, bún, thịt và tôm lên bánh tráng.','Lay herbs, noodles, pork and shrimp on the rice paper.'],
+          ['Cuốn chặt tay để nhân không bị rơi ra.','Roll tightly so the filling stays inside.'],
+          ['Chấm gỏi cuốn với tương đen và lạc rang.','Dip the rolls in hoisin sauce with roasted peanuts.']] },
+ { id:'com-tam', vi:'Cơm tấm', en:'Broken rice with grilled pork', region:'Saigon', protein:'Pork', ve:'com-tam',
+   intro:"Cơm tấm is broken rice topped with a lemongrass-scented grilled pork chop, a fried egg, pickles and cucumber, with sweet fish sauce spooned over and spring-onion oil on top.",
+   meaning:"Tấm are rice grains broken during milling. Farming families once ate them because they cost less than whole rice. Now cơm tấm is Saigon's best-loved everyday meal, eaten from breakfast until late at night, and the smell of pork on the grill is part of the city's streets.",
+   words:[['gạo tấm','broken rice'],['sườn nướng','grilled pork chop'],['trứng ốp la','fried egg'],['mỡ hành','spring-onion oil'],['dưa chuột','cucumber (dưa leo in the South)'],['đồ chua','pickles'],['nước mắm','fish sauce'],['sả','lemongrass']],
+   steps:[['Ướp sườn với sả, tỏi, nước mắm và đường.','Marinate the pork chops with lemongrass, garlic, fish sauce and sugar.'],
+          ['Vo gạo tấm rồi nấu cơm.','Rinse the broken rice, then cook it.'],
+          ['Nướng sườn trên than đến khi vàng thơm.','Grill the pork over charcoal until golden and fragrant.'],
+          ['Rán trứng ốp la.','Fry an egg, sunny side up.'],
+          ['Phi hành lá với dầu làm mỡ hành.','Cook spring onions in hot oil to make spring-onion oil.'],
+          ['Bày cơm, sườn, trứng, dưa chuột rồi chan nước mắm.','Plate the rice, pork, egg and cucumber, then spoon over fish sauce.']] },
+ { id:'canh-chua', vi:'Canh chua cá', en:'Sweet-and-sour fish soup', region:'Mekong Delta', protein:'Fish', ve:'canh-chua',
+   intro:"Canh chua cá is the Mekong Delta's sweet-and-sour soup: fish cooked in a tamarind broth with pineapple, tomato, okra and bean sprouts, finished with fried garlic and fragrant rice-paddy herb.",
+   meaning:"In the Delta, rivers and canals bring fish and vegetables to every kitchen, and canh chua is on the family tray almost every day, eaten with rice. Sour, sweet and salty all at once, it tastes of the southern countryside.",
+   words:[['cá','fish'],['me','tamarind'],['dứa','pineapple (thơm or khóm in the South)'],['cà chua','tomato'],['đậu bắp','okra'],['giá','bean sprouts'],['rau ngổ','rice-paddy herb (ngò om in the South)'],['tỏi phi','fried garlic']],
+   steps:[['Ngâm me với nước ấm, lọc lấy nước chua.','Soak tamarind in warm water and strain off the sour liquid.'],
+          ['Đun sôi nước me với dứa và cà chua.','Bring the tamarind water to the boil with pineapple and tomato.'],
+          ['Thả cá vào nấu đến khi chín.','Add the fish and cook until done.'],
+          ['Thêm đậu bắp và giá, nêm nước mắm và đường.','Add okra and bean sprouts, then season with fish sauce and sugar.'],
+          ['Tắt bếp, rắc rau ngổ và tỏi phi.','Turn off the heat and sprinkle with herbs and fried garlic.'],
+          ['Ăn canh chua với cơm nóng.','Eat the soup with hot rice.']] },
 ];
 if (typeof module!=='undefined') module.exports={MON_AN};
 
@@ -391,6 +496,9 @@ if (typeof module!=='undefined') module.exports={splitTone};
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const say=(t,cls)=>'<span class="vi '+(cls||'')+'" lang="vi" data-say="'+esc(t)+'">'+esc(t)+'</span>';
   const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  /* Ảnh món: món cũ có ảnh chụp (img); món mới (04-12-2026) dùng tranh vẽ SVG (ve, data/ve-mon.js) */
+  const pic=(d,extra)=>d.img?`<img src="${d.img}" width="800" height="600" ${extra||''} alt="${esc(d.vi)} (${esc(d.en)}), as typically served">`
+    :(window.VNE_VE&&d.ve?VNE_VE.the(d.ve,d.vi+' ('+d.en+'), illustration'):`<span class="wtile" role="img" aria-label="${esc(d.vi)}"><span lang="vi">${esc(d.vi)}</span></span>`);
   const card=(d,i)=>{const im=d.wimg&&d.wimg[i],w=d.words[i];return im?`<img class="wimg" src="${im}" width="600" height="600" loading="lazy" alt="${esc(w[0])}: ${esc(w[1])}">`:`<span class="wtile" role="img" aria-label="${esc(w[0])}: ${esc(w[1])}"><span lang="vi">${esc(w[0])}</span></span>`};
   /* Nhãn chỉ có tiếng Việt: hiện tiếng Anh khi người học chọn English (CSS .vne-vi/.vne-en) */
   const VN=(vi,en)=>'<span class="vne-vi" lang="vi">'+esc(vi)+'</span><span class="vne-en" lang="en">'+esc(en)+'</span>';
@@ -507,7 +615,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <h2 id="dish-h">Choose a dish</h2>
       <ul class="grid">
         ${MON_AN.map((d,i)=>`<li><a class="dcard${khoaMon(i)?' locked':''}" href="${khoaMon(i)?esc(dangNhap(false))+'" target="_top':'#'+d.id}">
-          <img src="${d.img}" width="800" height="600" loading="lazy" alt="${esc(d.vi)} (${esc(d.en)}), as typically served">
+          ${pic(d,'loading="lazy"')}
           <span class="meta"><span class="num">${VN('Món','Dish')} ${i+1} · ${reg(d.region)}</span><span class="name" lang="vi">${esc(d.vi)}</span><span class="en">${esc(d.en)}</span>
           ${thuMon(i)?'<span class="try-tag">Try it</span>':''}<span class="foot"><span class="ptag p-${d.protein.toLowerCase()}">${d.protein}</span>${khoaMon(i)?'<span class="lock-tag">Sign in to learn</span>':`<span class="stars" aria-label="${dishStars(d.id)} of 9 stars">★ ${dishStars(d.id)}/9</span>`}</span></span>
         </a></li>${thuMon(i)?moiDangNhap():''}`).join('')}
@@ -550,7 +658,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
     app.innerHTML=`
     <a class="back" href="#">← All dishes</a>
     <section class="dhero" aria-labelledby="dn">
-      <img src="${d.img}" width="800" height="600" alt="${esc(d.vi)} (${esc(d.en)}), as typically served">
+      ${pic(d)}
       <div>
         <p class="num">${VN('Món','Dish')} ${idx+1} · ${reg(d.region)} · ${d.protein}</p>
         <h1 id="dn" lang="vi" data-say="${esc(d.vi)}">${esc(d.vi)}</h1>

@@ -1,6 +1,6 @@
 # Về Nhà Em · Vào Bếp Nhà Em
 
-Trang giới thiệu chương trình **Về Nhà Em** và 8 bài học nấu ăn **Vào Bếp Nhà Em** của **Trường Tiếng Việt Của Em** – Canada Vietnam Cultural & Educational Council (CVCEC): https://venhaem.cvcec.org
+Trang giới thiệu chương trình **Về Nhà Em** và các bài học nấu ăn **Vào Bếp Nhà Em** của **Trường Tiếng Việt Của Em** – Canada Vietnam Cultural & Educational Council (CVCEC): https://venhaem.cvcec.org
 
 ## Lưu ý về sử dụng tài liệu · Terms of use
 
@@ -27,7 +27,7 @@ Các câu tiếng Việt dùng giọng AI chuẩn của trường (Google Gemini
 - Bộ mẫu chưa nạp (`window.TTV` chưa có): tệp tiếng Việt vẫn phát, tiếng Anh bỏ qua.
 - Theo quy tắc 5, trang **không hiện cách đọc (phiên âm)** dưới chữ: người học bấm để nghe tệp giọng chuẩn và đọc chữ tiếng Việt có dấu đầy đủ.
 
-- Danh sách câu: `giong-ai/can-doc.tsv` · trạng thái: `giong-ai/trang-thai.md`
+- Danh sách câu: `giong-ai/can-doc.tsv` (thêm món mới thì chạy `python3 tools/tao_can_doc.py` rồi `python3 tools/gan_am.py`; không gọi robot) · trạng thái: `giong-ai/trang-thai.md`
 - GitHub Actions (`Giọng đọc AI`) tự chạy mỗi ngày lúc 08:15 UTC cho đến khi đủ; cần secret `GEMINI_API_KEY` trong Settings → Secrets and variables → Actions.
 
 ## Ghi kết quả học (Vào Bếp Nhà Em)
@@ -40,4 +40,9 @@ Chơi xong một trò của một món, trang gọi `TTV.ghiKetQua` (bộ mẫu 
 | 2 · Nghe và chọn | `listen` | số từ chọn đúng / 6 |
 | 3 · Nói theo | `speak` | tổng sao các câu / 3 × số câu |
 
-`bai` là mã món (`nem`, `bun-moc`, `pho-ga`, `com-ga`, `pho-cuon`, `bo-la-lot`, `com-chay`, `banh-xeo-chay`), `soTroChoi: 3`, `sao` (0–3) đúng như sao trang hiện, `thoiGianGiay` tính từ lúc mở trò. Sao trên máy vẫn lưu ở khoá `vaobep-stars-v1` như cũ; không có khoá localStorage mới.
+`bai` là mã món (`id` trong `MON_AN` của `vao-bep/index.html`, ví dụ `nem`, `pho-ga`, `bun-cha`, `banh-mi`), `soTroChoi: 3`, `sao` (0–3) đúng như sao trang hiện, `thoiGianGiay` tính từ lúc mở trò. Sao trên máy vẫn lưu ở khoá `vaobep-stars-v1` như cũ; không có khoá localStorage mới.
+
+## Danh sách món và tranh vẽ (04-12-2026)
+
+- `data/danh-sach-mon.js`: kế hoạch khoảng 50 món của 3 miền (tên VI/EN, miền, nơi, một dòng mô tả, `bai` khi đã có bài). Trang chủ chia món theo miền; món chưa có bài hiện thẻ "Sắp có". Trang không ghi tổng số món.
+- `data/ve-mon.js`: tranh vẽ SVG kiểu sách tranh phẳng cho banner trang chủ (quầy món ngon) và cho các món chưa có ảnh chụp (trường `ve` trong `MON_AN`). Trâu Con chỉ dùng ảnh chính thức.

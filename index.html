@@ -9,6 +9,8 @@
 <title>Ẩm thực Việt · Vietnamese Food</title>
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
+<script src="data/danh-sach-mon.js?v=20261204"></script>
+<script src="data/ve-mon.js?v=20261204"></script>
 <style>
 /* Layout: a language-textbook page. Interlinear-gloss hero, then one calm reading column
    with photo moments; brand paper, charcoal ink, straw and wood accents, sage for "kit" panels. */
@@ -78,6 +80,24 @@ figcaption{font-size:13.5px;color:var(--ink-soft);margin-top:10px;line-height:1.
 .hero.ttv-canh{border-radius:calc(var(--r) + 6px);padding:clamp(24px,4vw,44px) clamp(16px,4vw,44px) clamp(110px,14vw,150px);margin-top:4px}
 .hero.ttv-canh .eyebrow{color:var(--ink)}
 .hero.ttv-canh .facts li{background:var(--card)}
+/* banner quầy món (04-12-2026): hiện trọn ở mọi cỡ màn hình */
+.hero figure.quay{min-width:0}
+.hero figure.quay svg{display:block;width:100%;height:auto;max-height:min(70vh,560px);margin-inline:auto}
+/* danh sách món chia 3 miền (04-12-2026) */
+.mien{margin-top:34px}
+.mien-h{display:flex;align-items:center;gap:10px;font-size:clamp(22px,3vw,28px)}
+.mien-h::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--straw);flex:none}
+.thumb .ve-mon{display:block;width:100%;height:100%}
+.sap-co{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sap-co li{min-width:0;background:color-mix(in srgb,var(--card) 70%,transparent);border:2px dashed var(--line);border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;gap:1px}
+.sap-co .dvi{font-size:18px}
+.sap-co .den{font-size:13.5px}
+.sap-co .mo{font-size:13.5px;color:var(--ink-soft);line-height:1.4;margin-top:2px}
+.sap-tag{align-self:flex-start;margin-top:6px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--paper-2);color:var(--ink)}
+@media (max-width:820px){.sap-co{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.sap-co{grid-template-columns:1fr}}
+.dlg-ve{display:block;background:var(--peach)}
+.dlg-ve svg{display:block;width:100%;max-width:400px;height:auto;margin-inline:auto}
 .visually-hidden-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* steps */
@@ -187,7 +207,8 @@ dialog#dish-dlg{border:0;padding:0;border-radius:20px;width:calc(100% - 32px);ma
 dialog#dish-dlg::backdrop{background:rgba(35,36,38,.55)}
 .dlg-in{position:relative;padding:clamp(20px,4vw,30px);display:flex;flex-direction:column;gap:14px}
 .dlg-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.dlg-x{position:absolute;top:12px;right:12px;z-index:1;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.dlg-photo[hidden],.dlg-ve[hidden]{display:none}
+.dlg-x{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .dlg-head{display:flex;flex-direction:column;gap:2px}
 .dlg-head .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .dlg-head h3{font-size:clamp(24px,4vw,30px)}
@@ -350,8 +371,27 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
     <!-- 30-11-2026 (CVCEC): phần giới thiệu, hướng dẫn chuyển sang Sổ tay hướng dẫn của cổng -->
     <p class="so-tay-dong"><a class="ttv-nut-phu ttv-nut-nho" href="https://vietclass.cvcec.org/guide-book/#goc-venhaem" data-ttv-so-tay="venhaem"><span class="vne-vi" lang="vi">Sổ tay hướng dẫn</span><span class="vne-en" lang="en">Guide book</span></a></p>
   </div>
-  <figure>
-    <img src="https://mau.cvcec.org/assets/trau-cheer.png" width="318" height="384" alt="" style="max-height:320px;width:auto;margin:0 auto;display:block;object-fit:contain">
+  <!-- 04-12-2026 (CVCEC): banner minh hoạ 2D – quầy món ngon ba miền (SVG tự vẽ; tranh món ở data/ve-mon.js).
+       Trâu Con dùng ảnh chính thức của bộ mẫu, không vẽ lại. -->
+  <figure class="quay">
+    <svg id="vne-quay" viewBox="0 0 640 610" role="img" aria-labelledby="quay-t" xmlns="http://www.w3.org/2000/svg">
+      <title id="quay-t">Quầy món ngon Việt Nam: phở, bánh mì, bún chả, bánh xèo, gỏi cuốn, cơm tấm, bún bò Huế, bánh chưng · A Vietnamese food stall</title>
+      <ellipse cx="320" cy="560" rx="300" ry="22" fill="rgba(0,0,0,.08)"/>
+      <rect x="60" y="140" width="520" height="304" style="fill:var(--ttv-kem-rom,#F8E3B0)"/>
+      <rect x="44" y="120" width="16" height="340" rx="4" style="fill:var(--ttv-goc-dam,#B5461A)"/>
+      <rect x="580" y="120" width="16" height="340" rx="4" style="fill:var(--ttv-goc-dam,#B5461A)"/>
+      <rect x="24" y="66" width="592" height="22" rx="6" style="fill:var(--ttv-goc-dam,#B5461A)"/>
+      <g style="stroke:var(--ttv-goc-dam,#B5461A);stroke-width:2"><path d="M24 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-goc,#F47B3A)"/><path d="M98 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-the,#fff)"/><path d="M172 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-goc,#F47B3A)"/><path d="M246 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-the,#fff)"/><path d="M320 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-goc,#F47B3A)"/><path d="M394 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-the,#fff)"/><path d="M468 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-goc,#F47B3A)"/><path d="M542 86 h74 v40 a18.5 14 0 0 1 -37 0 a18.5 14 0 0 1 -37 0 z" style="fill:var(--ttv-the,#fff)"/></g>
+      <rect x="52" y="292" width="536" height="12" rx="4" style="fill:var(--ttv-goc-dam,#B5461A)"/>
+      <rect x="36" y="456" width="568" height="96" rx="6" style="fill:var(--ttv-goc-dam,#B5461A)"/>
+      <path d="M48 488 H592 M48 520 H592" fill="none" style="stroke:var(--ttv-goc,#F47B3A)" stroke-width="3" opacity=".55"/>
+      <rect x="24" y="438" width="592" height="20" rx="6" style="fill:var(--ttv-goc,#F47B3A)"/>
+      <rect x="170" y="12" width="300" height="62" rx="31" style="fill:var(--ttv-the,#fff);stroke:var(--ttv-goc-dam,#B5461A)" stroke-width="4"/>
+      <text class="vne-vi" x="320" y="54" text-anchor="middle" style="font:800 30px var(--ttv-phong-tieu-de,sans-serif);fill:var(--ttv-chu,#003060)">Món ngon ba miền</text>
+      <text class="vne-en" x="320" y="54" text-anchor="middle" style="font:800 30px var(--ttv-phong-tieu-de,sans-serif);fill:var(--ttv-chu,#003060)">Tastes of Vietnam</text>
+      <g id="vne-quay-mon"></g>
+      <image href="https://mau.cvcec.org/assets/trau-cheer.png" x="0" y="438" width="140" height="169"/>
+    </svg>
   </figure>
 </section>
 
@@ -360,41 +400,9 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
     <h2 id="mon-h"><span class="vne-vi" lang="vi">Các món ăn Việt</span><span class="vne-en" lang="en">Vietnamese dishes</span></h2>
         <div class="kitchen" aria-labelledby="kitchen-h">
       <div class="kitchen-head"><p class="muted"><span class="vne-vi" lang="vi">Chạm vào một món để xem ảnh và tên món. Vào bếp để nghe, học từ và nấu từng bước.</span><span class="vne-en" lang="en">Tap a dish to see its photo and name. Open the kitchen to listen, learn words and cook step by step.</span></p></div>
-      <ol class="dishes" aria-label="Vietnamese dishes">
-        <li><button class="dish" type="button" data-dish="0" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/nem.jpg" width="800" height="600" loading="lazy" alt="Nem rán: crispy fried spring rolls, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 1 · Hà Nội</span><span class="dvi" lang="vi">Nem rán</span><span class="den">Crispy fried spring rolls</span><span class="ptag p-pork">Pork</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="1" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/bunmoc.jpg" width="800" height="600" loading="lazy" alt="Bún mọc: pork-ball noodle soup, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 2 · Hà Nội</span><span class="dvi" lang="vi">Bún mọc</span><span class="den">Pork-ball noodle soup</span><span class="ptag p-pork">Pork</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="2" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/phoga.jpg" width="800" height="600" loading="lazy" alt="Phở gà: chicken pho, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 3 · Hà Nội</span><span class="dvi" lang="vi">Phở gà</span><span class="den">Chicken pho</span><span class="ptag p-chicken">Chicken</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="3" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/comga.jpg" width="800" height="600" loading="lazy" alt="Cơm gà Hội An: Hội An chicken rice, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 4 · Hội An</span><span class="dvi" lang="vi">Cơm gà Hội An</span><span class="den">Hội An chicken rice</span><span class="ptag p-chicken">Chicken</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="4" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/phocuon.jpg" width="800" height="600" loading="lazy" alt="Phở cuốn: beef pho rolls, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 5 · Hà Nội</span><span class="dvi" lang="vi">Phở cuốn</span><span class="den">Beef pho rolls</span><span class="ptag p-beef">Beef</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="5" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/bolalot.jpg" width="800" height="600" loading="lazy" alt="Bò lá lốt: beef in betel leaves, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 6 · <span class="vne-vi" lang="vi">Cả nước</span><span class="vne-en" lang="en">Nationwide</span></span><span class="dvi" lang="vi">Bò lá lốt</span><span class="den">Beef in betel leaves</span><span class="ptag p-beef">Beef</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="6" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/comchay.jpg" width="800" height="600" loading="lazy" alt="Mâm cơm chay: a vegetarian family meal, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 7 · Hà Nội</span><span class="dvi" lang="vi">Mâm cơm chay</span><span class="den">A vegetarian family meal</span><span class="ptag p-vegetarian">Vegetarian</span></span>
-        </button></li>
-        <li><button class="dish" type="button" data-dish="7" aria-haspopup="dialog">
-          <span class="thumb"><img src="img/dish/xeochay.jpg" width="800" height="600" loading="lazy" alt="Bánh xèo chay: vegetarian sizzling crêpes, as typically served"></span>
-          <span class="dish-meta"><span class="num"><span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> 8 · <span class="vne-vi" lang="vi">Miền Trung</span><span class="vne-en" lang="en">Central Vietnam</span></span><span class="dvi" lang="vi">Bánh xèo chay</span><span class="den">Vegetarian sizzling crêpes</span><span class="ptag p-vegetarian">Vegetarian</span></span>
-        </button></li>
-      </ol>
-      <p class="photo-note">Dish photos show how each dish is typically served.</p>
+      <!-- 04-12-2026 (CVCEC): món chia theo 3 miền, vẽ từ data/danh-sach-mon.js; món chưa có bài hiện "Sắp có" -->
+      <div id="vne-mien"></div>
+      <p class="photo-note"><span class="vne-vi" lang="vi">Ảnh chụp cho thấy món ăn thường được dọn ra thế nào; các tranh vẽ chỉ để minh hoạ.</span><span class="vne-en" lang="en">Photos show how each dish is typically served; drawings are illustrations.</span></p>
       <p style="margin-top:16px"><a class="btn btn-primary" href="vao-bep/"><span class="vne-vi" lang="vi">Vào bếp học các món →</span><span class="vne-en" lang="en">Open the cooking lessons →</span></a></p>
     </div>
   </div>
@@ -733,6 +741,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 <dialog id="dish-dlg" aria-labelledby="dlg-title">
   <button class="dlg-x" type="button" id="dlg-close" aria-label="Close">×</button>
   <img class="dlg-photo" id="dlg-photo" src="img/dish/nem.jpg" width="800" height="600" alt="">
+  <div class="dlg-ve" id="dlg-ve" hidden></div>
   <div class="dlg-in">
     <div class="dlg-head"><p class="num" id="dlg-num"></p><h3 id="dlg-title" lang="vi"></h3><p class="muted" id="dlg-en"></p><div class="chips"><span class="chip" id="dlg-region"></span><span class="chip" id="dlg-protein"></span></div></div>
     <p id="dlg-blurb"></p>
@@ -774,15 +783,50 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 (function(){
 
   // dishes: thumbnails open a learning card; set "game" to a URL to switch on Learn & play
-  var DISHES=[{"vi": "Nem rán", "en": "Crispy fried spring rolls", "region": "Hà Nội", "protein": "Pork", "blurb": "Hanoi's party food: pork, glass noodles and mushrooms rolled in rice paper and fried until golden.", "team": "One person mixes the filling, everyone rolls, one person fries.", "words": [["cuốn", "to roll"], ["bánh đa nem", "rice paper for nem"], ["rán", "to fry"], ["giòn", "crispy"], ["nước chấm", "dipping sauce"]], "game": "vao-bep/#nem"}, {"vi": "Bún mọc", "en": "Pork-ball noodle soup", "region": "Hà Nội", "protein": "Pork", "blurb": "A clear pork broth with soft rice noodles and mọc, springy pork balls flecked with wood-ear mushroom.", "team": "Shape the pork balls together while the broth simmers.", "words": [["bún", "rice vermicelli"], ["mọc", "pork balls"], ["nước dùng", "broth"], ["viên", "to roll into balls"], ["hành lá", "spring onion"]], "game": "vao-bep/#bun-moc"}, {"vi": "Phở gà", "en": "Chicken pho", "region": "Hà Nội", "protein": "Chicken", "blurb": "Hanoi's favourite breakfast: a clear chicken broth scented with charred ginger and shallots, flat rice noodles, shredded chicken and finely cut lime leaves.", "team": "Char the ginger and shallots, shred the chicken, slice the herbs and build the bowls together.", "words": [["bánh phở", "flat rice noodles"], ["gà", "chicken"], ["gừng", "ginger"], ["xé", "to shred by hand"], ["lá chanh", "lime leaf"]], "game": "vao-bep/#pho-ga"}, {"vi": "Cơm gà Hội An", "en": "Hội An chicken rice", "region": "Hội An", "protein": "Chicken", "blurb": "Rice cooked in chicken broth with turmeric until golden, topped with shredded chicken tossed with onion and Vietnamese coriander.", "team": "Poach the chicken, cook the rice in its broth, then shred and toss the chicken while others pickle the papaya.", "words": [["cơm", "cooked rice"], ["nghệ", "turmeric"], ["rau răm", "Vietnamese coriander"], ["bóp", "to toss and squeeze by hand"], ["đu đủ", "papaya"]], "game": "vao-bep/#com-ga"}, {"vi": "Phở cuốn", "en": "Beef pho rolls", "region": "Hà Nội", "protein": "Beef", "blurb": "Uncut sheets of fresh pho noodle rolled around stir-fried beef and herbs, invented in Hanoi's Ngũ Xã neighbourhood by Trúc Bạch Lake.", "team": "Stir-fry the beef, then roll in pairs: one holds the noodle sheet, one fills it.", "words": [["thịt bò", "beef"], ["xào", "to stir-fry"], ["tỏi phi", "fried garlic"], ["rau mùi", "coriander"], ["chấm", "to dip"]], "game": "vao-bep/#pho-cuon"}, {"vi": "Bò lá lốt", "en": "Beef in betel leaves", "region": "Cả nước", "protein": "Beef", "blurb": "Seasoned minced beef wrapped in peppery lá lốt leaves and pan-fried until fragrant, eaten with noodles, herbs and dipping sauce.", "team": "Season the beef, wrap the little rolls around the table, then take turns at the pan.", "words": [["lá lốt", "wild betel leaf"], ["thịt bò xay", "minced beef"], ["gói", "to wrap"], ["sả", "lemongrass"], ["thơm", "fragrant"]], "game": "vao-bep/#bo-la-lot"}, {"vi": "Mâm cơm chay", "en": "A vegetarian family meal", "region": "Hà Nội", "protein": "Vegetarian", "blurb": "The everyday family tray, meat-free: tofu in tomato sauce, garlicky morning glory, a light vegetable soup and rice, shared together.", "team": "Each person cooks one dish. The youngest invites the elders to start.", "words": [["đậu phụ", "tofu (đậu hũ in the South)"], ["cà chua", "tomato"], ["rau muống", "morning glory"], ["xào tỏi", "stir-fried with garlic"], ["mời", "to invite"]], "game": "vao-bep/#com-chay"}, {"vi": "Bánh xèo chay", "en": "Vegetarian sizzling crêpes", "region": "Miền Trung", "protein": "Vegetarian", "blurb": "Crisp turmeric rice-flour crêpes filled with mushrooms and bean sprouts. Central Vietnam, especially Huế, has a long Buddhist tradition of vegetarian cooking.", "team": "Take turns pouring and flipping while the others wrap them with lettuce and herbs.", "words": [["bột gạo", "rice flour"], ["nấm", "mushroom"], ["giá", "bean sprouts"], ["đổ", "to pour"], ["xèo xèo", "the sizzling sound"]], "game": "vao-bep/#banh-xeo-chay"}];
+  var DISHES=[{"vi": "Nem rán", "en": "Crispy fried spring rolls", "region": "Hà Nội", "protein": "Pork", "blurb": "Hanoi's party food: pork, glass noodles and mushrooms rolled in rice paper and fried until golden.", "team": "One person mixes the filling, everyone rolls, one person fries.", "words": [["cuốn", "to roll"], ["bánh đa nem", "rice paper for nem"], ["rán", "to fry"], ["giòn", "crispy"], ["nước chấm", "dipping sauce"]], "game": "vao-bep/#nem", "img": "img/dish/nem.jpg"}, {"vi": "Bún mọc", "en": "Pork-ball noodle soup", "region": "Hà Nội", "protein": "Pork", "blurb": "A clear pork broth with soft rice noodles and mọc, springy pork balls flecked with wood-ear mushroom.", "team": "Shape the pork balls together while the broth simmers.", "words": [["bún", "rice vermicelli"], ["mọc", "pork balls"], ["nước dùng", "broth"], ["viên", "to roll into balls"], ["hành lá", "spring onion"]], "game": "vao-bep/#bun-moc", "img": "img/dish/bunmoc.jpg"}, {"vi": "Phở gà", "en": "Chicken pho", "region": "Hà Nội", "protein": "Chicken", "blurb": "Hanoi's favourite breakfast: a clear chicken broth scented with charred ginger and shallots, flat rice noodles, shredded chicken and finely cut lime leaves.", "team": "Char the ginger and shallots, shred the chicken, slice the herbs and build the bowls together.", "words": [["bánh phở", "flat rice noodles"], ["gà", "chicken"], ["gừng", "ginger"], ["xé", "to shred by hand"], ["lá chanh", "lime leaf"]], "game": "vao-bep/#pho-ga", "img": "img/dish/phoga.jpg"}, {"vi": "Cơm gà Hội An", "en": "Hội An chicken rice", "region": "Hội An", "protein": "Chicken", "blurb": "Rice cooked in chicken broth with turmeric until golden, topped with shredded chicken tossed with onion and Vietnamese coriander.", "team": "Poach the chicken, cook the rice in its broth, then shred and toss the chicken while others pickle the papaya.", "words": [["cơm", "cooked rice"], ["nghệ", "turmeric"], ["rau răm", "Vietnamese coriander"], ["bóp", "to toss and squeeze by hand"], ["đu đủ", "papaya"]], "game": "vao-bep/#com-ga", "img": "img/dish/comga.jpg"}, {"vi": "Phở cuốn", "en": "Beef pho rolls", "region": "Hà Nội", "protein": "Beef", "blurb": "Uncut sheets of fresh pho noodle rolled around stir-fried beef and herbs, invented in Hanoi's Ngũ Xã neighbourhood by Trúc Bạch Lake.", "team": "Stir-fry the beef, then roll in pairs: one holds the noodle sheet, one fills it.", "words": [["thịt bò", "beef"], ["xào", "to stir-fry"], ["tỏi phi", "fried garlic"], ["rau mùi", "coriander"], ["chấm", "to dip"]], "game": "vao-bep/#pho-cuon", "img": "img/dish/phocuon.jpg"}, {"vi": "Bò lá lốt", "en": "Beef in betel leaves", "region": "Cả nước", "protein": "Beef", "blurb": "Seasoned minced beef wrapped in peppery lá lốt leaves and pan-fried until fragrant, eaten with noodles, herbs and dipping sauce.", "team": "Season the beef, wrap the little rolls around the table, then take turns at the pan.", "words": [["lá lốt", "wild betel leaf"], ["thịt bò xay", "minced beef"], ["gói", "to wrap"], ["sả", "lemongrass"], ["thơm", "fragrant"]], "game": "vao-bep/#bo-la-lot", "img": "img/dish/bolalot.jpg"}, {"vi": "Mâm cơm chay", "en": "A vegetarian family meal", "region": "Hà Nội", "protein": "Vegetarian", "blurb": "The everyday family tray, meat-free: tofu in tomato sauce, garlicky morning glory, a light vegetable soup and rice, shared together.", "team": "Each person cooks one dish. The youngest invites the elders to start.", "words": [["đậu phụ", "tofu (đậu hũ in the South)"], ["cà chua", "tomato"], ["rau muống", "morning glory"], ["xào tỏi", "stir-fried with garlic"], ["mời", "to invite"]], "game": "vao-bep/#com-chay", "img": "img/dish/comchay.jpg"}, {"vi": "Bánh xèo chay", "en": "Vegetarian sizzling crêpes", "region": "Miền Trung", "protein": "Vegetarian", "blurb": "Crisp turmeric rice-flour crêpes filled with mushrooms and bean sprouts. Central Vietnam, especially Huế, has a long Buddhist tradition of vegetarian cooking.", "team": "Take turns pouring and flipping while the others wrap them with lettuce and herbs.", "words": [["bột gạo", "rice flour"], ["nấm", "mushroom"], ["giá", "bean sprouts"], ["đổ", "to pour"], ["xèo xèo", "the sizzling sound"]], "game": "vao-bep/#banh-xeo-chay", "img": "img/dish/xeochay.jpg"}, {"vi": "Bún chả", "en": "Grilled pork with rice noodles", "region": "Hà Nội", "protein": "Pork", "ve": "bun-cha", "blurb": "Hanoi's lunchtime favourite: charcoal-grilled pork in a bowl of sweet-and-sour fish sauce, with rice noodles and fresh herbs.", "team": "One person shapes the patties, one fans the grill, everyone mixes the dipping sauce.", "words": [["nướng", "to grill"], ["than hoa", "charcoal"], ["chả", "grilled pork patty"], ["nước chấm", "dipping sauce"], ["bún", "rice vermicelli"]], "game": "vao-bep/#bun-cha"}, {"vi": "Phở bò", "en": "Beef pho", "region": "Hà Nội", "protein": "Beef", "ve": "pho-bo", "blurb": "The original Hanoi phở: a clear beef broth scented with star anise and cinnamon, flat rice noodles and thin slices of beef.", "team": "Char the ginger and shallots, slice the beef, then build the bowls together.", "words": [["phở", "pho"], ["thịt bò", "beef"], ["hoa hồi", "star anise"], ["quế", "cinnamon"], ["nước dùng", "broth"]], "game": "vao-bep/#pho-bo"}, {"vi": "Xôi gấc", "en": "Red gấc sticky rice", "region": "Miền Bắc", "protein": "Vegetarian", "ve": "xoi-gac", "blurb": "Sticky rice turned red-orange by gấc fruit, a lucky dish for Tết and weddings.", "team": "Scoop out the gấc together, mix it into the rice, then take turns pressing it into the mould.", "words": [["gạo nếp", "glutinous rice"], ["quả gấc", "gấc fruit"], ["đồ xôi", "to steam sticky rice"], ["đỏ", "red"], ["dừa", "coconut"]], "game": "vao-bep/#xoi-gac"}, {"vi": "Bún bò Huế", "en": "Huế spicy beef noodle soup", "region": "Huế", "protein": "Beef", "ve": "bun-bo-hue", "blurb": "A hearty noodle soup from the old royal city, scented with lemongrass and coloured red with chili oil.", "team": "Crush the lemongrass, slice the beef, and let everyone add their own herbs and chili oil.", "words": [["sả", "lemongrass"], ["bắp bò", "beef shank"], ["sa tế", "chili oil"], ["cay", "spicy"], ["hoa chuối", "banana flower"]], "game": "vao-bep/#bun-bo-hue"}, {"vi": "Mì Quảng", "en": "Quảng Nam turmeric noodles", "region": "Quảng Nam", "protein": "Chicken", "ve": "mi-quang", "blurb": "Yellow turmeric noodles with just a little rich broth, chicken, quail eggs, peanuts and a crunchy sesame rice cracker.", "team": "Peel the quail eggs together, then each person breaks a sesame cracker over their bowl.", "words": [["mì", "noodles"], ["nghệ", "turmeric"], ["trứng cút", "quail egg"], ["lạc rang", "roasted peanuts"], ["bánh tráng mè", "sesame rice cracker"]], "game": "vao-bep/#mi-quang"}, {"vi": "Chè bắp", "en": "Sweet corn pudding", "region": "Hội An", "protein": "Vegetarian", "ve": "che-bap", "blurb": "A warm, silky sweet corn pudding from Hội An, topped with salty-sweet coconut cream.", "team": "One person cuts the corn, one stirs the pot, one pours the coconut cream.", "words": [["chè", "sweet soup"], ["bắp", "corn"], ["đường", "sugar"], ["nước cốt dừa", "coconut milk"], ["khuấy", "to stir"]], "game": "vao-bep/#che-bap"}, {"vi": "Bánh mì", "en": "Vietnamese baguette sandwich", "region": "Sài Gòn", "protein": "Pork", "ve": "banh-mi", "blurb": "A crisp, airy baguette filled with pâté, pork roll, pickles, cucumber and coriander.", "team": "Make the pickles together, then each person fills their own bánh mì.", "words": [["bánh mì", "baguette"], ["pa tê", "pâté"], ["đồ chua", "pickles"], ["rau mùi", "coriander"], ["giòn", "crispy"]], "game": "vao-bep/#banh-mi"}, {"vi": "Gỏi cuốn", "en": "Fresh summer rolls", "region": "Miền Nam", "protein": "Shrimp", "ve": "goi-cuon", "blurb": "Soft rice paper rolled round shrimp, pork, noodles and herbs, dipped in hoisin and peanut sauce.", "team": "Set out the fillings in the middle of the table and everyone rolls their own.", "words": [["cuốn", "to roll"], ["bánh tráng", "rice paper"], ["tôm", "shrimp"], ["rau thơm", "fragrant herbs"], ["chấm", "to dip"]], "game": "vao-bep/#goi-cuon"}, {"vi": "Cơm tấm", "en": "Broken rice with grilled pork", "region": "Sài Gòn", "protein": "Pork", "ve": "com-tam", "blurb": "Saigon's everyday favourite: broken rice with a grilled pork chop, fried egg, pickles and sweet fish sauce.", "team": "One person grills, one fries the eggs, one plates the rice and cucumber.", "words": [["cơm tấm", "broken rice"], ["sườn nướng", "grilled pork chop"], ["trứng ốp la", "fried egg"], ["mỡ hành", "spring-onion oil"], ["nước mắm", "fish sauce"]], "game": "vao-bep/#com-tam"}, {"vi": "Canh chua cá", "en": "Sweet-and-sour fish soup", "region": "Miền Tây", "protein": "Fish", "ve": "canh-chua", "blurb": "The Mekong Delta's tamarind soup with fish, pineapple, tomato, okra and bean sprouts.", "team": "Cut the vegetables together, then taste and balance the sour, sweet and salty.", "words": [["canh", "soup"], ["chua", "sour"], ["me", "tamarind"], ["dứa", "pineapple"], ["đậu bắp", "okra"]], "game": "vao-bep/#canh-chua"}];
+  /* 04-12-2026 (CVCEC): danh sách món chia 3 miền (data/danh-sach-mon.js). Món có bài (trường "bai") là thẻ bấm mở hộp món
+     như trước; món chưa có bài hiện thẻ "Sắp có". Không ghi tổng số món. */
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function VN(vi,en){return '<span class="vne-vi" lang="vi">'+esc(vi)+'</span><span class="vne-en" lang="en">'+esc(en)+'</span>'}
+  var DS=window.VNE_DANH_SACH||[], MIEN=window.VNE_MIEN||[], VE=window.VNE_VE;
+  function chiSo(bai){for(var k=0;k<DISHES.length;k++){if(DISHES[k].game==='vao-bep/#'+bai)return k}return -1}
+  function anh(d){
+    if(d.img) return '<img src="'+d.img+'" width="800" height="600" loading="lazy" alt="'+esc(d.vi)+': '+esc(d.en.charAt(0).toLowerCase()+d.en.slice(1))+', as typically served">';
+    return VE&&d.ve?VE.the(d.ve,d.vi+': '+d.en+' (illustration)'):'';
+  }
+  var hop=document.getElementById('vne-mien');
+  if(hop&&DS.length){
+    hop.innerHTML=MIEN.map(function(m){
+      var mon=DS.filter(function(x){return x.mien===m.id}), co=[], sap=[];
+      mon.forEach(function(x){var k=x.bai?chiSo(x.bai):-1; if(k>=0)co.push([x,k]); else sap.push(x)});
+      co.sort(function(a,b){return a[1]-b[1]});
+      return '<div class="mien" aria-labelledby="mien-'+m.id+'"><h3 class="mien-h" id="mien-'+m.id+'">'+VN(m.vi,m.en)+'</h3>'
+        +(co.length?'<ol class="dishes" aria-label="'+esc(m.en)+'">'+co.map(function(p){var x=p[0],k=p[1],d=DISHES[k];
+          return '<li><button class="dish" type="button" data-dish="'+k+'" aria-haspopup="dialog"><span class="thumb">'+anh(d)+'</span>'
+            +'<span class="dish-meta"><span class="num">'+VN('Món','Dish')+' '+(k+1)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="dvi" lang="vi">'+esc(d.vi)+'</span><span class="den">'+esc(d.en)+'</span><span class="ptag p-'+d.protein.toLowerCase()+'">'+esc(d.protein)+'</span></span></button></li>'}).join('')+'</ol>':'')
+        +(sap.length?'<ul class="sap-co" aria-label="'+esc(m.en)+': coming soon">'+sap.map(function(x){
+          return '<li><span class="dvi" lang="vi">'+esc(x.vi)+'</span><span class="den">'+esc(x.en)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="mo">'+VN(x.moVi,x.moEn)+'</span><span class="sap-tag">'+VN('Sắp có','Coming soon')+'</span></li>'}).join('')+'</ul>':'')
+        +'</div>';
+    }).join('');
+  }
+  /* banner: xếp 8 món nổi tiếng lên quầy (2 hàng × 4) */
+  var quay=document.getElementById('vne-quay-mon');
+  if(quay&&VE){
+    var BAY=['pho-bo','banh-mi','bun-cha','banh-xeo','goi-cuon','com-tam','bun-bo-hue','banh-chung'];
+    quay.innerHTML=BAY.map(function(id,i){var x=62+(i%4)*130, y=i<4?200:348;
+      return '<g transform="translate('+x+' '+y+') scale(1.05)">'+VE.mon[id]+'</g>'}).join('');
+  }
+
   var dlg=document.getElementById('dish-dlg');
   function el(id){return document.getElementById(id)}
   function openDish(i,btn){
     var d=DISHES[i];
     el('dlg-num').innerHTML='<span class="vne-vi" lang="vi">Món</span><span class="vne-en" lang="en">Dish</span> '+(i+1);
-    el('dlg-title').textContent=d.vi; el('dlg-en').textContent=d.en; var RG={'Cả nước':'Nationwide','Miền Trung':'Central Vietnam'};el('dlg-region').innerHTML=RG[d.region]?'<span class="vne-vi" lang="vi">'+d.region+'</span><span class="vne-en" lang="en">'+RG[d.region]+'</span>':d.region; el('dlg-protein').textContent=d.protein;
+    el('dlg-title').textContent=d.vi; el('dlg-en').textContent=d.en; var RG={'Cả nước':'Nationwide','Miền Trung':'Central Vietnam','Miền Bắc':'Northern Vietnam','Miền Nam':'Southern Vietnam','Miền Tây':'Mekong Delta','Sài Gòn':'Saigon'};el('dlg-region').innerHTML=RG[d.region]?'<span class="vne-vi" lang="vi">'+d.region+'</span><span class="vne-en" lang="en">'+RG[d.region]+'</span>':d.region; el('dlg-protein').textContent=d.protein;
     el('dlg-blurb').textContent=d.blurb; el('dlg-team').textContent=d.team;
-    var im=btn.querySelector('img'); var ph=el('dlg-photo'); ph.src=im.getAttribute('src'); ph.alt=im.alt;
+    var im=btn.querySelector('img'), ph=el('dlg-photo'), ve=el('dlg-ve'), sv=btn.querySelector('svg');
+    if(im){ph.hidden=false;ve.hidden=true;ve.innerHTML='';ph.src=im.getAttribute('src');ph.alt=im.alt}
+    else{ph.hidden=true;ve.hidden=false;ve.innerHTML=sv?sv.outerHTML:''}
     var ul=el('dlg-words'); ul.innerHTML='';
     d.words.forEach(function(w){var li=document.createElement('li');var b=document.createElement('b');b.lang='vi';b.textContent=w[0];var sp=document.createElement('span');sp.textContent=w[1];li.appendChild(b);li.appendChild(sp);ul.appendChild(li)});
     var g=el('dlg-game'); g.innerHTML='';
@@ -802,7 +846,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 
 
 <script>
-/* Học thử (khách chưa đăng nhập, mở trong cổng): Món 1 mở, Món 2–8 mời đăng nhập; dải mời nằm ngay sau Món 1.
+/* Học thử (khách chưa đăng nhập, mở trong cổng): Món 1 mở, các món khác mời đăng nhập; dải mời nằm ngay sau Món 1.
    Chế độ học do cổng báo qua bộ mẫu chung (TTV.cheDoHoc(), sự kiện "ttv-che-do"). */
 (function(){
   function cheDo(){return (window.TTV&&TTV.cheDoHoc)?TTV.cheDoHoc():null}
@@ -821,7 +865,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
     if(thu){
       var inv=document.getElementById('tpl-invite').content.firstElementChild.cloneNode(true);
       inv.querySelector('[data-dang-nhap]').href=dangNhap(false); inv.querySelector('[data-dang-ky]').href=dangNhap(true);
-      var first=document.querySelector('.dishes > li'); first.parentNode.insertBefore(inv, first.nextSibling);
+      var b0=document.querySelector('.dish[data-dish="0"]'), first=b0&&b0.closest('li'); if(first) first.parentNode.insertBefore(inv, first.nextSibling);
     }
   }
   // Món đang khoá: hộp món vẫn mở để xem từ, nhưng nút bài học thành nút đăng nhập

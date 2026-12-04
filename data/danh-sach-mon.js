@@ -1,0 +1,125 @@
+/* Danh sách món ăn Việt của góc Ẩm thực Việt (kế hoạch CVCEC 04-12-2026, khoảng 50 món, cân đối 3 miền).
+   Món có thật, phổ biến; không món có rượu/bia làm thành phần chính, không thịt chó/mèo, không thú hoang dã.
+   Trường:
+     id     mã món (chữ thường, gạch nối)
+     vi/en  tên tiếng Việt / tiếng Anh
+     mien   "bac" | "trung" | "nam"
+     noi    nơi nổi tiếng (tiếng Việt), noiEn (tiếng Anh)
+     moVi / moEn  một dòng mô tả
+     bai    mã bài Vào Bếp (vao-bep/#<bai>) khi đã có bài; không có thì trang chủ hiện thẻ "Sắp có"
+   Thêm bài mới: soạn món trong MON_AN của vao-bep/index.html rồi điền "bai" ở đây.
+   Trang không ghi tổng số món cố định (CVCEC 04-12-2026). */
+if (typeof window === "undefined") globalThis.window = globalThis;
+window.VNE_MIEN = [
+  { id: 'bac',   vi: 'Miền Bắc',  en: 'The North' },
+  { id: 'trung', vi: 'Miền Trung', en: 'The Centre' },
+  { id: 'nam',   vi: 'Miền Nam',  en: 'The South' }
+];
+window.VNE_DANH_SACH = [
+  /* ---------- Miền Bắc ---------- */
+  { id: 'pho-bo', vi: 'Phở bò', en: 'Beef pho', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'pho-bo',
+    moVi: 'Nước dùng xương bò thơm hồi quế, bánh phở mềm và thịt bò thái mỏng.', moEn: 'Clear beef-bone broth with star anise, flat rice noodles and thin slices of beef.' },
+  { id: 'pho-ga', vi: 'Phở gà', en: 'Chicken pho', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'pho-ga',
+    moVi: 'Nước dùng gà trong, thơm gừng nướng, ăn với gà xé và lá chanh.', moEn: 'Clear chicken broth with charred ginger, shredded chicken and lime leaf.' },
+  { id: 'bun-cha', vi: 'Bún chả', en: 'Grilled pork with rice noodles', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'bun-cha',
+    moVi: 'Chả nướng than hoa trong bát nước chấm chua ngọt, ăn với bún và rau sống.', moEn: 'Charcoal-grilled pork in sweet-and-sour sauce with rice noodles and herbs.' },
+  { id: 'nem-ran', vi: 'Nem rán', en: 'Crispy fried spring rolls', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'nem',
+    moVi: 'Nhân thịt, miến, mộc nhĩ cuốn bánh đa nem, rán vàng giòn.', moEn: 'Pork, glass noodles and mushrooms rolled in rice paper and fried golden.' },
+  { id: 'bun-moc', vi: 'Bún mọc', en: 'Pork-ball noodle soup', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'bun-moc',
+    moVi: 'Nước dùng xương trong với bún và những viên mọc mềm.', moEn: 'Clear pork broth with rice vermicelli and soft pork balls.' },
+  { id: 'pho-cuon', vi: 'Phở cuốn', en: 'Beef pho rolls', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'pho-cuon',
+    moVi: 'Bánh phở tấm cuốn thịt bò xào và rau thơm, chấm nước chua ngọt.', moEn: 'Fresh pho sheets rolled round stir-fried beef and herbs.' },
+  { id: 'mam-com-chay', vi: 'Mâm cơm chay', en: 'A vegetarian family meal', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi', bai: 'com-chay',
+    moVi: 'Đậu phụ sốt cà chua, rau muống xào tỏi, canh rau và cơm trắng.', moEn: 'Tofu in tomato sauce, garlicky morning glory, vegetable soup and rice.' },
+  { id: 'xoi-gac', vi: 'Xôi gấc', en: 'Red gấc sticky rice', mien: 'bac', noi: 'Miền Bắc', noiEn: 'Northern Vietnam', bai: 'xoi-gac',
+    moVi: 'Xôi nếp đỏ tươi nhờ quả gấc, món may mắn ngày Tết và ngày cưới.', moEn: 'Sticky rice turned red by gấc fruit, a lucky dish for Tết and weddings.' },
+  { id: 'banh-cuon', vi: 'Bánh cuốn', en: 'Steamed rice rolls', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Bánh tráng hấp mỏng cuốn thịt và mộc nhĩ, rắc hành phi.', moEn: 'Thin steamed rice sheets rolled round pork and wood-ear mushroom.' },
+  { id: 'banh-chung', vi: 'Bánh chưng', en: 'Square sticky rice cake', mien: 'bac', noi: 'Miền Bắc', noiEn: 'Northern Vietnam',
+    moVi: 'Gạo nếp, đậu xanh, thịt lợn gói lá dong vuông vức, bánh của ngày Tết.', moEn: 'Sticky rice, mung beans and pork wrapped in green leaves for Tết.' },
+  { id: 'cha-ca', vi: 'Chả cá Lã Vọng', en: 'Turmeric fish with dill', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Cá ướp nghệ rán trên chảo nóng với thì là và hành lá.', moEn: 'Turmeric fish sizzled at the table with dill and spring onion.' },
+  { id: 'bun-thang', vi: 'Bún thang', en: 'Hanoi noodle soup with egg and chicken', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Bún với trứng tráng thái sợi, gà xé, giò lụa và nước dùng trong.', moEn: 'Rice noodles with shredded omelette, chicken and pork roll in clear broth.' },
+  { id: 'bun-rieu', vi: 'Bún riêu cua', en: 'Crab and tomato noodle soup', mien: 'bac', noi: 'Miền Bắc', noiEn: 'Northern Vietnam',
+    moVi: 'Nước dùng cua đồng chua nhẹ vị cà chua, ăn với bún và rau sống.', moEn: 'Freshwater-crab and tomato broth with rice noodles and herbs.' },
+  { id: 'xoi-xeo', vi: 'Xôi xéo', en: 'Sticky rice with mung bean', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Xôi vàng nghệ phủ đậu xanh và hành phi, bữa sáng quen thuộc.', moEn: 'Yellow sticky rice topped with mung bean and crispy shallots.' },
+  { id: 'banh-tom', vi: 'Bánh tôm Hồ Tây', en: 'West Lake shrimp fritters', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Khoai lang sợi và tôm chiên giòn, ăn với rau sống và nước chấm.', moEn: 'Crispy sweet-potato and shrimp fritters with herbs and dipping sauce.' },
+  { id: 'chao-suon', vi: 'Cháo sườn', en: 'Pork rib rice porridge', mien: 'bac', noi: 'Hà Nội', noiEn: 'Hanoi',
+    moVi: 'Cháo gạo mịn nấu với sườn, ăn kèm quẩy giòn.', moEn: 'Smooth rice porridge cooked with pork ribs, eaten with fried dough sticks.' },
+  { id: 'banh-da-cua', vi: 'Bánh đa cua', en: 'Hải Phòng crab noodle soup', mien: 'bac', noi: 'Hải Phòng', noiEn: 'Hải Phòng',
+    moVi: 'Sợi bánh đa đỏ trong nước dùng cua đồng, rau muống và chả lá lốt.', moEn: 'Red rice noodles in crab broth with morning glory.' },
+
+  /* ---------- Miền Trung ---------- */
+  { id: 'bun-bo-hue', vi: 'Bún bò Huế', en: 'Huế spicy beef noodle soup', mien: 'trung', noi: 'Huế', noiEn: 'Huế', bai: 'bun-bo-hue',
+    moVi: 'Nước dùng thơm sả và mắm ruốc, sợi bún to, thịt bò và sa tế.', moEn: 'Lemongrass and shrimp-paste broth, thick noodles, beef and chili oil.' },
+  { id: 'mi-quang', vi: 'Mì Quảng', en: 'Quảng Nam turmeric noodles', mien: 'trung', noi: 'Quảng Nam', noiEn: 'Quảng Nam', bai: 'mi-quang',
+    moVi: 'Sợi mì vàng, ít nước dùng, thịt gà, trứng cút, lạc rang và bánh tráng mè.', moEn: 'Yellow noodles with a little broth, chicken, quail eggs, peanuts and a sesame cracker.' },
+  { id: 'che-bap', vi: 'Chè bắp', en: 'Sweet corn pudding', mien: 'trung', noi: 'Hội An', noiEn: 'Hội An', bai: 'che-bap',
+    moVi: 'Chè bắp ngọt dịu, sánh mịn, rưới nước cốt dừa béo.', moEn: 'Sweet, silky corn pudding with coconut cream.' },
+  { id: 'com-ga-hoi-an', vi: 'Cơm gà Hội An', en: 'Hội An chicken rice', mien: 'trung', noi: 'Hội An', noiEn: 'Hội An', bai: 'com-ga',
+    moVi: 'Cơm vàng nấu nước gà với nghệ, gà xé bóp hành và rau răm.', moEn: 'Golden turmeric rice cooked in chicken broth, with shredded chicken.' },
+  { id: 'banh-xeo-chay', vi: 'Bánh xèo chay', en: 'Vegetarian sizzling crêpes', mien: 'trung', noi: 'Miền Trung', noiEn: 'Central Vietnam', bai: 'banh-xeo-chay',
+    moVi: 'Bánh vàng giòn nhân nấm, đậu phụ và giá, cuốn rau sống.', moEn: 'Crisp turmeric crêpes with mushrooms, tofu and bean sprouts.' },
+  { id: 'cao-lau', vi: 'Cao lầu', en: 'Hội An pork noodles', mien: 'trung', noi: 'Hội An', noiEn: 'Hội An',
+    moVi: 'Sợi mì dai, thịt xá xíu, rau sống và tóp mỡ giòn.', moEn: 'Chewy noodles with sliced pork, fresh greens and crunchy croutons.' },
+  { id: 'banh-beo', vi: 'Bánh bèo', en: 'Steamed rice cakes in little dishes', mien: 'trung', noi: 'Huế', noiEn: 'Huế',
+    moVi: 'Bánh gạo hấp trong chén nhỏ, rắc tôm chấy và mỡ hành.', moEn: 'Tiny steamed rice cakes topped with dried shrimp and spring-onion oil.' },
+  { id: 'banh-bot-loc', vi: 'Bánh bột lọc', en: 'Tapioca dumplings with shrimp', mien: 'trung', noi: 'Huế', noiEn: 'Huế',
+    moVi: 'Vỏ bánh trong veo nhân tôm thịt, gói lá chuối.', moEn: 'Clear, chewy tapioca dumplings filled with shrimp and pork.' },
+  { id: 'banh-nam', vi: 'Bánh nậm', en: 'Flat rice dumplings in banana leaf', mien: 'trung', noi: 'Huế', noiEn: 'Huế',
+    moVi: 'Bột gạo mỏng phết tôm thịt, gói dẹt trong lá chuối rồi hấp.', moEn: 'Thin rice batter with shrimp and pork, steamed flat in banana leaf.' },
+  { id: 'com-hen', vi: 'Cơm hến', en: 'Rice with baby clams', mien: 'trung', noi: 'Huế', noiEn: 'Huế',
+    moVi: 'Cơm nguội trộn hến xào, rau thơm, lạc rang và bánh tráng giòn.', moEn: 'Cool rice mixed with stir-fried baby clams, herbs, peanuts and crackers.' },
+  { id: 'nem-lui', vi: 'Nem lụi', en: 'Lemongrass pork skewers', mien: 'trung', noi: 'Huế', noiEn: 'Huế',
+    moVi: 'Thịt lợn quết quấn quanh que sả, nướng thơm, cuốn bánh tráng.', moEn: 'Pork paste grilled on lemongrass sticks and wrapped in rice paper.' },
+  { id: 'bun-cha-ca', vi: 'Bún chả cá', en: 'Fish-cake noodle soup', mien: 'trung', noi: 'Đà Nẵng', noiEn: 'Đà Nẵng',
+    moVi: 'Nước dùng ngọt vị cá, chả cá chiên và hấp, bí đỏ, bún.', moEn: 'Sweet fish broth with fried and steamed fish cakes, pumpkin and noodles.' },
+  { id: 'banh-trang-cuon-thit-heo', vi: 'Bánh tráng cuốn thịt heo', en: 'Rice paper rolls with pork', mien: 'trung', noi: 'Đà Nẵng', noiEn: 'Đà Nẵng',
+    moVi: 'Thịt lợn luộc thái mỏng cuốn bánh tráng với rau sống, chấm mắm nêm.', moEn: 'Boiled pork and herbs rolled in rice paper, dipped in anchovy sauce.' },
+  { id: 'banh-canh-ca-loc', vi: 'Bánh canh cá lóc', en: 'Thick noodle soup with snakehead fish', mien: 'trung', noi: 'Quảng Trị', noiEn: 'Quảng Trị',
+    moVi: 'Sợi bánh canh dai trong nước dùng cá lóc đậm đà, rắc hành ngò.', moEn: 'Thick, chewy noodles in a rich snakehead-fish broth.' },
+  { id: 'banh-can', vi: 'Bánh căn', en: 'Mini rice cakes from clay moulds', mien: 'trung', noi: 'Nha Trang', noiEn: 'Nha Trang',
+    moVi: 'Bánh gạo nhỏ đổ khuôn đất, nhân trứng hoặc tôm, chấm nước mắm.', moEn: 'Little rice cakes from clay moulds with egg or shrimp.' },
+  { id: 'banh-it-la-gai', vi: 'Bánh ít lá gai', en: 'Black sticky rice cakes', mien: 'trung', noi: 'Bình Định', noiEn: 'Bình Định',
+    moVi: 'Bánh nếp đen màu lá gai, nhân đậu xanh dừa, gói lá chuối.', moEn: 'Dark sticky rice cakes with a mung bean and coconut filling.' },
+  { id: 'banh-hoi', vi: 'Bánh hỏi', en: 'Woven rice vermicelli', mien: 'trung', noi: 'Bình Định', noiEn: 'Bình Định',
+    moVi: 'Bánh hỏi sợi nhỏ đan thành tấm, rưới mỡ hành, ăn với thịt nướng.', moEn: 'Fine rice vermicelli woven into sheets, with spring-onion oil and grilled meat.' },
+
+  /* ---------- Miền Nam ---------- */
+  { id: 'banh-mi', vi: 'Bánh mì', en: 'Vietnamese baguette sandwich', mien: 'nam', noi: 'Sài Gòn', noiEn: 'Saigon', bai: 'banh-mi',
+    moVi: 'Bánh mì giòn kẹp pa tê, chả lụa, đồ chua, dưa chuột và rau mùi.', moEn: 'Crisp baguette with pâté, pork roll, pickles, cucumber and coriander.' },
+  { id: 'goi-cuon', vi: 'Gỏi cuốn', en: 'Fresh summer rolls', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam', bai: 'goi-cuon',
+    moVi: 'Bánh tráng cuốn tôm, thịt, bún và rau, chấm tương đen.', moEn: 'Rice paper rolled round shrimp, pork, noodles and herbs.' },
+  { id: 'com-tam', vi: 'Cơm tấm', en: 'Broken rice with grilled pork', mien: 'nam', noi: 'Sài Gòn', noiEn: 'Saigon', bai: 'com-tam',
+    moVi: 'Cơm tấm với sườn nướng, trứng ốp la, mỡ hành và nước mắm.', moEn: 'Broken rice with grilled pork chop, fried egg and spring-onion oil.' },
+  { id: 'canh-chua-ca', vi: 'Canh chua cá', en: 'Sweet-and-sour fish soup', mien: 'nam', noi: 'Miền Tây', noiEn: 'Mekong Delta', bai: 'canh-chua',
+    moVi: 'Canh chua me với cá, dứa, cà chua, đậu bắp và giá.', moEn: 'Tamarind soup with fish, pineapple, tomato, okra and bean sprouts.' },
+  { id: 'bo-la-lot', vi: 'Bò lá lốt', en: 'Beef in betel leaves', mien: 'nam', noi: 'Cả nước', noiEn: 'Nationwide', bai: 'bo-la-lot',
+    moVi: 'Thịt bò ướp sả cuốn lá lốt, áp chảo thơm lừng.', moEn: 'Lemongrass beef wrapped in betel leaves and pan-fried.' },
+  { id: 'hu-tieu', vi: 'Hủ tiếu Nam Vang', en: 'Phnom Penh-style noodle soup', mien: 'nam', noi: 'Sài Gòn', noiEn: 'Saigon',
+    moVi: 'Sợi hủ tiếu dai với nước dùng xương ngọt, tôm, thịt và gan.', moEn: 'Chewy rice noodles in sweet pork broth with shrimp and pork.' },
+  { id: 'ca-kho-to', vi: 'Cá kho tộ', en: 'Caramelised fish in a clay pot', mien: 'nam', noi: 'Miền Tây', noiEn: 'Mekong Delta',
+    moVi: 'Cá kho nước màu trong nồi đất, mặn ngọt, ăn với cơm nóng.', moEn: 'Fish braised in caramel sauce in a clay pot, eaten with rice.' },
+  { id: 'thit-kho-trung', vi: 'Thịt kho trứng', en: 'Braised pork and eggs', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam',
+    moVi: 'Thịt lợn và trứng kho nước dừa, món không thể thiếu ngày Tết.', moEn: 'Pork and eggs braised in coconut water, a Tết favourite.' },
+  { id: 'banh-khot', vi: 'Bánh khọt', en: 'Crispy mini pancakes', mien: 'nam', noi: 'Vũng Tàu', noiEn: 'Vũng Tàu',
+    moVi: 'Bánh nhỏ giòn rụm với tôm, cuốn rau sống chấm nước mắm.', moEn: 'Small crisp pancakes with shrimp, wrapped in lettuce and herbs.' },
+  { id: 'cha-gio', vi: 'Chả giò', en: 'Southern fried spring rolls', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam',
+    moVi: 'Chả giò miền Nam cuốn bánh tráng, chiên vàng, ăn với bún.', moEn: 'Southern spring rolls fried golden and eaten with noodles.' },
+  { id: 'banh-tet', vi: 'Bánh tét', en: 'Round sticky rice cake', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam',
+    moVi: 'Bánh nếp hình trụ gói lá chuối, nhân đậu xanh và thịt, bánh ngày Tết.', moEn: 'Cylinder-shaped sticky rice cake in banana leaf, made for Tết.' },
+  { id: 'bun-thit-nuong', vi: 'Bún thịt nướng', en: 'Grilled pork vermicelli', mien: 'nam', noi: 'Sài Gòn', noiEn: 'Saigon',
+    moVi: 'Bún với thịt nướng, rau sống, lạc rang và nước mắm chua ngọt.', moEn: 'Rice noodles with grilled pork, herbs, peanuts and fish sauce.' },
+  { id: 'banh-pia', vi: 'Bánh pía', en: 'Sóc Trăng flaky pastry', mien: 'nam', noi: 'Sóc Trăng', noiEn: 'Sóc Trăng',
+    moVi: 'Bánh vỏ nhiều lớp mỏng, nhân đậu xanh và sầu riêng.', moEn: 'Flaky layered pastry filled with mung bean and durian.' },
+  { id: 'che-ba-mau', vi: 'Chè ba màu', en: 'Three-colour sweet drink', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam',
+    moVi: 'Đậu đỏ, đậu xanh, thạch lá dứa và nước cốt dừa với đá.', moEn: 'Red beans, mung beans and pandan jelly with coconut milk and ice.' },
+  { id: 'banh-da-lon', vi: 'Bánh da lợn', en: 'Layered steamed cake', mien: 'nam', noi: 'Miền Nam', noiEn: 'Southern Vietnam',
+    moVi: 'Bánh hấp nhiều lớp xanh lá dứa và vàng đậu xanh, dẻo thơm.', moEn: 'Soft steamed cake in pandan-green and mung-bean-yellow layers.' },
+  { id: 'bo-kho', vi: 'Bò kho', en: 'Vietnamese beef stew', mien: 'nam', noi: 'Sài Gòn', noiEn: 'Saigon',
+    moVi: 'Thịt bò hầm sả, hồi, cà rốt, ăn với bánh mì hoặc hủ tiếu.', moEn: 'Beef stewed with lemongrass, star anise and carrot, eaten with bread.' }
+];
+if (typeof module !== 'undefined') module.exports = { VNE_MIEN: window.VNE_MIEN, VNE_DANH_SACH: window.VNE_DANH_SACH };
