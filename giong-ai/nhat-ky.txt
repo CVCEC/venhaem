@@ -10,3 +10,15 @@
 0.89  Xào gà cho săn rồi thêm một ít nước.  |  xào gà cho xanh rồi thêm một ít nước
 0.67  bánh tráng mè  |  Bánh chẳng mè
 0.75  Cách làm Bún chả.  |  Cách làm bún cha
+1.00  Trần bún qua nước sôi rồi cho vào bát.  |  Trần bún qua nước sôi, rồi cho vào bát.
+1.00  Thả cá vào nấu đến khi chín.  |  Thả cá vào, nấu đến khi chín.
+0.33  thịt ba chỉ  |  thịt bá chì
+0.00  chõ  |  Chào!
+0.92  Ướp thịt ba chỉ và thịt xay với hành khô, nước mắm.  |  ướp thịt ba chỉ và thịt say với hành khô, nước mắm
+1.00  Thêm đậu bắp và giá, nêm nước mắm và đường.  |  thêm đậu bắp và giá, nêm nước mắm và đường.
+1.00  Cách làm Bánh mì.  |  Cách làm bánh mì
+1.00  Vo gạo tấm rồi nấu cơm.  |  Vo gạo tấm rồi nấu cơm
+1.00  Luộc bắp bò cho chín rồi thái mỏng.  |  Luộc bắp bò cho chín rồi thái mỏng
+0.50  Bún chả  |  Bún chà
+1.00  dứa  |  Dứa
+0.88  Rưới vài giọt xì dầu rồi ăn ngay.  |  dưới vài giọt xì dầu rồi ăn ngay.
