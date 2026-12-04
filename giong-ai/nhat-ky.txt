@@ -59,3 +59,16 @@ Lô 12 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để 
 1.00  Luộc tôm và thịt ba chỉ cho chín.  |  luộc tôm và thịt ba chỉ cho chín.
 1.00  Bánh mì  |  Bánh mì
 1.00  bánh mì  |  Bánh mì
+Lô 12 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.00  chả lụa  |  Chà Lô
+1.00  tôm  |  TÔM
+0.89  Ngâm me với nước ấm, lọc lấy nước chua.  |  Ngâm me với nước ẩm, lọc lấy nước chua.
+1.00  Bún bò Huế  |  Bún Bò Huế
+1.00  hoa hồi  |  Hoa hồi
+0.83  Chần xương bò rồi rửa sạch.  |  Chân xương bò rồi rửa sạch
+1.00  Chan một ít nước dùng, xếp gà và trứng lên trên.  |  Chan một ít nước dùng, xếp gà và trứng lên trên.
+0.70  Múc chè ra bát, rưới nước cốt dừa lên trên.  |  Múc chè ra bát, rúi nước cút rùa lên trên.
+1.00  Nướng chả trên than hoa cho thơm.  |  Nướng chả trên than hoa cho thơm
+1.00  thịt gà  |  Thịt gà
+0.88  Hoà mắm ruốc với nước, lọc vào nồi.  |  Hoa mắm ruốc với nước, lọc vào nồi.
+0.75  Cách làm Chè bắp.  |  Cách làm Che bắp
