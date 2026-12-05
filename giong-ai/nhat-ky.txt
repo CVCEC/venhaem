@@ -12,3 +12,15 @@ Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.50  xương bò  |  Sương bò
 0.50  Xôi gấc  |  Xôi g
 1.00  mỡ hành  |  Mỡ hành
+1.00  lá dứa  |  Lá dứa
+1.00  Nhúng bánh tráng qua nước cho mềm.  |  Nhúng bánh tráng qua nước cho mềm
+1.00  Xếp rau, bún, thịt và tôm lên bánh tráng.  |  xếp rau, bún, thịt và tôm lên bánh tráng
+1.00  nướng  |  nướng
+0.75  Cách làm Mì Quảng.  |  Cách làm mì quàng
+0.00  cá  |  Cả
+1.00  Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi.  |  Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi
+1.00  đồ xôi  |  Đồ xôi
+0.88  Cho xôi vào khuôn rồi bày ra đĩa.  |  Cho sôi vào khuôn, rồi bày ra đĩa.
+0.89  Trộn gạo nếp với gấc và một chút muối.  |  trộn gạo nếp với gốc và một chút muối.
+0.92  Thái cà rốt và củ cải, ngâm giấm đường làm đồ chua.  |  Thái cà rốt vào củ cải Ngâm giấm đường làm đồ chua
+1.00  Cách làm Canh chua cá.  |  Cách làm canh chua cá
