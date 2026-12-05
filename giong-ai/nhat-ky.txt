@@ -3,3 +3,6 @@ Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 1.00  Ăn kèm bún và rau sống.  |  ăn kèm bún và rau sống
 0.50  quả gấc  |  Quả hức
 0.00  rau ngổ  |  Giao ngô
+0.50  Mì Quảng  |  mì quàng
+0.50  trứng cút  |  Chứng cút
+0.00  rau sống  |  dâu sổng
