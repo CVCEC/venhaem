@@ -24,3 +24,9 @@ Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.89  Trộn gạo nếp với gấc và một chút muối.  |  trộn gạo nếp với gốc và một chút muối.
 0.92  Thái cà rốt và củ cải, ngâm giấm đường làm đồ chua.  |  Thái cà rốt vào củ cải Ngâm giấm đường làm đồ chua
 1.00  Cách làm Canh chua cá.  |  Cách làm canh chua cá
+Lô 12 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 12 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
+Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
+0.00  muối  |  Môi
+0.00  bắp  |  BÁP
+1.00  Thái thịt bò thật mỏng.  |  thái thịt bò, thật mỏng
