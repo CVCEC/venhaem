@@ -6,3 +6,9 @@ Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.50  Mì Quảng  |  mì quàng
 0.50  trứng cút  |  Chứng cút
 0.00  rau sống  |  dâu sổng
+0.62  Xẻ dọc bánh mì, phết pa tê.  |  Sẻ dọc bánh mì Phết pate
+0.50  tỏi phi  |  đời phi
+0.89  Phi sả và ớt với dầu làm sa tế.  |  Phi xà và ớt với dầu làm sa tế.
+0.50  xương bò  |  Sương bò
+0.50  Xôi gấc  |  Xôi g
+1.00  mỡ hành  |  Mỡ hành
