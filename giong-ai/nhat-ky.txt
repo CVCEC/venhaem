@@ -1,32 +1,13 @@
-Lô 12 câu có 5 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
-Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
-1.00  Ăn kèm bún và rau sống.  |  ăn kèm bún và rau sống
-0.50  quả gấc  |  Quả hức
-0.00  rau ngổ  |  Giao ngô
-0.50  Mì Quảng  |  mì quàng
-0.50  trứng cút  |  Chứng cút
-0.00  rau sống  |  dâu sổng
-0.62  Xẻ dọc bánh mì, phết pa tê.  |  Sẻ dọc bánh mì Phết pate
-0.50  tỏi phi  |  đời phi
-0.89  Phi sả và ớt với dầu làm sa tế.  |  Phi xà và ớt với dầu làm sa tế.
-0.50  xương bò  |  Sương bò
-0.50  Xôi gấc  |  Xôi g
-1.00  mỡ hành  |  Mỡ hành
-1.00  lá dứa  |  Lá dứa
-1.00  Nhúng bánh tráng qua nước cho mềm.  |  Nhúng bánh tráng qua nước cho mềm
-1.00  Xếp rau, bún, thịt và tôm lên bánh tráng.  |  xếp rau, bún, thịt và tôm lên bánh tráng
-1.00  nướng  |  nướng
-0.75  Cách làm Mì Quảng.  |  Cách làm mì quàng
-0.00  cá  |  Cả
-1.00  Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi.  |  Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi
-1.00  đồ xôi  |  Đồ xôi
-0.88  Cho xôi vào khuôn rồi bày ra đĩa.  |  Cho sôi vào khuôn, rồi bày ra đĩa.
-0.89  Trộn gạo nếp với gấc và một chút muối.  |  trộn gạo nếp với gốc và một chút muối.
-0.92  Thái cà rốt và củ cải, ngâm giấm đường làm đồ chua.  |  Thái cà rốt vào củ cải Ngâm giấm đường làm đồ chua
-1.00  Cách làm Canh chua cá.  |  Cách làm canh chua cá
-Lô 12 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 12 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
-Lô 6 câu có 3 câu lệch nhiều – có thể cắt sai, chia đôi để đọc lại
-0.00  muối  |  Môi
-0.00  bắp  |  BÁP
-1.00  Thái thịt bò thật mỏng.  |  thái thịt bò, thật mỏng
+Lô 12 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  trứng ốp la  |  trứng ốp la
+0.00  khuấy  |  Huỳnh
+0.50  đậu bắp  |  Động bắp
+1.00  Thêm đường và dừa nạo, trộn đều.  |  thêm đường và dừa nạo trộn đều
+1.00  Thả chả nướng vào bát nước chấm.  |  Thả chả nướng vào bát nước chấm.
+1.00  Nướng sườn trên than đến khi vàng thơm.  |  Nướng sườn trên than đến khi vàng thơm.
+0.83  Tách hạt bắp ra khỏi lõi.  |  Tách hạt bóp ra khỏi lõi
+1.00  Ngâm gạo nếp trong nước qua đêm.  |  ngâm gạo nếp trong nước qua đêm.
+1.00  Ninh xương bò với gừng, hành, hoa hồi và quế.  |  Ninh xương bò với gừng, hành, hoa hồi và quế
+0.00  mắm ruốc  |  Mầm suốc
+1.00  Cách làm Bún bò Huế.  |  Cách làm bún bò Huế
+0.88  Nặn thịt xay thành những miếng chả nhỏ.  |  nặn thịt xay thành những miếng chả nhò
