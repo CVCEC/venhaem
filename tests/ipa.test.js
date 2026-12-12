@@ -19,9 +19,9 @@ const MAU = [
   ["kho", "/xɔ˧˧/"], ["thịt", "/tʰit̚˧˨ʔ/"],
   ["quả", "/kwaː˧˩/"], ["quế", "/kwe˧˦/"], ["quốc", "/kuək̚˧˦/"],
   ["hoa", "/hwaː˧˧/"], ["khoai", "/xwaːj˧˧/"], ["thuỷ", "/tʰwi˧˩/"], ["khuấy", "/xwəj˧˦/"], ["khuya", "/xwiə˧˧/"],
-  ["canh", "/kajŋ̟˧˧/"], ["sạch", "/sajk̟̚˧˨ʔ/"], ["bệnh", "/ʔɓəjŋ̟˧˨ʔ/"], ["ninh", "/niŋ̟˧˧/"], ["thích", "/tʰik̟̚˧˦/"],
-  ["trong", "/t͡ɕawŋ͡m˧˧/"], ["không", "/xəwŋ͡m˧˧/"], ["gừng", "/ɣɨŋ˨˩/"], ["nhúng", "/ɲuŋ͡m˧˦/"], ["học", "/hawk͡p̚˧˨ʔ/"], ["mộc nhĩ", "/məwk͡p̚˧˨ʔ ɲi˦ˀ˥/"], ["múc", "/muk͡p̚˧˦/"],
-  ["xoong", "/sɔːŋ˧˧/"],
+  ["canh", "/kajŋ̟˧˧/"], ["sạch", "/sajk̟̚˧˨ʔ/"], ["bệnh", "/ʔɓəjŋ̟˧˨ʔ/"], ["ninh", "/nïŋ˧˧/"], ["thích", "/tʰïk̟̚˧˦/"],
+  ["trong", "/t͡ɕawŋ͡m˧˧/"], ["không", "/xəwŋ͡m˧˧/"], ["gừng", "/ɣɨŋ˨˩/"], ["nhúng", "/ɲʊwŋ͡m˧˦/"], ["học", "/hawk͡p̚˧˨ʔ/"], ["mộc nhĩ", "/məwk͡p̚˧˨ʔ ɲi˦ˀ˥/"], ["múc", "/mʊwk͡p̚˧˦/"],
+  ["xoong", "/sɔŋ˧˧/"],
   ["cay", "/kaj˧˧/"], ["cao", "/kaːw˧˧/"], ["gạo", "/ɣaːw˧˨ʔ/"], ["thái", "/tʰaːj˧˦/"], ["đậu", "/ʔɗəw˧˨ʔ/"], ["tây", "/təj˧˧/"],
   ["xèo", "/sɛw˨˩/"], ["kêu", "/kew˧˧/"],
   ["miến", "/miən˧˦/"], ["tiêu", "/tiəw˧˧/"], ["đĩa", "/ʔɗiə˦ˀ˥/"],
@@ -40,29 +40,24 @@ function thu(ten, fn) {
 
 MAU.forEach(([chu, dung]) => thu(chu, () => assert.strictEqual(I.ipa(chu), dung)));
 
-// Bộ mẫu Wiktionary (CVCEC 12-12-2026, chị Trang duyệt "cách 2"): đối chiếu cách ghi giọng Hà Nội của Wiktionary
-// (mô-đun vi-pron) và Wikipedia ("Help:IPA/Vietnamese", "Vietnamese phonology", bài "Nguyen"). Bảng quy ước: README cổng, "Quy ước IPA".
-// Thanh: ngang ˧˧ · huyền ˨˩ · sắc ˧˦ · hỏi ˧˩ · ngã ˦ˀ˥ · nặng ˧˨ʔ (tiếng tắc ghi như tiếng thường).
+// Bộ mẫu Wiktionary (CVCEC 12-12-2026, chị Trang duyệt "cách 2"): IPA giọng Hà Nội chép từ các mục từ Wiktionary
+// (en.wiktionary.org, dòng "Hà Nội" do Module:vi-pron sinh), đối chiếu ngày 12-12-2026. Wiktionary ghi trong [ ], ở đây trong / /.
+// Bảng quy ước: README cổng, "Quy ước IPA".
 const MAU_WIKT = [
   ["ma", "/maː˧˧/"], ["má", "/maː˧˦/"], ["mà", "/maː˨˩/"], ["mả", "/maː˧˩/"], ["mã", "/maː˦ˀ˥/"], ["mạ", "/maː˧˨ʔ/"],
-  ["phở", "/fəː˧˩/"],     // ph = f
-  ["nước", "/nɨək̚˧˦/"],   // ươ = ɨə; c cuối không bật hơi
-  ["gà", "/ɣaː˨˩/"],      // g = ɣ (xát), không phải g
-  ["trường", "/t͡ɕɨəŋ˨˩/"], // Hà Nội: tr đọc như ch, t͡ɕ
-  ["việt", "/viət̚˧˨ʔ/"],  // iê = iə
-  ["khoẻ", "/xwɛ˧˩/"], ["khỏe", "/xwɛ˧˩/"], // kh = x; âm đệm o = w; dấu kiểu cũ/mới như nhau
-  ["nhà", "/ɲaː˨˩/"],     // nh = ɲ
-  ["quả", "/kwaː˧˩/"],    // qu = k + âm đệm w
-  ["gi", "/zi˧˧/"],       // Hà Nội: gi = z
-  ["cách", "/kajk̟̚˧˦/"], ["bánh", "/ʔɓajŋ̟˧˦/"], // ch, nh cuối sau a: ajk̟̚, ajŋ̟; b = ʔɓ
-  ["ông", "/ʔəwŋ͡m˧˧/"],  // ng sau ô: ŋ͡m, ô → əw; ghi ʔ đầu tiếng (từ 12-12-2026)
-  ["ăn", "/ʔan˧˧/"]
+  ["bánh", "/ʔɓajŋ̟˧˦/"], ["ông", "/ʔəwŋ͡m˧˧/"], ["việt", "/viət̚˧˨ʔ/"], ["học", "/hawk͡p̚˧˨ʔ/"], ["cách", "/kajk̟̚˧˦/"],
+  ["trường", "/t͡ɕɨəŋ˨˩/"], ["nước", "/nɨək̚˧˦/"], ["phở", "/fəː˧˩/"], ["ăn", "/ʔan˧˧/"], ["gà", "/ɣaː˨˩/"],
+  ["khoẻ", "/xwɛ˧˩/"], ["khỏe", "/xwɛ˧˩/"], ["quả", "/kwaː˧˩/"], ["nhà", "/ɲaː˨˩/"], ["gi", "/zi˧˧/"], ["gì", "/zi˨˩/"],
+  ["Nguyễn", "/ŋwiən˦ˀ˥/"], ["tiếng", "/tiəŋ˧˦/"], ["chị", "/t͡ɕi˧˨ʔ/"], ["đẹp", "/ʔɗɛp̚˧˨ʔ/"], ["xanh", "/sajŋ̟˧˧/"],
+  ["uống", "/ʔuəŋ˧˦/"], ["thích", "/tʰïk̟̚˧˦/"], ["xinh", "/sïŋ˧˧/"], ["huỳnh", "/hwïŋ̟˨˩/"], ["khuếch", "/xwəjk̟̚˧˦/"],
+  ["nhúng", "/ɲʊwŋ͡m˧˦/"], ["múc", "/mʊwk͡p̚˧˦/"], ["xoong", "/sɔŋ˧˧/"], ["rượu", "/ziəw˧˨ʔ/"], ["cứu", "/kiw˧˦/"],
+  ["quốc", "/kuək̚˧˦/"]
 ];
 MAU_WIKT.forEach(([chu, dung]) => thu("Wiktionary 12-12: " + chu, () => assert.strictEqual(I.ipa(chu), dung)));
 
 // Chỉ dùng đúng ký tự IPA (Unicode): không chữ g Latin, không ε Hy Lạp, không ":" thay "ː", không "'" hay chữ số thay chữ
 // chỉ thanh điệu. Mỗi âm tiết kết thúc bằng đúng một chuỗi chữ chỉ thanh trong bảng THANH.
-const KY_TU_DOAN = "acefhijklmnopstuvwxzɓɗɛɔəɨɣŋɲɕʰːʔ\u031A\u031F\u0361";
+const KY_TU_DOAN = "acefhijklmnopstuvwxzïɓɗɛɔəɨʊɣŋɲɕʰːʔ\u031A\u031F\u0361";
 const CHUOI_THANH = Object.values(I.THANH).sort((x, y) => y.length - x.length);
 const AM_TIET_IPA = new RegExp("^[" + KY_TU_DOAN + "]+?(" + CHUOI_THANH.join("|") + ")$", "u");
 function kiemKyTu(p, chu) {

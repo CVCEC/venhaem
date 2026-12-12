@@ -12,10 +12,13 @@
  *    p p · ph f · qu kw · r z · s s · t t · th tʰ · tr t͡ɕ · v v · x s · không có phụ âm đầu: ʔ (từ 12-12-2026 có ghi ʔ,
  *    trước đây CVCEC 04-12-2026 không ghi).
  *  - Âm chính: a aː · ă a · â ə · e ɛ · ê e · i/y i · o ɔ · ô o · ơ əː · u u · ư ɨ · iê/yê/ia/ya iə · uô/ua uə · ươ/ưa ɨə.
- *    a trước -u, -y đọc ngắn (au aw, ay aj); oo ɔː (xoong).
+ *    a trước -u, -y đọc ngắn (au aw, ay aj).
  *  - Âm đệm o/u → w (hoa hwaː˧˧, thuỷ tʰwi˧˩, qu kw).
- *  - Âm cuối: p p̚ · t t̚ · c k̚ · m m · n n · ng ŋ · -i/-y j · -o/-u w; ch k̟̚ và nh ŋ̟ (a → aj, ê → əj: cách kajk̟̚, bệnh ʔɓəjŋ̟);
- *    c, ng sau u, ô, o tròn môi: uk͡p̚ uŋ͡m · ô → əw (ông ʔəwŋ͡m) · o → aw (học hawk͡p̚).
+ *  - Âm cuối: p p̚ · t t̚ · c k̚ · m m · n n · ng ŋ · -i/-y j · -o/-u w; ch k̟̚ và nh ŋ̟ (a → aj, ê → əj, i → ï:
+ *    cách kajk̟̚, bệnh ʔɓəjŋ̟, thích tʰïk̟̚; riêng inh ghi ïŋ như Wiktionary: xinh sïŋ, huỳnh hwïŋ̟);
+ *    c, ng sau u, ô, o tròn môi: u → ʊw (múc mʊwk͡p̚) · ô → əw (ông ʔəwŋ͡m) · o → aw (học hawk͡p̚); oong ɔŋ (xoong).
+ *    ưu iw, ươu iəw (cứu kiw, rượu ziəw) như Wiktionary.
+ *  - Đã đối chiếu với Wiktionary (Module:vi-pron và các mục từ) ngày 12-12-2026.
  *  - Từ ngoại lệ: bảng NGOAI_LE (khoá là âm tiết viết thường, NFC).
  */
 (function (goc, tao) {
@@ -39,14 +42,14 @@
   var CUM = {
     a: ["", "aː", ""], "ă": ["", "a", ""], "â": ["", "ə", ""], e: ["", "ɛ", ""], "ê": ["", "e", ""],
     i: ["", "i", ""], y: ["", "i", ""], o: ["", "ɔ", ""], "ô": ["", "o", ""], "ơ": ["", "əː", ""],
-    u: ["", "u", ""], "ư": ["", "ɨ", ""], oo: ["", "ɔː", ""], "ôô": ["", "oː", ""],
+    u: ["", "u", ""], "ư": ["", "ɨ", ""], oo: ["", "ɔ", ""], "ôô": ["", "o", ""],
     ai: ["", "aː", "j"], ay: ["", "a", "j"], ao: ["", "aː", "w"], au: ["", "a", "w"],
     "âu": ["", "ə", "w"], "ây": ["", "ə", "j"], eo: ["", "ɛ", "w"], "êu": ["", "e", "w"], iu: ["", "i", "w"],
     oi: ["", "ɔ", "j"], "ôi": ["", "o", "j"], "ơi": ["", "əː", "j"], ui: ["", "u", "j"], "ưi": ["", "ɨ", "j"],
-    "ưu": ["", "ɨ", "w"],
+    "ưu": ["", "i", "w"], // Wiktionary (Hà Nội): ưu iw (cứu kiw˧˦)
     ia: ["", "iə", ""], ya: ["", "iə", ""], "iê": ["", "iə", ""], "yê": ["", "iə", ""],
     ua: ["", "uə", ""], "uô": ["", "uə", ""], "ưa": ["", "ɨə", ""], "ươ": ["", "ɨə", ""],
-    "iêu": ["", "iə", "w"], "yêu": ["", "iə", "w"], "uôi": ["", "uə", "j"], "ươi": ["", "ɨə", "j"], "ươu": ["", "ɨə", "w"],
+    "iêu": ["", "iə", "w"], "yêu": ["", "iə", "w"], "uôi": ["", "uə", "j"], "ươi": ["", "ɨə", "j"], "ươu": ["", "iə", "w"], // Wiktionary (Hà Nội): ươu iəw (rượu ziəw˧˨ʔ)
     oa: ["w", "aː", ""], "oă": ["w", "a", ""], oe: ["w", "ɛ", ""], "uê": ["w", "e", ""], "uâ": ["w", "ə", ""],
     uy: ["w", "i", ""], "uơ": ["w", "əː", ""], uya: ["w", "iə", ""], "uyê": ["w", "iə", ""],
     oai: ["w", "aː", "j"], oay: ["w", "a", "j"], "uây": ["w", "ə", "j"], uyu: ["w", "i", "w"], oeo: ["w", "ɛ", "w"]
@@ -63,13 +66,18 @@
 
   function nfc(s) { return String(s).normalize("NFC"); }
 
-  /** Biến thể âm cuối giọng Hà Nội như Wiktionary: [âm chính, âm cuối].
-   *  ch, nh: a → aj, ê → əj, i giữ (cách kajk̟̚, bệnh əjŋ̟, thích ik̟̚); c, ng sau u, ô, o: tròn môi k͡p̚, ŋ͡m, ô → əw, o → aw. */
-  function bienDoi(chinh, cuoiChu) {
+  /** Biến thể âm cuối giọng Hà Nội như Wiktionary (Module:vi-pron, bảng final_ipa, đối chiếu 12-12-2026): [âm chính, âm cuối].
+   *  ch, nh: a → aj, ê → əj, u → uj, i → ï (cách kajk̟̚, bệnh əjŋ̟, thích tʰïk̟̚); riêng inh không có âm đệm ghi ïŋ (xinh sïŋ),
+   *  uynh ghi wïŋ̟ (huỳnh); ic cũng ïk̟̚. c, ng sau u, ô, o tròn môi: u → ʊw, ô → əw, o → aw (múc mʊwk͡p̚, ông əwŋ͡m, học hawk͡p̚). */
+  function bienDoi(chinh, cuoiChu, dem) {
     var cuoi = AM_CUOI[cuoiChu];
-    if (cuoiChu === "ch" || cuoiChu === "nh") return [{ "aː": "aj", e: "əj" }[chinh] || chinh, cuoi];
+    if (cuoiChu === "ch" || cuoiChu === "nh") {
+      if (chinh === "i" && cuoiChu === "nh" && !dem) return ["ï", "ŋ"];
+      return [{ "aː": "aj", e: "əj", u: "uj", i: "ï" }[chinh] || chinh, cuoi];
+    }
+    if (cuoiChu === "c" && chinh === "i") return ["ï", "k̟̚"];
     if ((cuoiChu === "c" || cuoiChu === "ng") && { u: 1, o: 1, "ɔ": 1 }[chinh])
-      return [{ o: "əw", "ɔ": "aw" }[chinh] || chinh, cuoiChu === "c" ? "k͡p̚" : "ŋ͡m"];
+      return [{ u: "ʊw", o: "əw", "ɔ": "aw" }[chinh], cuoiChu === "c" ? "k͡p̚" : "ŋ͡m"];
     return [chinh, cuoi];
   }
 
@@ -112,7 +120,7 @@
     var cuoi = AM_CUOI[cuoiChu];
     if ((cuoiChu === "nh" || cuoiChu === "ch") && ["aː", "e", "i"].indexOf(chinh) < 0) return null; // chỉ sau a, ê, i
     var thanh = (TAC[cuoiChu] && THANH_TAC[t.thanh]) || THANH[t.thanh];
-    var bd = bienDoi(chinh, cuoiChu);
+    var bd = (cumChu === "oo" || cumChu === "ôô") ? [chinh, cuoi] : bienDoi(chinh, cuoiChu, dem); // oong ɔŋ, ôông oŋ (không tròn môi)
     return IPA_DAU[dau] + dem + bd[0] + ban + bd[1] + thanh;
   }
 
