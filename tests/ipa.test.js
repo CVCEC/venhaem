@@ -5,31 +5,31 @@ const path = require("path");
 const assert = require("assert");
 const I = require("../tools/ipa.js");
 
-// Đáp án làm tay (giọng Hà Nội, cùng quy ước Bảng âm của cổng; ghi ở đầu tools/ipa.js)
+// Đáp án làm tay (giọng Hà Nội, quy ước Wiktionary từ 12-12-2026, cùng Bảng âm của cổng; ghi ở đầu tools/ipa.js)
 const MAU = [
-  ["phở", "/fəː˧˩˨/"],
-  ["bánh mì", "/ɓaːɲ˨˦ mi˧˨/"],
-  ["ma", "/maː˧˧/"], ["mà", "/maː˧˨/"], ["má", "/maː˨˦/"], ["mả", "/maː˧˩˨/"], ["mã", "/maː˧ˀ˥/"], ["mạ", "/maː˨˩ˀ/"],
-  ["gà", "/ɣaː˧˨/"], ["ghế", "/ɣe˨˦/"],
-  ["đỏ", "/ɗɔ˧˩˨/"],
-  ["dừa", "/zɨə˧˨/"], ["giòn", "/zɔn˧˨/"], ["rau", "/zaw˧˧/"], ["gì", "/zi˧˨/"], ["giếng", "/ziəŋ˨˦/"],
-  ["xôi", "/soj˧˧/"], ["sả", "/saː˧˩˨/"],
-  ["chả", "/caː˧˩˨/"], ["trứng", "/cɨŋ˨˦/"],
-  ["nhỏ", "/ɲɔ˧˩˨/"], ["ngâm", "/ŋəm˧˧/"], ["nghệ", "/ŋe˨˩ˀ/"],
-  ["kho", "/xɔ˧˧/"], ["thịt", "/tʰit̚˨˩/"],
-  ["quả", "/kwaː˧˩˨/"], ["quế", "/kwe˨˦/"], ["quốc", "/kuək̚˦˥/"],
-  ["hoa", "/hwaː˧˧/"], ["khoai", "/xwaːj˧˧/"], ["thuỷ", "/tʰwi˧˩˨/"], ["khuấy", "/xwəj˨˦/"], ["khuya", "/xwiə˧˧/"],
-  ["canh", "/kaːɲ˧˧/"], ["sạch", "/saːc̚˨˩/"], ["bệnh", "/ɓeɲ˨˩ˀ/"], ["ninh", "/niɲ˧˧/"], ["thích", "/tʰic̚˦˥/"],
-  ["trong", "/cɔŋ˧˧/"], ["không", "/xoŋ˧˧/"], ["gừng", "/ɣɨŋ˧˨/"], ["nhúng", "/ɲuŋ˨˦/"], ["học", "/hɔk̚˨˩/"], ["mộc nhĩ", "/mok̚˨˩ ɲi˧ˀ˥/"], ["múc", "/muk̚˦˥/"],
+  ["phở", "/fəː˧˩/"],
+  ["bánh mì", "/ʔɓajŋ̟˧˦ mi˨˩/"],
+  ["ma", "/maː˧˧/"], ["mà", "/maː˨˩/"], ["má", "/maː˧˦/"], ["mả", "/maː˧˩/"], ["mã", "/maː˦ˀ˥/"], ["mạ", "/maː˧˨ʔ/"],
+  ["gà", "/ɣaː˨˩/"], ["ghế", "/ɣe˧˦/"],
+  ["đỏ", "/ʔɗɔ˧˩/"],
+  ["dừa", "/zɨə˨˩/"], ["giòn", "/zɔn˨˩/"], ["rau", "/zaw˧˧/"], ["gì", "/zi˨˩/"], ["giếng", "/ziəŋ˧˦/"],
+  ["xôi", "/soj˧˧/"], ["sả", "/saː˧˩/"],
+  ["chả", "/t͡ɕaː˧˩/"], ["trứng", "/t͡ɕɨŋ˧˦/"],
+  ["nhỏ", "/ɲɔ˧˩/"], ["ngâm", "/ŋəm˧˧/"], ["nghệ", "/ŋe˧˨ʔ/"],
+  ["kho", "/xɔ˧˧/"], ["thịt", "/tʰit̚˧˨ʔ/"],
+  ["quả", "/kwaː˧˩/"], ["quế", "/kwe˧˦/"], ["quốc", "/kuək̚˧˦/"],
+  ["hoa", "/hwaː˧˧/"], ["khoai", "/xwaːj˧˧/"], ["thuỷ", "/tʰwi˧˩/"], ["khuấy", "/xwəj˧˦/"], ["khuya", "/xwiə˧˧/"],
+  ["canh", "/kajŋ̟˧˧/"], ["sạch", "/sajk̟̚˧˨ʔ/"], ["bệnh", "/ʔɓəjŋ̟˧˨ʔ/"], ["ninh", "/niŋ̟˧˧/"], ["thích", "/tʰik̟̚˧˦/"],
+  ["trong", "/t͡ɕawŋ͡m˧˧/"], ["không", "/xəwŋ͡m˧˧/"], ["gừng", "/ɣɨŋ˨˩/"], ["nhúng", "/ɲuŋ͡m˧˦/"], ["học", "/hawk͡p̚˧˨ʔ/"], ["mộc nhĩ", "/məwk͡p̚˧˨ʔ ɲi˦ˀ˥/"], ["múc", "/muk͡p̚˧˦/"],
   ["xoong", "/sɔːŋ˧˧/"],
-  ["cay", "/kaj˧˧/"], ["cao", "/kaːw˧˧/"], ["gạo", "/ɣaːw˨˩ˀ/"], ["thái", "/tʰaːj˨˦/"], ["đậu", "/ɗəw˨˩ˀ/"], ["tây", "/təj˧˧/"],
-  ["xèo", "/sɛw˧˨/"], ["kêu", "/kew˧˧/"],
-  ["miến", "/miən˨˦/"], ["tiêu", "/tiəw˧˧/"], ["đĩa", "/ɗiə˧ˀ˥/"],
-  ["chua", "/cuə˧˧/"], ["cuốn", "/kuən˨˦/"], ["muối", "/muəj˨˦/"],
-  ["nước", "/nɨək̚˦˥/"], ["xương", "/sɨəŋ˧˧/"], ["người", "/ŋɨəj˧˨/"],
-  ["ăn", "/an˧˧/"], ["ớt", "/əːt̚˦˥/"], ["ướp", "/ɨəp̚˦˥/"], ["yến", "/iən˨˦/"],
-  ["nước mắm", "/nɨək̚˦˥ mam˨˦/"],
-  ["Ngâm miến và mộc nhĩ cho mềm.", "/ŋəm˧˧ miən˨˦ vaː˧˨ mok̚˨˩ ɲi˧ˀ˥ cɔ˧˧ mem˧˨/"]
+  ["cay", "/kaj˧˧/"], ["cao", "/kaːw˧˧/"], ["gạo", "/ɣaːw˧˨ʔ/"], ["thái", "/tʰaːj˧˦/"], ["đậu", "/ʔɗəw˧˨ʔ/"], ["tây", "/təj˧˧/"],
+  ["xèo", "/sɛw˨˩/"], ["kêu", "/kew˧˧/"],
+  ["miến", "/miən˧˦/"], ["tiêu", "/tiəw˧˧/"], ["đĩa", "/ʔɗiə˦ˀ˥/"],
+  ["chua", "/t͡ɕuə˧˧/"], ["cuốn", "/kuən˧˦/"], ["muối", "/muəj˧˦/"],
+  ["nước", "/nɨək̚˧˦/"], ["xương", "/sɨəŋ˧˧/"], ["người", "/ŋɨəj˨˩/"],
+  ["ăn", "/ʔan˧˧/"], ["ớt", "/ʔəːt̚˧˦/"], ["ướp", "/ʔɨəp̚˧˦/"], ["yến", "/ʔiən˧˦/"],
+  ["nước mắm", "/nɨək̚˧˦ mam˧˦/"],
+  ["Ngâm miến và mộc nhĩ cho mềm.", "/ŋəm˧˧ miən˧˦ vaː˨˩ məwk͡p̚˧˨ʔ ɲi˦ˀ˥ t͡ɕɔ˧˧ mem˨˩/"]
 ];
 
 let loi = 0, dem = 0;
@@ -40,45 +40,46 @@ function thu(ten, fn) {
 
 MAU.forEach(([chu, dung]) => thu(chu, () => assert.strictEqual(I.ipa(chu), dung)));
 
-// Bộ mẫu rà soát 12-12-2026 (chị Trang): đối chiếu bảng IPA chính thức của Hiệp hội Ngữ âm Quốc tế (IPA_Kiel_vie.pdf, bản 2015,
-// nhãn tiếng Việt 2020) cho ký hiệu, và Wikipedia "Help:IPA/Vietnamese", "Vietnamese phonology" (dẫn Kirby 2011, JIPA 41(3))
-// cho âm vị giọng Hà Nội. Thanh theo Kirby (2011): ngang 33, huyền 32, sắc 24, hỏi 312, ngã 3ˀ5, nặng 21ˀ; tiếng tắc 45 / 21.
-const MAU_RA_SOAT = [
-  ["ma", "/maː˧˧/"], ["má", "/maː˨˦/"], ["mà", "/maː˧˨/"], ["mả", "/maː˧˩˨/"], ["mã", "/maː˧ˀ˥/"], ["mạ", "/maː˨˩ˀ/"],
-  ["phở", "/fəː˧˩˨/"],   // ph = f
-  ["nước", "/nɨək̚˦˥/"],  // ươ = ɨə; c cuối không bật hơi; sắc trong tiếng tắc 45
-  ["gà", "/ɣaː˧˨/"],     // g = ɣ (xát), không phải g
-  ["trường", "/cɨəŋ˧˨/"], // Hà Nội: tr đọc như ch
-  ["việt", "/viət̚˨˩/"],  // iê = iə; nặng trong tiếng tắc 21
-  ["khoẻ", "/xwɛ˧˩˨/"], ["khỏe", "/xwɛ˧˩˨/"], // kh = x; âm đệm o = w; dấu kiểu cũ/mới như nhau
-  ["nhà", "/ɲaː˧˨/"],    // nh = ɲ
-  ["quả", "/kwaː˧˩˨/"],  // qu = k + âm đệm w
-  ["gi", "/zi˧˧/"],      // Hà Nội: gi = z
-  ["cách", "/kaːc̚˦˥/"], ["bánh", "/ɓaːɲ˨˦/"], // ch, nh cuối sau a: c̚, ɲ (theo Thompson 1965)
-  ["ông", "/oŋ˧˧/"]      // không ghi ʔ đầu (CVCEC 04-12-2026)
+// Bộ mẫu Wiktionary (CVCEC 12-12-2026, chị Trang duyệt "cách 2"): đối chiếu cách ghi giọng Hà Nội của Wiktionary
+// (mô-đun vi-pron) và Wikipedia ("Help:IPA/Vietnamese", "Vietnamese phonology", bài "Nguyen"). Bảng quy ước: README cổng, "Quy ước IPA".
+// Thanh: ngang ˧˧ · huyền ˨˩ · sắc ˧˦ · hỏi ˧˩ · ngã ˦ˀ˥ · nặng ˧˨ʔ (tiếng tắc ghi như tiếng thường).
+const MAU_WIKT = [
+  ["ma", "/maː˧˧/"], ["má", "/maː˧˦/"], ["mà", "/maː˨˩/"], ["mả", "/maː˧˩/"], ["mã", "/maː˦ˀ˥/"], ["mạ", "/maː˧˨ʔ/"],
+  ["phở", "/fəː˧˩/"],     // ph = f
+  ["nước", "/nɨək̚˧˦/"],   // ươ = ɨə; c cuối không bật hơi
+  ["gà", "/ɣaː˨˩/"],      // g = ɣ (xát), không phải g
+  ["trường", "/t͡ɕɨəŋ˨˩/"], // Hà Nội: tr đọc như ch, t͡ɕ
+  ["việt", "/viət̚˧˨ʔ/"],  // iê = iə
+  ["khoẻ", "/xwɛ˧˩/"], ["khỏe", "/xwɛ˧˩/"], // kh = x; âm đệm o = w; dấu kiểu cũ/mới như nhau
+  ["nhà", "/ɲaː˨˩/"],     // nh = ɲ
+  ["quả", "/kwaː˧˩/"],    // qu = k + âm đệm w
+  ["gi", "/zi˧˧/"],       // Hà Nội: gi = z
+  ["cách", "/kajk̟̚˧˦/"], ["bánh", "/ʔɓajŋ̟˧˦/"], // ch, nh cuối sau a: ajk̟̚, ajŋ̟; b = ʔɓ
+  ["ông", "/ʔəwŋ͡m˧˧/"],  // ng sau ô: ŋ͡m, ô → əw; ghi ʔ đầu tiếng (từ 12-12-2026)
+  ["ăn", "/ʔan˧˧/"]
 ];
-MAU_RA_SOAT.forEach(([chu, dung]) => thu("rà soát 12-12: " + chu, () => assert.strictEqual(I.ipa(chu), dung)));
+MAU_WIKT.forEach(([chu, dung]) => thu("Wiktionary 12-12: " + chu, () => assert.strictEqual(I.ipa(chu), dung)));
 
-// Chỉ dùng đúng ký tự IPA (Unicode) của bảng IPA chính thức: không chữ g Latin, không ε Hy Lạp, không ":" thay "ː",
-// không "'" hay chữ số thay chữ chỉ thanh điệu. Mỗi âm tiết kết thúc bằng đúng một chuỗi chữ chỉ thanh trong bảng THANH.
-const KY_TU_DOAN = "acefhijklmnopstuvwxzɓɗɛɔəɨɣŋɲʰː\u031A";
-const CHUOI_THANH = Object.values(I.THANH).concat(Object.values(I.THANH_TAC));
-const AM_TIET_IPA = new RegExp("^[" + KY_TU_DOAN + "]+(" + CHUOI_THANH.join("|") + ")$", "u");
+// Chỉ dùng đúng ký tự IPA (Unicode): không chữ g Latin, không ε Hy Lạp, không ":" thay "ː", không "'" hay chữ số thay chữ
+// chỉ thanh điệu. Mỗi âm tiết kết thúc bằng đúng một chuỗi chữ chỉ thanh trong bảng THANH.
+const KY_TU_DOAN = "acefhijklmnopstuvwxzɓɗɛɔəɨɣŋɲɕʰːʔ\u031A\u031F\u0361";
+const CHUOI_THANH = Object.values(I.THANH).sort((x, y) => y.length - x.length);
+const AM_TIET_IPA = new RegExp("^[" + KY_TU_DOAN + "]+?(" + CHUOI_THANH.join("|") + ")$", "u");
 function kiemKyTu(p, chu) {
   assert.match(p, /^\/.+\/$/, chu);
   p.slice(1, -1).split(" ").forEach(a => assert.match(a, AM_TIET_IPA, chu + " → " + p + " (âm tiết " + a + ")"));
-  assert.doesNotMatch(p, /[g:'0-9ε\u0261\u02BC\u02B2ʔ]/u, chu + " có ký tự lạ: " + p);
+  assert.doesNotMatch(p, /[g:'0-9ε\u0261\u02BC\u02B2]/u, chu + " có ký tự lạ: " + p);
 }
-thu("ký tự IPA đúng chuẩn Unicode (từ mẫu)", () => MAU.concat(MAU_RA_SOAT).forEach(([chu]) => kiemKyTu(I.ipa(chu), chu)));
-thu("bảng thanh: 6 thanh + 2 thanh tiếng tắc, ˀ chỉ ở ngã và nặng, chữ thanh U+02E5–U+02E9", () => {
-  assert.deepStrictEqual(I.THANH, { ngang: "˧˧", huyen: "˧˨", sac: "˨˦", hoi: "˧˩˨", nga: "˧ˀ˥", nang: "˨˩ˀ" });
-  assert.deepStrictEqual(I.THANH_TAC, { sac: "˦˥", nang: "˨˩" });
-  CHUOI_THANH.forEach(t => assert.match(t, /^[\u02E5-\u02E9\u02C0]+$/u, t));
+thu("ký tự IPA đúng chuẩn Unicode (từ mẫu)", () => MAU.concat(MAU_WIKT).forEach(([chu]) => kiemKyTu(I.ipa(chu), chu)));
+thu("bảng thanh như Wiktionary: ˀ chỉ ở ngã, ʔ cuối chỉ ở nặng, chữ thanh U+02E5–U+02E9", () => {
+  assert.deepStrictEqual(I.THANH, { ngang: "˧˧", huyen: "˨˩", sac: "˧˦", hoi: "˧˩", nga: "˦ˀ˥", nang: "˧˨ʔ" });
+  assert.deepStrictEqual(I.THANH_TAC, { sac: "˧˦", nang: "˧˨ʔ" });
+  CHUOI_THANH.forEach(t => assert.match(t, /^[\u02E5-\u02E9\u02C0ʔ]+$/u, t));
 });
 
 thu("đủ ít nhất 40 từ mẫu", () => assert.ok(MAU.length >= 40, "chỉ có " + MAU.length));
 thu("NFD và chữ hoa cho cùng kết quả", () => {
-  assert.strictEqual(I.ipa("Phở Bò".normalize("NFD")), "/fəː˧˩˨ ɓɔ˧˨/");
+  assert.strictEqual(I.ipa("Phở Bò".normalize("NFD")), "/fəː˧˩ ʔɓɔ˨˩/");
   assert.strictEqual(I.ipa("hòa"), I.ipa("hoà")); // bỏ dấu kiểu cũ/mới như nhau
 });
 thu("âm tiết không hợp lệ trả null", () => {
@@ -107,7 +108,7 @@ thu("dữ liệu trang chuyển đủ sang IPA", () => {
 });
 
 // Đối chiếu với Bảng âm của cổng (luyen-noi/bang-am.js), nếu có bản sao kho cổng trên máy
-thu("giống Bảng âm của cổng (bỏ ʔ)", () => {
+thu("giống Bảng âm của cổng (cả ʔ, từ 12-12-2026)", () => {
   const ds = [process.env.CONG_DIR, path.join(__dirname, "../../cong-truong-tieng-viet"), "/home/user/cong-truong-tieng-viet"].filter(Boolean)
     .map(d => path.join(d, "luyen-noi/bang-am.js")).filter(f => fs.existsSync(f));
   if (!ds.length) { console.log("  (bỏ qua: không thấy kho cổng)"); return; }
@@ -122,21 +123,22 @@ thu("giống Bảng âm của cổng (bỏ ʔ)", () => {
   am.forEach(c => c.normalize("NFC").toLowerCase().split(/[\s,.;:!?()“”"…\-]+/).filter(Boolean).forEach(a => {
     const t = B.tachTieng(a); if (!t) return;
     so++;
-    const ref = B.ipaTieng(t.dau, t.van, t.cuoi, t.thanh, "hanoi").replace(/^\/ʔ/, "/");
+    const ref = B.ipaTieng(t.dau, t.van, t.cuoi, t.thanh, "hanoi");
     if (I.ipa(a) !== ref) khac.push(a + " " + I.ipa(a) + " ≠ " + ref);
   }));
   assert.deepStrictEqual(khac, []);
   assert.ok(so > 200, "chỉ đối chiếu " + so);
 });
 
-// Thanh giống đường mẫu Hà Nội của cổng (luyen-noi/cao-do.js, MAU.hanoi và MAU.tac.hanoi), nếu có kho cổng trên máy
-thu("thanh giống cao-do.js của cổng", () => {
+// Chữ thanh giống Bảng âm của cổng (luyen-noi/bang-am.js, THANH_IPA.hanoi). Từ 12-12-2026 chữ IPA theo Wiktionary, KHÔNG còn
+// lấy từ số Chao của đường mẫu (luyen-noi/cao-do.js vẫn vẽ đường theo Kirby 2011).
+thu("thanh giống THANH_IPA của Bảng âm", () => {
   const ds = [process.env.CONG_DIR, path.join(__dirname, "../../cong-truong-tieng-viet"), "/home/user/cong-truong-tieng-viet"].filter(Boolean)
-    .map(d => path.join(d, "luyen-noi/cao-do.js")).filter(f => fs.existsSync(f));
+    .map(d => path.join(d, "luyen-noi/bang-am.js")).filter(f => fs.existsSync(f));
   if (!ds.length) { console.log("  (bỏ qua: không thấy kho cổng)"); return; }
-  const C = require(ds[0]);
-  Object.keys(I.THANH).forEach(t => assert.strictEqual(I.THANH[t], C.chuIPA(C.MAU.hanoi[t].chao), t));
-  Object.keys(I.THANH_TAC).forEach(t => assert.strictEqual(I.THANH_TAC[t], C.chuIPA(C.MAU.tac.hanoi[t].chao), "tắc " + t));
+  const B = require(ds[0]);
+  if (!B.THANH_IPA) { console.log("  (bỏ qua: kho cổng chưa có THANH_IPA)"); return; }
+  assert.deepStrictEqual(I.THANH, B.THANH_IPA.hanoi);
 });
 
 console.log((dem - loi) + "/" + dem + " kiểm thử đạt");
