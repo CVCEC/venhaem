@@ -3,4 +3,4 @@
 # Khoá câu vẫn là "Kore|câu" để giữ tên tệp vao-bep/am-ai/<mã>.mp3; chỉ ghi đè tiếng. Sau mỗi lần lưu robot chạy tools/gan_am.py.
 TEN_GOC=Ẩm thực Việt – Vào Bếp
 THU_MUC=vao-bep/am-ai
-TAO_LAI=1
+# Lượt thay đã chạy xong (13-12-2026), dòng TAO_LAI=1 đã xoá.
