@@ -1,7 +1,6 @@
-# Cài đặt cho lần chạy giọng đọc AI của Vào Bếp Nhà Em (xem tools/giong_ai.py).
-# Cùng mô hình, cùng giọng (Kore, giọng miền Bắc) như vuihoctiengviet. Gói miễn phí có ít lượt mỗi ngày,
-# nên GitHub tự chạy lúc 08:15 UTC mỗi ngày (ngay sau khi lượt trong ngày được làm mới) cho đến khi đủ.
-# Sửa file này (vd. đổi một con số) rồi lưu để chạy lại ngay.
-GIONG_VUNG=bac
-LO=12
-TOI_DA_LUOT=30
+# Cài đặt cho robot giọng đọc VieNeu-TTS của Vào Bếp (tools/giong_vieneu.py, .github/workflows/giong-ai.yml) – CVCEC 13-12-2026.
+# Câu tiếng Việt của Vào Bếp (tên món, từ, các bước) là câu bài → giọng "Ngọc Huyền". Câu tiếng Anh vẫn đọc bằng giọng máy.
+# Khoá câu vẫn là "Kore|câu" để giữ tên tệp vao-bep/am-ai/<mã>.mp3; chỉ ghi đè tiếng. Sau mỗi lần lưu robot chạy tools/gan_am.py.
+TEN_GOC=Ẩm thực Việt – Vào Bếp
+THU_MUC=vao-bep/am-ai
+# Lượt thay đã chạy xong (13-12-2026), dòng TAO_LAI=1 đã xoá.

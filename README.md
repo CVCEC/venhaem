@@ -18,16 +18,16 @@ Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026
 
 ## Giọng đọc tiếng Việt (Vào Bếp Nhà Em)
 
-Các câu tiếng Việt dùng giọng AI chuẩn của trường (Google Gemini, giọng Kore, miền Bắc – giống trang vuihoctiengviet), lưu trong `vao-bep/am-ai/`.
+Các câu tiếng Việt dùng giọng VieNeu-TTS "Ngọc Huyền" (giọng nữ miền Bắc; CVCEC 13-12-2026, tạm dùng tới khi có giọng người thu; thay giọng Gemini Kore cũ), lưu trong `vao-bep/am-ai/`. Robot `.github/workflows/giong-ai.yml` → `tools/giong_vieneu.py` (gói vieneu 3.8.7, chạy CPU trên GitHub Actions, không cần khoá API) tạo tệp cho câu mới khi `giong-ai/can-doc.tsv` đổi, rồi chạy `tools/gan_am.py`.
 
 **Quy ước (ngoại lệ riêng kho venhaem, xem quy tắc 7 trong `CLAUDE.md`):** trang không gọi `speechSynthesis` trực tiếp, mọi tiếng đọc đi qua bộ mẫu chung.
 
-- Câu **tiếng Việt**: `TTV.phat({ tep: "am-ai/….mp3", chu })`, ưu tiên tệp giọng AI có sẵn. Câu nào chưa có tệp thì bộ mẫu tạm đọc bằng giọng máy và trang ghi cảnh báo trong console. Khi thêm câu mới vào bài, phải tạo tệp giọng cho câu đó (`tools/gan_am.py`). Nút Chậm/Thường đổi tốc độ phát tệp.
+- Câu **tiếng Việt**: `TTV.phat({ tep: "am-ai/….mp3", chu })`, ưu tiên tệp giọng có sẵn. Câu nào chưa có tệp thì bộ mẫu tạm đọc bằng giọng máy và trang ghi cảnh báo trong console. Khi thêm câu mới vào bài, phải tạo tệp giọng cho câu đó (`tools/gan_am.py`). Nút Chậm/Thường đổi tốc độ phát tệp.
 - Câu **tiếng Anh**: `TTV.giong.doc(chu, { ngonNgu: "en" })` (giọng máy của thiết bị, vì trường chưa có giọng chuẩn tiếng Anh; máy không có giọng Anh thì im lặng).
 - Bộ mẫu chưa nạp (`window.TTV` chưa có): tệp tiếng Việt vẫn phát, tiếng Anh bỏ qua.
 - Phiên âm (ngoại lệ riêng, CVCEC 04-12-2026): dưới chữ tiếng Việt có một dòng xám ghi **IPA rút gọn** (trang chủ: tên món, hộp món, từ khoá; Vào Bếp: tên món, từ, các bước, trò Nghe và chọn, Nói theo, bảng 6 thanh). Dòng này sinh tự động khi trang chạy bằng `tools/ipa.js` (`window.VNE_IPA.ipa(chu)`), không gõ tay. Từ 13-12-2026 (CVCEC) ghi kiểu **IPA rút gọn**, dễ đọc như phiên âm trong từ điển Anh (/hænd/), bám chính tả, tham chiếu Wikipedia "Vietnamese phonology": không ʔ, không dấu phụ ̚ ̟ ͡ ˀ, không chữ chỉ thanh (ví dụ bàn tay /ɓaːn taj/, học /hɔk/, trường /ʈɨəŋ/, xanh /saɲ/); cùng quy ước với thẻ Bảng âm (IPA) và Từ điển của cổng (bảng quy ước: README cổng, mục "Quy ước IPA"). Thanh không ghi trong IPA; bảng 6 thanh của Vào Bếp ghi tên thanh cạnh phiên âm (`VNE_IPA.tenThanh(chu, "vi" | "en")`: ngang/level · huyền/falling · sắc/rising · hỏi/dipping · ngã/broken rising · nặng/heavy (low, cut off)). Từ đọc khác quy tắc thêm vào bảng `NGOAI_LE`. Kiểm thử: `node tests/ipa.test.js` (bộ mẫu CVCEC 13-12-2026 + mọi chữ tiếng Việt trên trang đều chuyển được + không còn ký hiệu ʔ ̚ ̟ ͡ ˀ ˥˦˧˨˩ + giống Bảng âm của cổng). Dòng IPA dùng phông hệ thống có đủ ký tự IPA (phông bộ mẫu chỉ có dải Latin/Việt), không gọi Google Fonts.
 
-- Danh sách câu: `giong-ai/can-doc.tsv` (thêm món mới thì chạy `python3 tools/tao_can_doc.py` rồi `python3 tools/gan_am.py`; không gọi robot) · trạng thái: `giong-ai/trang-thai.md`
+- Danh sách câu: `giong-ai/can-doc.tsv` (thêm món mới thì chạy `python3 tools/tao_can_doc.py` rồi `python3 tools/gan_am.py`; robot VieNeu tự tạo tệp cho câu mới khi can-doc.tsv đổi) · trạng thái: `giong-ai/trang-thai.md`
 - GitHub Actions (`Giọng đọc AI`) tự chạy mỗi ngày lúc 08:15 UTC cho đến khi đủ; cần secret `GEMINI_API_KEY` trong Settings → Secrets and variables → Actions.
 
 ## Ghi kết quả học (Vào Bếp Nhà Em)

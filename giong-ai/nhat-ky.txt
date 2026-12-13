@@ -1,13 +1,2 @@
-Lô 12 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  trứng ốp la  |  trứng ốp la
-0.00  khuấy  |  Huỳnh
-0.50  đậu bắp  |  Động bắp
-1.00  Thêm đường và dừa nạo, trộn đều.  |  thêm đường và dừa nạo trộn đều
-1.00  Thả chả nướng vào bát nước chấm.  |  Thả chả nướng vào bát nước chấm.
-1.00  Nướng sườn trên than đến khi vàng thơm.  |  Nướng sườn trên than đến khi vàng thơm.
-0.83  Tách hạt bắp ra khỏi lõi.  |  Tách hạt bóp ra khỏi lõi
-1.00  Ngâm gạo nếp trong nước qua đêm.  |  ngâm gạo nếp trong nước qua đêm.
-1.00  Ninh xương bò với gừng, hành, hoa hồi và quế.  |  Ninh xương bò với gừng, hành, hoa hồi và quế
-0.00  mắm ruốc  |  Mầm suốc
-1.00  Cách làm Bún bò Huế.  |  Cách làm bún bò Huế
-0.88  Nặn thịt xay thành những miếng chả nhỏ.  |  nặn thịt xay thành những miếng chả nhò
+Ẩm thực Việt – Vào Bếp: 253 câu · cần tạo 0 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Không còn câu nào cần tạo.
