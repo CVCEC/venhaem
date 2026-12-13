@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Cập nhật giong-ai/can-doc.tsv (danh sách câu tiếng Việt cần giọng AI) từ MON_AN trong vao-bep/index.html.
+"""Cập nhật giong-ai/can-doc.tsv (danh sách câu tiếng Việt cần giọng đọc) từ MON_AN trong vao-bep/index.html.
 
 Chỉ THÊM câu mới và bổ sung cột "bai"; không xoá, không đổi mã câu đã có (mã = 12 ký tự đầu sha1("Kore|" + câu)).
-Không gọi robot / AI: tệp giọng do GitHub Actions (tools/giong_ai.py) tạo sau khi gộp vào main.
+Không gọi robot: tệp giọng VieNeu-TTS "Ngọc Huyền" do GitHub Actions (tools/giong_vieneu.py) tạo khi can-doc.tsv đổi.
+Giữ GIONG = "Kore" chỉ để mã câu (tên tệp) không đổi.
 Cách chạy:  python3 tools/tao_can_doc.py   (cần node để đọc MON_AN), rồi python3 tools/gan_am.py
 """
 import hashlib, json, pathlib, subprocess, unicodedata
