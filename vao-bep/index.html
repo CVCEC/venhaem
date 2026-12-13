@@ -71,7 +71,7 @@ a[href^="mailto:"]{padding-block:14px}
 /* vùng chạm tối thiểu 44px cho chữ bấm để nghe (quy tắc 11) */
 .bubble b[data-say],.tones .vi,.steps .vi,.target .vi,.dhero h1{min-height:44px;display:flex;align-items:center}
 .vi{font-family:var(--f-display);font-weight:700}
-/* Dòng IPA giọng Hà Nội dưới chữ tiếng Việt (CVCEC 04-12-2026; ngoại lệ riêng – phiên âm). Phông bộ mẫu chỉ có dải Latin/Việt,
+/* Dòng IPA rút gọn dưới chữ tiếng Việt (CVCEC 04-12-2026; ngoại lệ riêng – phiên âm; IPA rút gọn từ 13-12-2026). Phông bộ mẫu chỉ có dải Latin/Việt,
    nên dòng IPA dùng phông hệ thống có đủ ký tự IPA (không gọi Google Fonts). Sinh tự động bằng tools/ipa.js. */
 .ipa{display:block;font-family:"Charis SIL","Doulos SIL","Gentium Plus","Noto Sans","DejaVu Sans","Segoe UI","Lucida Grande","Arial Unicode MS",system-ui,sans-serif;font-weight:400;font-size:14px;line-height:1.45;color:var(--ink-soft);letter-spacing:.01em;overflow-wrap:anywhere}
 .hello .ipa,.dhero .ipa{font-size:16px;margin:4px 0 6px}
@@ -284,7 +284,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 
 <script src="am-ai.js"></script>
 <script src="../data/ve-mon.js?v=20261204"></script>
-<script src="../tools/ipa.js?v=2026121202"></script>
+<script src="../tools/ipa.js?v=2026121301"></script>
 <script>
 const MON_AN = [
  { id:'nem', vi:'Nem rán', en:'Crispy fried spring rolls', region:'Hanoi', protein:'Pork', img:'img/dish/nem.jpg?v=20261212',
@@ -521,9 +521,11 @@ if (typeof module!=='undefined') module.exports={splitTone};
   const NUM=['một','hai','ba','bốn','năm','sáu','bảy','tám'];
   const app=document.getElementById('app');
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  /* Dòng IPA (giọng Hà Nội) dưới chữ tiếng Việt, sinh từ tools/ipa.js; ẩn với trình đọc màn hình */
-  const IPA_NHAN='IPA (Hanoi pronunciation)';
+  /* Dòng IPA rút gọn dưới chữ tiếng Việt (không ghi thanh), sinh từ tools/ipa.js; ẩn với trình đọc màn hình */
+  const IPA_NHAN='IPA';
   const ipa=t=>window.VNE_IPA?'<span class="ipa" aria-hidden="true" title="'+IPA_NHAN+'">'+esc(VNE_IPA.ipa(t))+'</span>':'';
+  /* IPA kèm tên thanh (bảng 6 thanh): /maː/ · huyền (VI) / falling (EN), theo ngôn ngữ đang chọn */
+  const ipaThanh=t=>window.VNE_IPA?'<span class="ipa" aria-hidden="true" title="'+IPA_NHAN+'">'+esc(VNE_IPA.ipa(t))+' · '+VN(VNE_IPA.tenThanh(t,'vi'),VNE_IPA.tenThanh(t,'en'))+'</span>':'';
   const say=(t,cls)=>'<span class="vi '+(cls||'')+'" lang="vi" data-say="'+esc(t)+'">'+esc(t)+'</span>';
   const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
   /* Ảnh món: món cũ có ảnh chụp (img); món mới (04-12-2026) dùng tranh vẽ SVG (ve, data/ve-mon.js) */
@@ -656,22 +658,22 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <p class="eyebrow">Pronunciation guide</p>
       <h2 id="read-h">How Vietnamese sounds</h2>
       <p class="lede" style="margin-top:8px">Listen first, then read the Vietnamese with all its marks. Tap any Vietnamese word to hear it.</p>
-      <p class="lede" style="margin-top:6px">The grey line under each Vietnamese word is its <b>IPA (Hanoi pronunciation)</b>, written in the International Phonetic Alphabet. The marks after each syllable show the tone, from low <span class="ipa" style="display:inline" aria-hidden="true">˩</span> to high <span class="ipa" style="display:inline" aria-hidden="true">˥</span>; <span class="ipa" style="display:inline" aria-hidden="true">ˀ</span> and <span class="ipa" style="display:inline" aria-hidden="true">ʔ</span> mean the voice catches (<span class="ipa" style="display:inline" aria-hidden="true">ʔ</span> at the start: a word that begins with a vowel). The small mark in <span class="ipa" style="display:inline" aria-hidden="true">p̚ t̚ k̚</span> means the final sound is held, not released. The symbols follow Wiktionary and Wikipedia, so you can compare, and are the same as the Sound chart in Speaking practice.</p>
+      <p class="lede" style="margin-top:6px">The grey line under each Vietnamese word is its <b>IPA</b> (International Phonetic Alphabet), written simply, like the pronunciation in an English dictionary. Tones are not written in the IPA line: listen, and read the tone marks on the Vietnamese letters. The symbols are the same as the Sound chart in Speaking practice.</p>
       <div class="guide">
         <div>
           <h3>Six tones</h3>
           <ul class="tones">
-            ${[['ma','level, steady','(none)'],['má','rising','↗'],['mà','falling, low','↘'],['mả','dipping, then up','↘↗'],['mã','rising with a catch','~↗'],['mạ','heavy, low and cut short','↓']].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span>${ipa(t[0])}<span class="arrow">${t[2]}</span><small>${t[1]}</small></li>`).join('')}
+            ${[['ma','level, steady','(none)'],['má','rising','↗'],['mà','falling, low','↘'],['mả','dipping, then up','↘↗'],['mã','rising with a catch','~↗'],['mạ','heavy, low and cut short','↓']].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span>${ipaThanh(t[0])}<span class="arrow">${t[2]}</span><small>${t[1]}</small></li>`).join('')}
           </ul>
         </div>
         <div>
           <h3>Sounds that surprise</h3>
           <dl class="sounds">
-            <dt>d, gi, r<span class="ipa" aria-hidden="true">/z/</span></dt><dd>sound like <b>z</b> in Hanoi</dd>
+            <dt>d, gi · r<span class="ipa" aria-hidden="true">/z/ · /r/</span></dt><dd>sound like <b>z</b> in Hanoi (r too)</dd>
             <dt>đ<span class="ipa" aria-hidden="true">/ɗ/</span></dt><dd>like English <b>d</b></dd>
             <dt>nh<span class="ipa" aria-hidden="true">/ɲ/</span></dt><dd><b>ny</b>, as in "canyon"</dd>
             <dt>ng<span class="ipa" aria-hidden="true">/ŋ/</span></dt><dd>as in "si<b>ng</b>", even at the start of a word</dd>
-            <dt>ph · x · tr<span class="ipa" aria-hidden="true">/f/ · /s/ · /c/</span></dt><dd><b>f</b> · <b>s</b> · <b>ch</b></dd>
+            <dt>ph · x · tr<span class="ipa" aria-hidden="true">/f/ · /s/ · /ʈ/</span></dt><dd><b>f</b> · <b>s</b> · <b>ch</b></dd>
             <dt>kh<span class="ipa" aria-hidden="true">/x/</span></dt><dd>like "ch" in Scottish "loch"</dd>
             <dt>a · ă<span class="ipa" aria-hidden="true">/aː/ · /a/</span></dt><dd><b>ah</b> · ă is a short, clipped "ah"</dd>
             <dt>ơ, â<span class="ipa" aria-hidden="true">/əː/ · /ə/</span></dt><dd><b>uh</b>; ơ is longer</dd>
