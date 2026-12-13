@@ -14,7 +14,7 @@ Biến môi trường:
   TOI_DA_LUOT      số lượt gọi tối đa trong lần chạy này (mặc định 400)
   PHUT             thời gian chạy tối đa, phút (mặc định 300)
   MODEL            tên mô hình (tuỳ chọn; mặc định thử lần lượt các mô hình đọc của Gemini)
-  CHI_BAI          chỉ làm câu của những bài này, ví dụ "quyen-1/bai-01,quyen-1/bai-02" (để chạy thử)
+  CHI_BAI          chỉ làm câu của những bài này, ví dụ "vao-bep/bun-bo-hue,vao-bep/xoi-gac" (để chạy thử)
 """
 import base64, datetime, difflib, json, os, pathlib, re, subprocess, sys, tempfile, time, unicodedata
 import requests
