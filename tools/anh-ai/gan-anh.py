@@ -17,6 +17,9 @@ Cách dùng (chạy ở gốc kho venhaem):
   (giữ ve làm dự phòng); đủ 6 ảnh bước thì thêm photos:[…]; đủ 8 ảnh từ thì thêm wimg:[…]
   (từ đã có ảnh ở món cũ thì dùng lại ảnh đó). Món cũ chỉ đổi ảnh đại diện (thêm ?v= để máy tải ảnh mới).
   Trang chủ index.html (DISHES) cũng nhận "img".
+- Món "Sắp có" (chưa có bài Vào Bếp, CVCEC duyệt 14-12-2026): dòng dish có tep_dich img/dish/sap-co/<id>.jpg,
+  mon = id trong data/danh-sach-mon.js. Ảnh chỉ ghi vào img/dish/sap-co/ (trang chủ) và thêm img:'…?v=…' vào
+  món đó trong data/danh-sach-mon.js (nâng ?v= của tệp này trong index.html); không đụng MON_AN.
 - --thu: chỉ in ra việc sẽ làm, không ghi tệp.
 Cần Pillow (pip install pillow).
 """
@@ -186,6 +189,16 @@ def sua_dishes(html, mon, img):
     return html[:m.start()] + moi + html[m.end():]
 
 
+SAP_CO = 'img/dish/sap-co/'
+
+
+def sua_danh_sach(js, mon, img):
+    m = re.search(r"^([ \t]*\{ id: '%s',[^\n]*?)(?: img: '[^']*',)?\n" % re.escape(mon), js, re.M)
+    if not m:
+        print('  ! không thấy món %s trong data/danh-sach-mon.js' % mon); return js
+    return js[:m.start()] + m.group(1) + " img: '%s',\n" % img + js[m.end():]
+
+
 def main():
     ap = argparse.ArgumentParser(description='Gắn ảnh AI vào Vào Bếp Nhà Em')
     ap.add_argument('thu_muc')
@@ -229,7 +242,7 @@ def main():
         else:
             out = dong_dau(cat_ty_le(im, 800, 600))
             luu_jpg(out, dich, 112)
-            if r['loai'] == 'dish':
+            if r['loai'] == 'dish' and not r['tep_dich'].startswith(SAP_CO):
                 luu_jpg(out, os.path.join(kho, 'img', 'dish', os.path.basename(dich)), 112)
 
     if thieu:
@@ -241,8 +254,17 @@ def main():
     chu = open(chu_trang, encoding='utf-8').read() if os.path.isfile(chu_trang) else None
     co = lambda t: os.path.isfile(os.path.join(kho, t)) or (a.thu and t in xong)
     rel = lambda t: t[len('vao-bep/'):] if t.startswith('vao-bep/') else t
+    ds_tep = os.path.join(kho, 'data', 'danh-sach-mon.js')
+    ds_js = open(ds_tep, encoding='utf-8').read() if os.path.isfile(ds_tep) else None
+    sap_xong = 0
     for mon in sorted(da_lam):
         mr = [r for r in rows if r['mon'] == mon]
+        sap = [r['tep_dich'] for r in mr if r['loai'] == 'dish' and r['tep_dich'].startswith(SAP_CO)]
+        if sap:
+            if ds_js is not None and co(sap[0]):
+                print('  Sắp có %-24s img:có' % mon)
+                ds_js = sua_danh_sach(ds_js, mon, sap[0] + '?v=' + a.v); sap_xong += 1
+            continue
         dish = [r['tep_dich'] for r in mr if r['loai'] == 'dish']
         steps = sorted({r['tep_dich'] for r in mr if r['loai'] == 'step'},
                        key=lambda t: int(re.search(r'-(\d+)\.jpg$', t).group(1)))
@@ -260,8 +282,12 @@ def main():
             chu = sua_dishes(chu, mon, img)
     if not a.thu:
         open(trang, 'w', encoding='utf-8').write(html)
+        if chu and sap_xong:
+            chu = re.sub(r'data/danh-sach-mon\.js\?v=\w+', 'data/danh-sach-mon.js?v=' + a.v, chu)
         if chu:
             open(chu_trang, 'w', encoding='utf-8').write(chu)
+        if ds_js is not None and sap_xong:
+            open(ds_tep, 'w', encoding='utf-8').write(ds_js)
     print('\nXong: %d ảnh%s. Kiểm tra: node tests/ipa.test.js, mở vao-bep/ trên iPad.' % (
         len(xong), ' (chạy thử, chưa ghi)' if a.thu else ''))
 
