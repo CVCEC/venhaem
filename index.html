@@ -336,7 +336,18 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 html[data-vne-nn="en"] .vne-vi{display:none !important}
 html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 .so-tay-dong{margin:14px 0 0}
-.so-tay-dong a{text-decoration:none}</style>
+.so-tay-dong a{text-decoration:none}
+/* Banner ảnh Trâu Con (CVCEC duyệt 14-12-2026): bộ mẫu chèn img.ttv-banner-anh vào section có data-ttv-banner
+   (lớp ttv-co-banner). Ảnh ở trên, tên góc trên thẻ trắng đè nhẹ mép dưới ảnh; quầy món SVG và nền trời
+   ẩn đi (vẫn hiện nếu ảnh không tải được). */
+.hero.ttv-canh.ttv-co-banner{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 0 12px;background:none;border-radius:0;overflow:visible;isolation:auto}
+.hero.ttv-co-banner>.ttv-banner-anh{order:0;border-radius:calc(var(--r) + 6px)}
+.hero.ttv-co-banner>.ttv-canh-trang-tri,.hero.ttv-co-banner>figure.quay{display:none !important}
+.hero.ttv-co-banner>.hero-chu{order:1;box-sizing:border-box;width:auto;min-width:min(420px,calc(100% - 32px));max-width:min(760px,calc(100% - 32px));margin:-40px auto 0;
+  padding:18px 28px 20px;background:var(--ttv-the);border-radius:var(--ttv-bo-goc);box-shadow:0 6px 18px rgba(0,48,96,.12);text-align:center}
+.hero.ttv-co-banner .hero-chu .translation{margin-bottom:16px}
+.hero.ttv-co-banner .hero-chu .cta-row{justify-content:center}
+@media (max-width:640px){.hero.ttv-co-banner>.hero-chu{margin-top:-20px;padding:12px 16px 14px;border-radius:18px}}</style>
 <script>
 /* Song ngữ (29-11-2026): trang vốn song ngữ (tiếng Anh kèm nhãn tiếng Việt). Khi người học chọn English
    (TTV.ngonNgu(), sự kiện "ttv-ngon-ngu"), các nhãn CHỈ có tiếng Việt (Món N, thẻ trò chơi)
@@ -364,8 +375,8 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 <main id="top">
 <!-- 29-11-2026 (CVCEC): góc Ẩm thực Việt của Làng học tập Trâu Con – học tiếng Việt qua món ăn.
      Phần chương trình chuyến đi về Việt Nam TẠM ẨN (các section có hidden + data-tam-an bên dưới), không xoá. -->
-<section class="hero ttv-canh" aria-labelledby="h-title">
-  <div>
+<section class="hero ttv-canh" aria-labelledby="h-title" data-ttv-banner="am-thuc">
+  <div class="hero-chu">
     <p class="eyebrow"><span class="vne-vi" lang="vi">Làng học tập Trâu Con · Góc Ẩm thực</span><span class="vne-en" lang="en">Trâu Con's Learning Village · Food corner</span></p>
     <h1 id="h-title"><span class="vne-vi" lang="vi">Ẩm thực Việt</span><span class="vne-en" lang="en">Vietnamese Food</span></h1>
     <p class="translation"><span class="vne-vi" lang="vi">Học tiếng Việt qua món ăn</span><span class="vne-en" lang="en">Learn Vietnamese through food</span></p>
