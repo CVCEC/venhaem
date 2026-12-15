@@ -77,7 +77,7 @@ window.VNE_DANH_SACH = [
     moVi: 'Thịt lợn quết quấn quanh que sả, nướng thơm, cuốn bánh tráng.', moEn: 'Pork paste grilled on lemongrass sticks and wrapped in rice paper.' },
   { id: 'bun-cha-ca', vi: 'Bún chả cá', en: 'Fish-cake noodle soup', mien: 'trung', noi: 'Đà Nẵng', noiEn: 'Đà Nẵng', img: 'img/dish/sap-co/bun-cha-ca.jpg?v=20261215',
     moVi: 'Nước dùng ngọt vị cá, chả cá chiên và hấp, bí đỏ, bún.', moEn: 'Sweet fish broth with fried and steamed fish cakes, pumpkin and noodles.' },
-  { id: 'banh-trang-cuon-thit-heo', vi: 'Bánh tráng cuốn thịt heo', en: 'Rice paper rolls with pork', mien: 'trung', noi: 'Đà Nẵng', noiEn: 'Đà Nẵng',
+  { id: 'banh-trang-cuon-thit-heo', vi: 'Bánh tráng cuốn thịt heo', en: 'Rice paper rolls with pork', mien: 'trung', noi: 'Đà Nẵng', noiEn: 'Đà Nẵng', img: 'img/dish/sap-co/banh-trang-cuon-thit-heo.jpg?v=20261215',
     moVi: 'Thịt lợn luộc thái mỏng cuốn bánh tráng với rau sống, chấm mắm nêm.', moEn: 'Boiled pork and herbs rolled in rice paper, dipped in anchovy sauce.' },
   { id: 'banh-canh-ca-loc', vi: 'Bánh canh cá lóc', en: 'Thick noodle soup with snakehead fish', mien: 'trung', noi: 'Quảng Trị', noiEn: 'Quảng Trị', img: 'img/dish/sap-co/banh-canh-ca-loc.jpg?v=20261215',
     moVi: 'Sợi bánh canh dai trong nước dùng cá lóc đậm đà, rắc hành ngò.', moEn: 'Thick, chewy noodles in a rich snakehead-fish broth.' },
