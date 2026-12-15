@@ -9,7 +9,7 @@
 <title>Ẩm thực Việt · Vietnamese Food</title>
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
-<script src="data/danh-sach-mon.js?v=20261204"></script>
+<script src="data/danh-sach-mon.js?v=20261215"></script>
 <script src="data/ve-mon.js?v=20261204"></script>
 <script src="tools/ipa.js?v=2026121301"></script>
 <style>
@@ -94,6 +94,9 @@ figcaption{font-size:13.5px;color:var(--ink-soft);margin-top:10px;line-height:1.
 .sap-co .dvi{font-size:18px}
 .sap-co .den{font-size:13.5px}
 .sap-co .mo{font-size:13.5px;color:var(--ink-soft);line-height:1.4;margin-top:2px}
+/* 14-12-2026 (CVCEC): món "Sắp có" có ảnh (trường img trong data/danh-sach-mon.js, do tools/anh-ai/gan-anh.py ghi) thì hiện ảnh ở đầu thẻ; chưa có ảnh thì thẻ chỉ có chữ như cũ */
+.sap-co .sap-anh{display:block;aspect-ratio:4/3;margin:-10px -14px 8px;overflow:hidden;border-radius:12px 12px 0 0;background:var(--paper-2)}
+.sap-co .sap-anh img{display:block;width:100%;height:100%;object-fit:cover}
 .sap-tag{align-self:flex-start;margin-top:6px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--paper-2);color:var(--ink)}
 @media (max-width:820px){.sap-co{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.sap-co{grid-template-columns:1fr}}
@@ -766,6 +769,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
     if(d.img) return '<img src="'+d.img+'" width="800" height="600" loading="lazy" alt="'+esc(d.vi)+': '+esc(d.en.charAt(0).toLowerCase()+d.en.slice(1))+', as typically served">';
     return VE&&d.ve?VE.the(d.ve,d.vi+': '+d.en+' (illustration)'):'';
   }
+  function anhSap(x){return x.img?'<span class="sap-anh"><img src="'+esc(x.img)+'" width="800" height="600" loading="lazy" alt="'+esc(x.vi)+': '+esc(x.en.charAt(0).toLowerCase()+x.en.slice(1))+', as typically served"></span>':''}
   var hop=document.getElementById('vne-mien');
   if(hop&&DS.length){
     hop.innerHTML=MIEN.map(function(m){
@@ -777,7 +781,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
           return '<li><button class="dish" type="button" data-dish="'+k+'" aria-haspopup="dialog"><span class="thumb">'+anh(d)+'</span>'
             +'<span class="dish-meta"><span class="num">'+VN('Món','Dish')+' '+(k+1)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="dvi" lang="vi">'+esc(d.vi)+'</span>'+IPA(d.vi)+'<span class="den">'+esc(d.en)+'</span><span class="ptag p-'+d.protein.toLowerCase()+'">'+esc(d.protein)+'</span></span></button></li>'}).join('')+'</ol>':'')
         +(sap.length?'<ul class="sap-co" aria-label="'+esc(m.en)+': coming soon">'+sap.map(function(x){
-          return '<li><span class="dvi" lang="vi">'+esc(x.vi)+'</span>'+IPA(x.vi)+'<span class="den">'+esc(x.en)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="mo">'+VN(x.moVi,x.moEn)+'</span><span class="sap-tag">'+VN('Sắp có','Coming soon')+'</span></li>'}).join('')+'</ul>':'')
+          return '<li>'+anhSap(x)+'<span class="dvi" lang="vi">'+esc(x.vi)+'</span>'+IPA(x.vi)+'<span class="den">'+esc(x.en)+' · '+(x.noi===x.noiEn?esc(x.noi):VN(x.noi,x.noiEn))+'</span><span class="mo">'+VN(x.moVi,x.moEn)+'</span><span class="sap-tag">'+VN('Sắp có','Coming soon')+'</span></li>'}).join('')+'</ul>':'')
         +'</div>';
     }).join('');
   }
