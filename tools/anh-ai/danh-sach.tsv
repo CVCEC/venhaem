@@ -157,15 +157,35 @@ vao-bep/img/words/canhchua-dau-bap.jpg	canh-chua	word	MAHdSNVg2Us	https://www.ca
 vao-bep/img/words/chay-gia.jpg	canh-chua	word			"Từ ""giá"": dùng lại ảnh có sẵn, không cần tải"	giá	5
 vao-bep/img/words/canhchua-rau-ngo.jpg	canh-chua	word	MAHdWS-3ajY	https://www.canva.com/M/MAHdWS-3ajY	"Từ ""rau ngổ"" (rice-paddy herb (ngò om in the South))"	rau ngổ	6
 vao-bep/img/words/canhchua-toi-phi.jpg	canh-chua	word	MAHdW0LCr8k	https://www.canva.com/M/MAHdW0LCr8k	"Từ ""tỏi phi"" (fried garlic)"	tỏi phi	7
-img/dish/sap-co/banh-cuon.jpg	banh-cuon	dish	MAHdtgC7Fjs	https://www.canva.com/M/MAHdtgC7Fjs	Sắp có – Bánh cuốn: bánh cuốn nhân thịt mộc nhĩ, hành phi, chả lụa, bát nước chấm		
-img/dish/sap-co/banh-chung.jpg	banh-chung	dish	MAHdt9Q1eHw	https://www.canva.com/M/MAHdt9Q1eHw	Sắp có – Bánh chưng: một chiếc bánh nguyên gói lá dong buộc lạt, đĩa bánh cắt miếng thấy nếp, đậu xanh, thịt (CVCEC xem kỹ: miếng cắt hình tam giác)		
-img/dish/sap-co/cha-ca.jpg	cha-ca	dish	MAHducTGwcc	https://www.canva.com/M/MAHducTGwcc	Sắp có – Chả cá Lã Vọng: chảo cá nghệ với hành lá, thì là, đĩa bún, rau thơm, lạc rang, bát mắm (CVCEC xem kỹ: miếng cá trông hơi giống đậu phụ, thì là chưa rõ)		
-img/dish/sap-co/bun-thang.jpg	bun-thang	dish	MAHduu5Q098	https://www.canva.com/M/MAHduu5Q098	Sắp có – Bún thang: bát bún nước trong với trứng tráng thái sợi, gà xé, rau thơm (CVCEC xem kỹ: chưa thấy rõ giò lụa)		
-img/dish/sap-co/bun-rieu.jpg	bun-rieu	dish	MAHdu5NBmE8	https://www.canva.com/M/MAHdu5NBmE8	Sắp có – Bún riêu cua: bát bún nước cua cà chua, riêu cua, đậu phụ rán, hành lá, đĩa rau sống, giá, chanh		
-img/dish/sap-co/xoi-xeo.jpg	xoi-xeo	dish	MAHdvTRldPs	https://www.canva.com/M/MAHdvTRldPs	Sắp có – Xôi xéo: xôi nghệ vàng trên lá chuối, phủ đậu xanh và hành phi (CVCEC xem kỹ: xôi nén khuôn tròn, lớp đậu xanh hơi nhạt)		
-img/dish/sap-co/banh-tom.jpg	banh-tom	dish	MAHdvmLq-MY	https://www.canva.com/M/MAHdvmLq-MY	Sắp có – Bánh tôm Hồ Tây: bánh khoai lang sợi chiên giòn có tôm, đĩa rau sống, bát nước chấm đu đủ cà rốt		
-img/dish/sap-co/chao-suon.jpg	chao-suon	dish	MAHdwPXD25U	https://www.canva.com/M/MAHdwPXD25U	Sắp có – Cháo sườn: bát cháo mịn với thịt sườn, hành phi, hành lá, tiêu, đĩa quẩy		
-img/dish/sap-co/banh-da-cua.jpg	banh-da-cua	dish	MAHdxqrb0j0	https://www.canva.com/M/MAHdxqrb0j0	Sắp có – Bánh đa cua: bát bánh đa đỏ nước cua, rau muống, chả lá lốt, đậu phụ rán, hành		
-img/dish/sap-co/cao-lau.jpg	cao-lau	dish	MAHdxjGFHls	https://www.canva.com/M/MAHdxjGFHls	Sắp có – Cao lầu: sợi mì dai, thịt xá xíu, rau sống, giá, bánh giòn		
-img/dish/sap-co/banh-beo.jpg	banh-beo	dish	MAHdyPdrF60	https://www.canva.com/M/MAHdyPdrF60	Sắp có – Bánh bèo: mâm chén bánh bèo trắng rắc tôm chấy, mỡ hành, bát nước mắm ớt		
-img/dish/sap-co/banh-bot-loc.jpg	banh-bot-loc	dish	MAHdyChj8E8	https://www.canva.com/M/MAHdyChj8E8	Sắp có – bánh bột lọc Huế, bánh trong thấy nhân tôm, có gói lá chuối		
+img/dish/sap-co/banh-cuon.jpg	banh-cuon	dish			Sắp có – Bánh cuốn: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-chung.jpg	banh-chung	dish			Sắp có – Bánh chưng: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/cha-ca.jpg	cha-ca	dish			Sắp có – Chả cá Lã Vọng: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/bun-thang.jpg	bun-thang	dish			Sắp có – Bún thang: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/bun-rieu.jpg	bun-rieu	dish			Sắp có – Bún riêu cua: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/xoi-xeo.jpg	xoi-xeo	dish			Sắp có – Xôi xéo: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-tom.jpg	banh-tom	dish			Sắp có – Bánh tôm Hồ Tây: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/chao-suon.jpg	chao-suon	dish			Sắp có – Cháo sườn: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-da-cua.jpg	banh-da-cua	dish			Sắp có – Bánh đa cua: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/cao-lau.jpg	cao-lau	dish			Sắp có – Cao lầu: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-beo.jpg	banh-beo	dish			Sắp có – Bánh bèo: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-bot-loc.jpg	banh-bot-loc	dish			Sắp có – Bánh bột lọc: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-nam.jpg	banh-nam	dish			Sắp có – Bánh nậm: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/com-hen.jpg	com-hen	dish			Sắp có – Cơm hến: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/nem-lui.jpg	nem-lui	dish			Sắp có – Nem lụi: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/bun-cha-ca.jpg	bun-cha-ca	dish			Sắp có – Bún chả cá: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-trang-cuon-thit-heo.jpg	banh-trang-cuon-thit-heo	dish			Sắp có – Bánh tráng cuốn thịt heo: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-canh-ca-loc.jpg	banh-canh-ca-loc	dish			Sắp có – Bánh canh cá lóc: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-can.jpg	banh-can	dish			Sắp có – Bánh căn: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-it-la-gai.jpg	banh-it-la-gai	dish			Sắp có – Bánh ít lá gai: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-hoi.jpg	banh-hoi	dish			Sắp có – Bánh hỏi: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/hu-tieu.jpg	hu-tieu	dish			Sắp có – Hủ tiếu Nam Vang: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/ca-kho-to.jpg	ca-kho-to	dish			Sắp có – Cá kho tộ: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/thit-kho-trung.jpg	thit-kho-trung	dish			Sắp có – Thịt kho trứng: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-khot.jpg	banh-khot	dish			Sắp có – Bánh khọt: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/cha-gio.jpg	cha-gio	dish			Sắp có – Chả giò: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-tet.jpg	banh-tet	dish			Sắp có – Bánh tét: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/bun-thit-nuong.jpg	bun-thit-nuong	dish			Sắp có – Bún thịt nướng: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-pia.jpg	banh-pia	dish			Sắp có – Bánh pía: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/che-ba-mau.jpg	che-ba-mau	dish			Sắp có – Chè ba màu: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/banh-da-lon.jpg	banh-da-lon	dish			Sắp có – Bánh da lợn: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
+img/dish/sap-co/bo-kho.jpg	bo-kho	dish			Sắp có – Bò kho: ảnh AI Gemini (gemini-2.5-flash-image, CVCEC duyệt 16-12-2026; câu tả ở tools/anh-gemini/viec.tsv của kho cong-truong-tieng-viet)		
