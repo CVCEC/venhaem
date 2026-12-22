@@ -247,8 +247,12 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 @media print{body>*:not(.print-only){display:none !important}.print-only{display:block !important;padding:40px;font:18px/1.6 system-ui,sans-serif;text-align:center;color:#000}}
 
 /* Song ngữ: nhãn đổi theo ngôn ngữ người học chọn */
-html[data-vne-nn="en"] .vne-vi{display:none !important}
-html:not([data-vne-nn="en"]) .vne-en{display:none !important}
+/* Song ngữ (CVCEC 22-12-2026): luôn hiện cả tiếng Việt và tiếng Anh, tiếng Việt trước, tiếng Anh nhỏ hơn */
+.vne-vi+.vne-en::before{content:" · "}
+.vne-en,.sn-en{font-weight:400;opacity:.8}
+.sn-en{display:block;font-size:.82em;line-height:1.3}
+.sn-en.ngang{display:inline}
+.sn-en.ngang::before{content:" · "}
 .so-tay-dong{margin:12px 0 0}
 .so-tay-dong a{text-decoration:none}</style>
 <script>
@@ -270,7 +274,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 <div class="wrap">
   <header class="top">
     <nav class="top-links" aria-label="Site">
-      <a href="#">All dishes</a>
+      <a href="#"><span class="vne-vi" lang="vi">Các món</span><span class="vne-en" lang="en">All dishes</span></a>
       <a href="../"><span class="vne-vi" lang="vi">Ẩm thực Việt</span><span class="vne-en" lang="en">Vietnamese Food</span></a>
     </nav>
   </header>
@@ -288,7 +292,7 @@ html:not([data-vne-nn="en"]) .vne-en{display:none !important}
 <script src="../tools/ipa.js?v=2026121301"></script>
 <script>
 const MON_AN = [
- { id:'nem', vi:'Nem rán', en:'Crispy fried spring rolls', region:'Hanoi', protein:'Pork', img:'img/dish/nem.jpg?v=20261222',
+ { id:'nem', introVi:"Nem rán là món nem giòn của Hà Nội: thịt lợn băm, miến, mộc nhĩ và rau củ được cuốn trong bánh đa nem mỏng rồi rán đến khi vàng giòn. Ở miền Nam, món này được gọi là chả giò.", meaningVi:"Mâm cỗ của các gia đình miền Bắc không thể thiếu một đĩa nem. Nem có mặt trong ngày Tết Nguyên đán, đám cưới và ngày giỗ, khi họ hàng quây quần để tưởng nhớ người đã khuất. Làm nem là việc của cả nhà: một người trộn nhân, còn mọi người ngồi quanh mâm cùng cuốn.", vi:'Nem rán', en:'Crispy fried spring rolls', region:'Hanoi', protein:'Pork', img:'img/dish/nem.jpg?v=20261222',
    wimg:['img/words/nem-thit-lon-xay.jpg?v=20261222','img/words/nem-mien.jpg?v=20261222','img/words/nem-moc-nhi.jpg?v=20261222','img/words/nem-ca-rot.jpg?v=20261222','img/words/nem-hanh-kho.jpg?v=20261222','img/words/nem-trung.jpg?v=20261222','img/words/nem-banh-da-nem.jpg?v=20261222','img/words/nem-ran.jpg?v=20261222'],
    photos:['img/steps/nem-1.jpg?v=20261222','img/steps/nem-2.jpg?v=20261222','img/steps/nem-3.jpg?v=20261222','img/steps/nem-4.jpg?v=20261222','img/steps/nem-5.jpg?v=20261222','img/steps/nem-6.jpg?v=20261222'],
    intro:"Nem rán are Hanoi's crispy fried spring rolls: minced pork, glass noodles, wood-ear mushrooms and vegetables rolled in thin rice paper and fried until golden. In southern Vietnam the same dish is called chả giò.",
@@ -300,7 +304,7 @@ const MON_AN = [
           ['Đặt nhân lên bánh đa nem rồi cuốn chặt tay.','Put the filling on the rice paper and roll it up tightly.'],
           ['Rán nem trong dầu nóng đến khi vàng giòn.','Fry the rolls in hot oil until golden and crisp.'],
           ['Ăn nem với bún, rau sống và nước chấm.','Eat them with rice noodles, fresh herbs and dipping sauce.']] },
- { id:'bun-moc', vi:'Bún mọc', en:'Pork-ball noodle soup', region:'Hanoi', protein:'Pork', img:'img/dish/bunmoc.jpg?v=20261222',
+ { id:'bun-moc', introVi:"Bún mọc là món bún nước thanh nhẹ của Hà Nội: nước dùng trong ninh từ xương lợn, sợi bún mềm và mọc, những viên thịt lợn mềm có lẫn mộc nhĩ và nấm hương.", meaningVi:"Đây là bữa sáng hằng ngày nhẹ nhàng, thường ăn ở quán vỉa hè trên những chiếc ghế nhựa thấp, rất được yêu thích vào những buổi sáng lạnh. Mọc là những viên mềm, dai, làm từ giò sống – thịt lợn sống giã nhuyễn và nêm gia vị – và mỗi nhà có một cách viên riêng.", vi:'Bún mọc', en:'Pork-ball noodle soup', region:'Hanoi', protein:'Pork', img:'img/dish/bunmoc.jpg?v=20261222',
    photos:['img/steps/bunmoc-1.jpg?v=20261222','img/steps/bunmoc-2.jpg?v=20261222','img/steps/bunmoc-3.jpg?v=20261222','img/steps/bunmoc-4.jpg?v=20261222','img/steps/bunmoc-5.jpg?v=20261222','img/steps/bunmoc-6.jpg?v=20261222'],
    wimg:['img/words/bunmoc-xuong-lon.jpg?v=20261222','img/words/bunmoc-gio-song.jpg?v=20261222','img/words/bunmoc-nam-huong.jpg?v=20261222','img/words/nem-moc-nhi.jpg?v=20261222','img/words/bunmoc-bun.jpg?v=20261222','img/words/bunmoc-hanh-la.jpg?v=20261222','img/words/bunmoc-nuoc-mam.jpg?v=20261222','img/words/bunmoc-hat-tieu.jpg?v=20261222'],
    intro:"Bún mọc is a light Hanoi noodle soup: a clear pork-bone broth, soft rice vermicelli and mọc, tender pork balls flecked with wood-ear and shiitake mushrooms.",
@@ -312,7 +316,7 @@ const MON_AN = [
           ['Thả mọc vào nồi nước dùng đang sôi.','Drop the balls into the boiling broth.'],
           ['Nêm nước mắm và hạt tiêu cho vừa ăn.','Season with fish sauce and pepper to taste.'],
           ['Cho bún vào bát, chan nước dùng, rắc hành lá.','Put noodles in a bowl, ladle over the broth and add spring onion.']] },
- { id:'pho-ga', vi:'Phở gà', en:'Chicken pho', region:'Hanoi', protein:'Chicken', img:'img/dish/phoga.jpg?v=20261222',
+ { id:'pho-ga', introVi:"Phở gà là phở nấu với thịt gà: nước dùng trong và thơm, làm từ một con gà luộc nguyên con với gừng và hành khô nướng, chan lên bánh phở dẹt, ăn cùng thịt gà xé, hành lá và lá chanh thái chỉ.", meaningVi:"Phở là món ăn nổi tiếng nhất của Việt Nam. Phở ra đời ở miền Bắc vào đầu những năm 1900 và trở nên nổi tiếng nhờ Hà Nội. Người Hà Nội kể rằng phở gà phổ biến từ cuối những năm 1930, khi có những ngày trong tuần không được bán thịt bò. Ngày nay, một bát phở nóng hổi là bữa sáng quen thuộc của người Hà Nội, ăn từ sớm trước giờ đi làm.", vi:'Phở gà', en:'Chicken pho', region:'Hanoi', protein:'Chicken', img:'img/dish/phoga.jpg?v=20261222',
    photos:['img/steps/phoga-1.jpg?v=20261222','img/steps/phoga-2b.jpg?v=20261222','img/steps/phoga-3.jpg?v=20261222','img/steps/phoga-4.jpg?v=20261222','img/steps/phoga-5.jpg?v=20261222','img/steps/phoga-6.jpg?v=20261222'],
    wimg:['img/words/phoga-ga-luoc.jpg?v=20261222','img/words/phoga-banh-pho.jpg?v=20261222','img/words/phoga-gung.jpg?v=20261222','img/words/nem-hanh-kho.jpg?v=20261222','img/words/phoga-la-chanh.jpg?v=20261222','img/words/bunmoc-hanh-la.jpg?v=20261222','img/words/phoga-chanh.jpg?v=20261222','img/words/phoga-ot.jpg?v=20261222'],
    intro:"Phở gà is chicken pho: a clear, fragrant broth made by poaching a whole chicken with charred ginger and shallots, served over flat rice noodles with shredded chicken, spring onion and fine strips of lime leaf.",
@@ -324,7 +328,7 @@ const MON_AN = [
           ['Lọc nước dùng và nêm nước mắm.','Strain the broth and season it with fish sauce.'],
           ['Trần bánh phở qua nước sôi.','Dip the noodles briefly in boiling water.'],
           ['Xếp gà, hành lá, lá chanh lên bánh phở rồi chan nước dùng.','Top with chicken, spring onion and lime leaf, then ladle over the broth.']] },
- { id:'com-ga', vi:'Cơm gà Hội An', en:'Hội An chicken rice', region:'Hội An', protein:'Chicken', img:'img/dish/comga.jpg?v=20261222',
+ { id:'com-ga', introVi:"Cơm gà Hội An là món cơm gà của phố cổ: gạo nấu với nước luộc gà và nghệ cho đến khi vàng óng, bên trên là thịt gà xé trộn hành tây và rau răm, ăn kèm đu đủ ngâm chua và tương ớt.", meaningVi:"Đây là bữa trưa đặc trưng của Hội An, được bán ở những quán nhỏ do gia đình làm chủ trong phố cổ. Một con gà thành cả một bữa ăn: nước luộc làm cơm thêm thơm, thịt được xé bằng tay, không bỏ phí thứ gì – đó là nếp tiết kiệm có trong cách nấu ăn của các gia đình Việt.", vi:'Cơm gà Hội An', en:'Hội An chicken rice', region:'Hội An', protein:'Chicken', img:'img/dish/comga.jpg?v=20261222',
    photos:['img/steps/comga-1.jpg?v=20261222','img/steps/comga-2.jpg?v=20261222','img/steps/comga-3.jpg?v=20261222','img/steps/comga-4.jpg?v=20261222','img/steps/comga-5.jpg?v=20261222','img/steps/comga-6.jpg?v=20261222'],
    wimg:['img/words/comga-ga-ta.jpg?v=20261222','img/words/comga-gao.jpg?v=20261222','img/words/comga-nghe.jpg?v=20261222','img/words/comga-hanh-tay.jpg?v=20261222','img/words/comga-rau-ram.jpg?v=20261222','img/words/comga-du-du-xanh.jpg?v=20261222','img/words/phoga-ot.jpg?v=20261222','img/words/comga-mo-ga.jpg?v=20261222'],
    intro:"Cơm gà Hội An is the old town's chicken rice: rice cooked in chicken broth with turmeric until golden, topped with shredded chicken tossed with onion and rau răm (Vietnamese coriander), and served with pickled papaya and chili sauce.",
@@ -336,7 +340,7 @@ const MON_AN = [
           ['Xé gà, bóp với hành tây và rau răm.','Shred the chicken and toss it by hand with onion and rau răm.'],
           ['Bào đu đủ xanh làm dưa chua.','Shred green papaya for a quick pickle.'],
           ['Bày cơm, gà, dưa và tương ớt ra đĩa.','Plate the rice with the chicken, pickle and chili sauce.']] },
- { id:'pho-cuon', vi:'Phở cuốn', en:'Beef pho rolls', region:'Hanoi', protein:'Beef', img:'img/dish/phocuon.jpg?v=20261222',
+ { id:'pho-cuon', introVi:"Phở cuốn là những cuốn mềm làm từ tấm bánh phở tươi chưa thái, cuốn thịt bò xào, xà lách và rau thơm, chấm nước mắm chua ngọt.", meaningVi:"Phở cuốn có nguồn gốc từ Ngũ Xã, một khu phố cạnh hồ Trúc Bạch ở Hà Nội, nay có rất nhiều quán phở cuốn. Món này biến hương vị của phở thành món ăn bằng tay để cùng chia nhau: mỗi người tự cuốn tại bàn và vừa ăn vừa trò chuyện.", vi:'Phở cuốn', en:'Beef pho rolls', region:'Hanoi', protein:'Beef', img:'img/dish/phocuon.jpg?v=20261222',
    photos:['img/steps/phocuon-1.jpg?v=20261222','img/steps/phocuon-2.jpg?v=20261222','img/steps/phocuon-3.jpg?v=20261222','img/steps/phocuon-4.jpg?v=20261222','img/steps/phocuon-5.jpg?v=20261222'],
    wimg:['img/words/phocuon-banh-pho.jpg?v=20261222','img/words/phocuon-thit-bo-2.jpg?v=20261222','img/words/phocuon-toi.jpg?v=20261222','img/words/phocuon-xa-lach.jpg?v=20261222','img/words/phocuon-rau-mui.jpg?v=20261222','img/words/phocuon-rau-thom.jpg?v=20261222','img/words/phocuon-duong.jpg?v=20261222','img/words/phoga-chanh.jpg?v=20261222'],
    intro:"Phở cuốn are soft rolls made from uncut sheets of fresh pho noodle, wrapped around stir-fried beef, lettuce and herbs, and dipped in a sweet-and-sour fish sauce.",
@@ -347,7 +351,7 @@ const MON_AN = [
           ['Đặt rau và thịt bò lên miếng bánh.','Lay herbs and beef on each sheet.'],
           ['Cuốn chặt tay để nhân không bị rơi ra.','Roll tightly so the filling stays inside.'],
           ['Pha nước chấm chua ngọt với chanh và đường.','Mix a sweet-and-sour dipping sauce with lime and sugar.']] },
- { id:'bo-la-lot', vi:'Bò lá lốt', en:'Beef in betel leaves', region:'Across Vietnam', protein:'Beef', img:'img/dish/bolalot.jpg?v=20261222',
+ { id:'bo-la-lot', introVi:"Bò lá lốt là thịt bò băm ướp sả, tỏi và hành khô, cuốn trong lá lốt có vị hơi cay, rồi áp chảo cho đến khi lá bóng và dậy mùi thơm.", meaningVi:"Lá lốt giữ cho thịt bò mọng nước và toả ra mùi thơm khói, hơi cay mà đứng từ đầu phố đã ngửi thấy. Đây là món được yêu thích trong những bữa họp mặt gia đình khắp Việt Nam, ăn cuốn với xà lách, bún, rau thơm và nước chấm.", vi:'Bò lá lốt', en:'Beef in betel leaves', region:'Across Vietnam', protein:'Beef', img:'img/dish/bolalot.jpg?v=20261222',
   photos:['img/steps/bolalot-1.jpg?v=20261222','img/steps/bolalot-2.jpg?v=20261222','img/steps/bolalot-3.jpg?v=20261222','img/steps/bolalot-4.jpg?v=20261222','img/steps/bolalot-5.jpg?v=20261222','img/steps/bolalot-6.jpg?v=20261222'],
    wimg:['img/words/bolalot-la-lot.jpg?v=20261222','img/words/bolalot-thit-bo-xay.jpg?v=20261222','img/words/bolalot-sa.jpg?v=20261222','img/words/phocuon-toi.jpg?v=20261222','img/words/bolalot-hanh-kho.jpg?v=20261222','img/words/chay-lac-rang.jpg?v=20261222','img/words/bunmoc-bun.jpg?v=20261222','img/words/bolalot-cuon.jpg?v=20261222'],
    intro:"Bò lá lốt is minced beef seasoned with lemongrass, garlic and shallots, wrapped in peppery lá lốt (wild betel) leaves and pan-fried until the leaves turn glossy and fragrant.",
@@ -359,7 +363,7 @@ const MON_AN = [
           ['Cuốn lá thật chặt thành từng cuộn nhỏ.','Roll each leaf tightly into a small roll.'],
           ['Áp chảo đến khi lá thơm và bóng.','Pan-fry until the leaves are fragrant and glossy.'],
           ['Rắc lạc rang, ăn kèm bún và rau sống.','Sprinkle with roasted peanuts and serve with noodles and herbs.']] },
- { id:'com-chay', vi:'Mâm cơm chay', en:'A vegetarian family meal', region:'Hanoi', protein:'Vegetarian', img:'img/dish/comchay.jpg?v=20261222',
+ { id:'com-chay', introVi:"Một mâm cơm chay của gia đình: đậu phụ sốt cà chua, rau muống xào tỏi, canh rau nấu nấm thanh nhẹ và cơm trắng, bày chung trên một mâm để cả nhà cùng ăn.", meaningVi:"Mâm cơm là trung tâm của đời sống gia đình Việt: mọi người ăn chung các món, mỗi người một bát cơm riêng. Nhiều gia đình ăn chay vào ngày mùng một và ngày rằm âm lịch, theo phong tục nhà Phật. Trước bữa ăn, người nhỏ tuổi mời người lớn tuổi ăn trước.", vi:'Mâm cơm chay', en:'A vegetarian family meal', region:'Hanoi', protein:'Vegetarian', img:'img/dish/comchay.jpg?v=20261222',
   photos:['img/steps/comchay-1.jpg?v=20261222','img/steps/comchay-2.jpg?v=20261222','img/steps/comchay-3.jpg?v=20261222','img/steps/comchay-4.jpg?v=20261222','img/steps/comchay-5.jpg?v=20261222','img/steps/comchay-6.jpg?v=20261222'],
    wimg:['img/words/chay-dau-phu.jpg?v=20261222','img/words/chay-ca-chua.jpg?v=20261222','img/words/chay-xi-dau.jpg?v=20261222','img/words/chay-rau-muong.jpg?v=20261222','img/words/phocuon-toi.jpg?v=20261222','img/words/chay-nam.jpg?v=20261222','img/words/comga-gao.jpg?v=20261222','img/words/chay-moi.jpg?v=20261222'],
    intro:"A vegetarian family meal: tofu in tomato sauce, morning glory stir-fried with garlic, a light vegetable and mushroom soup and steamed rice, set out on one tray and shared by everyone.",
@@ -371,7 +375,7 @@ const MON_AN = [
           ['Xào rau muống với tỏi trên lửa lớn.','Stir-fry the morning glory with garlic over high heat.'],
           ['Nấu canh rau củ với nấm.','Make a vegetable soup with mushrooms.'],
           ['Dọn mâm và mời mọi người ăn cơm.','Set the tray and invite everyone to eat.']] },
- { id:'banh-xeo-chay', vi:'Bánh xèo chay', en:'Vegetarian sizzling crêpes', region:'Central Vietnam', protein:'Vegetarian', img:'img/dish/xeochay.jpg?v=20261222',
+ { id:'banh-xeo-chay', introVi:"Bánh xèo chay là bánh làm từ bột gạo, vàng màu nghệ và giòn, nhân nấm, đậu phụ và giá đỗ, cuốn với xà lách, rau thơm và chấm nước chấm chua ngọt.", meaningVi:"Tên bánh có từ tiếng \"xèo\" khi bột đổ vào chảo nóng. Ở miền Trung, bánh xèo nhỏ và giòn; truyền thống Phật giáo của vùng này, đậm nhất ở cố đô Huế, khiến các món bánh chay trở thành món được người dân yêu thích. Công thức này cho thêm một chút nước cốt dừa vào bột, như cách người miền Nam vẫn làm.", vi:'Bánh xèo chay', en:'Vegetarian sizzling crêpes', region:'Central Vietnam', protein:'Vegetarian', img:'img/dish/xeochay.jpg?v=20261222',
   photos:['img/steps/xeochay-1.jpg?v=20261222','img/steps/xeochay-2.jpg?v=20261222','img/steps/xeochay-3.jpg?v=20261222','img/steps/xeochay-4.jpg?v=20261222','img/steps/xeochay-5.jpg?v=20261222','img/steps/xeochay-6.jpg?v=20261222'],
    wimg:['img/words/chay-bot-gao.jpg?v=20261222','img/words/chay-bot-nghe.jpg?v=20261222','img/words/chay-dua.jpg?v=20261222','img/words/chay-nam.jpg?v=20261222','img/words/chay-dau-phu.jpg?v=20261222','img/words/chay-gia.jpg?v=20261222','img/words/chay-chao.jpg?v=20261222','img/words/chay-do.jpg?v=20261222'],
    intro:"Bánh xèo chay are crisp, turmeric-yellow rice-flour crêpes filled with mushrooms, tofu and bean sprouts, wrapped in lettuce and herbs and dipped in a sweet-and-sour sauce.",
@@ -385,7 +389,7 @@ const MON_AN = [
           ['Cuốn bánh với rau sống, chấm nước chấm chay.','Wrap it with herbs and dip it in vegetarian sauce.']] },
  /* ---------- Đợt 04-12-2026 (CVCEC): 10 món mới, trải đều 3 miền. Chưa có ảnh chụp: dùng tranh vẽ (ve, data/ve-mon.js),
     thẻ từ chữ (wtile). Nội dung CVCEC tự soạn. ---------- */
- { id:'bun-cha', vi:'Bún chả', en:'Grilled pork with rice noodles', region:'Hanoi', protein:'Pork', ve:'bun-cha', img:'img/dish/buncha.jpg?v=20261222',
+ { id:'bun-cha', introVi:"Bún chả là món ăn trưa được yêu thích của Hà Nội: chả viên và thịt lợn thái miếng nướng trên than hoa, thả vào bát nước mắm chua ngọt ấm có đu đủ xanh và cà rốt ngâm chua, ăn kèm bún nguội và rau thơm.", meaningVi:"Buổi trưa, khói từ những bếp nướng bún chả bay dọc phố phường Hà Nội, báo cho mọi người biết đã đến giờ ăn trưa. Mỗi miếng ăn, người ta gắp một ít bún và rau nhúng vào bát chả và nước chấm. Đây là món để cùng ngồi trên ghế thấp và trò chuyện.", vi:'Bún chả', en:'Grilled pork with rice noodles', region:'Hanoi', protein:'Pork', ve:'bun-cha', img:'img/dish/buncha.jpg?v=20261222',
    wimg:['img/words/buncha-thit-ba-chi.jpg?v=20261222','img/words/nem-thit-lon-xay.jpg?v=20261222','img/words/buncha-than-hoa.jpg?v=20261222','img/words/buncha-nuong.jpg?v=20261222','img/words/buncha-nuoc-cham.jpg?v=20261222','img/words/comga-du-du-xanh.jpg?v=20261222','img/words/bunmoc-bun.jpg?v=20261222','img/words/buncha-rau-song.jpg?v=20261222'],
    photos:['img/steps/buncha-1.jpg?v=20261222','img/steps/buncha-2.jpg?v=20261222','img/steps/buncha-3.jpg?v=20261222','img/steps/buncha-4.jpg?v=20261222','img/steps/buncha-5.jpg?v=20261222','img/steps/buncha-6.jpg?v=20261222'],
    intro:"Bún chả is Hanoi's lunchtime favourite: little patties and slices of pork grilled over charcoal, served in a bowl of warm sweet-and-sour fish sauce with pickled green papaya and carrot, with cold rice noodles and fresh herbs on the side.",
@@ -397,7 +401,7 @@ const MON_AN = [
           ['Pha nước chấm chua ngọt, thêm đu đủ và cà rốt.','Mix a sweet-and-sour sauce and add papaya and carrot.'],
           ['Thả chả nướng vào bát nước chấm.','Put the grilled pork into the bowl of sauce.'],
           ['Ăn kèm bún và rau sống.','Eat it with rice noodles and fresh herbs.']] },
- { id:'pho-bo', vi:'Phở bò', en:'Beef pho', region:'Hanoi', protein:'Beef', ve:'pho-bo', img:'img/dish/phobo.jpg?v=20261222',
+ { id:'pho-bo', introVi:"Phở bò là phở nấu với thịt bò: nước dùng trong, ninh nhiều giờ từ xương bò với gừng và hành khô nướng, hoa hồi và quế, chan lên bánh phở dẹt và những lát thịt bò thái thật mỏng.", meaningVi:"Phở bò là phở gốc của Hà Nội và là món ăn Việt Nam nổi tiếng nhất trên thế giới. Ở miền Bắc, phở được ăn giản dị với hành lá, một chút chanh vắt và ít ớt. Một bát phở ngon bắt đầu từ lâu trước khi trời sáng, khi người nấu bắc xương lên ninh.", vi:'Phở bò', en:'Beef pho', region:'Hanoi', protein:'Beef', ve:'pho-bo', img:'img/dish/phobo.jpg?v=20261222',
    wimg:['img/words/phobo-xuong-bo.jpg?v=20261222','img/words/phocuon-thit-bo-2.jpg?v=20261222','img/words/phocuon-banh-pho.jpg?v=20261222','img/words/phobo-hoa-hoi.jpg?v=20261222','img/words/phobo-que.jpg?v=20261222','img/words/phoga-gung.jpg?v=20261222','img/words/bolalot-hanh-kho.jpg?v=20261222','img/words/bunmoc-hanh-la.jpg?v=20261222'],
    photos:['img/steps/phobo-1.jpg?v=20261222','img/steps/phobo-2.jpg?v=20261222','img/steps/phobo-3.jpg?v=20261222','img/steps/phobo-4.jpg?v=20261222','img/steps/phobo-5.jpg?v=20261222','img/steps/phobo-6.jpg?v=20261222'],
    intro:"Phở bò is beef pho: a clear broth simmered for hours from beef bones with charred ginger, shallots, star anise and cinnamon, poured over flat rice noodles and very thin slices of beef.",
@@ -409,7 +413,7 @@ const MON_AN = [
           ['Lọc nước dùng và nêm nước mắm.','Strain the broth and season it with fish sauce.'],
           ['Thái thịt bò thật mỏng.','Slice the beef very thinly.'],
           ['Xếp bánh phở và thịt bò vào bát, chan nước dùng sôi.','Put noodles and beef in a bowl and pour over the boiling broth.']] },
- { id:'xoi-gac', vi:'Xôi gấc', en:'Red gấc sticky rice', region:'Northern Vietnam', protein:'Vegetarian', ve:'xoi-gac', img:'img/dish/xoigac.jpg?v=20261222',
+ { id:'xoi-gac', introVi:"Xôi gấc là gạo nếp đồ với phần thịt màu đỏ tươi của quả gấc, một loại quả có gai, để từng hạt xôi chuyển màu đỏ cam. Xôi gấc mềm, ngọt nhẹ và thường được rắc thêm dừa nạo.", meaningVi:"Ở Việt Nam, màu đỏ là màu của may mắn, vì vậy xôi gấc có mặt trong ngày Tết, đám cưới và những ngày vui khác. Các gia đình đặt một đĩa xôi gấc lên bàn thờ tổ tiên để cầu chúc một năm tốt lành. Gấc chín vào mùa đông, vừa kịp dịp Tết Nguyên đán.", vi:'Xôi gấc', en:'Red gấc sticky rice', region:'Northern Vietnam', protein:'Vegetarian', ve:'xoi-gac', img:'img/dish/xoigac.jpg?v=20261222',
    wimg:['img/words/xoigac-gao-nep.jpg?v=20261222','img/words/xoigac-qua-gac.jpg?v=20261222','img/words/xoigac-ngam.jpg?v=20261222','img/words/xoigac-do-xoi.jpg?v=20261222','img/words/xoigac-cho.jpg?v=20261222','img/words/xoigac-muoi.jpg?v=20261222','img/words/phocuon-duong.jpg?v=20261222','img/words/xoigac-dua-nao.jpg?v=20261222'],
    photos:['img/steps/xoigac-1.jpg?v=20261222','img/steps/xoigac-2.jpg?v=20261222','img/steps/xoigac-3.jpg?v=20261222','img/steps/xoigac-4.jpg?v=20261222','img/steps/xoigac-5.jpg?v=20261222','img/steps/xoigac-6.jpg?v=20261222'],
    intro:"Xôi gấc is sticky rice steamed with the bright red flesh of gấc, a spiky fruit, so that every grain turns red-orange. It's soft, lightly sweet and often finished with grated coconut.",
@@ -421,7 +425,7 @@ const MON_AN = [
           ['Đồ xôi trong chõ khoảng ba mươi phút.','Steam the rice in a steamer for about thirty minutes.'],
           ['Thêm đường và dừa nạo, trộn đều.','Add sugar and grated coconut and mix well.'],
           ['Cho xôi vào khuôn rồi bày ra đĩa.','Press the rice into a mould, then turn it out onto a plate.']] },
- { id:'bun-bo-hue', vi:'Bún bò Huế', en:'Huế spicy beef noodle soup', region:'Huế', protein:'Beef', ve:'bun-bo-hue', img:'img/dish/bunbohue.jpg?v=20261222',
+ { id:'bun-bo-hue', introVi:"Bún bò Huế là món bún nước đậm đà của cố đô: nước dùng ninh từ xương bò, thơm mùi sả và mắm ruốc, có màu đỏ của dầu ớt, ăn cùng sợi bún tròn to và những lát bắp bò.", meaningVi:"Huế từng là kinh đô của Việt Nam, và các món ăn Huế nổi tiếng cay và được nêm nếm rất cân bằng, cẩn thận. Người Huế ăn bún bò vào bữa sáng, và cho thêm hoa chuối, rau thơm, chanh ngay tại bàn. Mùi sả cho bạn biết bát bún đến từ Huế.", vi:'Bún bò Huế', en:'Huế spicy beef noodle soup', region:'Huế', protein:'Beef', ve:'bun-bo-hue', img:'img/dish/bunbohue.jpg?v=20261222',
    wimg:['img/words/bunbohue-bap-bo.jpg?v=20261222','img/words/bolalot-sa.jpg?v=20261222','img/words/bunbohue-mam-ruoc.jpg?v=20261222','img/words/bunbohue-sa-te.jpg?v=20261222','img/words/bunmoc-bun.jpg?v=20261222','img/words/bunbohue-hoa-chuoi.jpg?v=20261222','img/words/phocuon-rau-thom.jpg?v=20261222','img/words/phoga-chanh.jpg?v=20261222'],
    photos:['img/steps/bunbohue-1.jpg?v=20261222','img/steps/bunbohue-2.jpg?v=20261222','img/steps/bunbohue-3.jpg?v=20261222','img/steps/bunbohue-4.jpg?v=20261222','img/steps/bunbohue-5.jpg?v=20261222','img/steps/bunbohue-6.jpg?v=20261222'],
    intro:"Bún bò Huế is a hearty noodle soup from the old royal city: a beef-bone broth scented with lemongrass and mắm ruốc (fermented shrimp paste), coloured red with chili oil, served with thick round rice noodles and slices of beef shank.",
@@ -433,7 +437,7 @@ const MON_AN = [
           ['Phi sả và ớt với dầu làm sa tế.','Fry lemongrass and chili in oil to make chili oil.'],
           ['Trần bún qua nước sôi rồi cho vào bát.','Dip the noodles in boiling water and put them in a bowl.'],
           ['Xếp thịt bò, chan nước dùng, thêm sa tế và rau.','Add the beef, ladle over the broth, then top with chili oil and herbs.']] },
- { id:'mi-quang', vi:'Mì Quảng', en:'Quảng Nam turmeric noodles', region:'Quảng Nam', protein:'Chicken', ve:'mi-quang', img:'img/dish/miquang.jpg?v=20261222',
+ { id:'mi-quang', introVi:"Mì Quảng là sợi bánh gạo to bản, dẹt, nhuộm vàng bằng nghệ, ăn với một ít nước dùng đậm đà, thịt gà, trứng cút, lạc rang, rau thơm và một chiếc bánh tráng mè to giòn rụm.", meaningVi:"Đây là niềm tự hào của tỉnh Quảng Nam, quanh Hội An và Đà Nẵng. Khác với phở, mì Quảng không phải là món nước: chỉ có vừa đủ nước dùng để thấm vào sợi mì. Người ta bẻ bánh tráng mè vào bát và ăn cùng rau sống.", vi:'Mì Quảng', en:'Quảng Nam turmeric noodles', region:'Quảng Nam', protein:'Chicken', ve:'mi-quang', img:'img/dish/miquang.jpg?v=20261222',
    wimg:['img/words/miquang-thit-ga.jpg?v=20261222','img/words/comga-nghe.jpg?v=20261222','img/words/miquang-trung-cut.jpg?v=20261222','img/words/chay-lac-rang.jpg?v=20261222','img/words/miquang-banh-trang-me.jpg?v=20261222','img/words/miquang-mi.jpg?v=20261222','img/words/bolalot-hanh-kho.jpg?v=20261222','img/words/buncha-rau-song.jpg?v=20261222'],
    photos:['img/steps/miquang-1.jpg?v=20261222','img/steps/miquang-2.jpg?v=20261222','img/steps/miquang-3.jpg?v=20261222','img/steps/miquang-4.jpg?v=20261222','img/steps/miquang-5.jpg?v=20261222','img/steps/miquang-6.jpg?v=20261222'],
    intro:"Mì Quảng are wide, flat rice noodles tinted yellow with turmeric, served with only a little rich broth, chicken, quail eggs, roasted peanuts, herbs and a big crunchy sesame rice cracker.",
@@ -445,7 +449,7 @@ const MON_AN = [
           ['Cho rau sống và mì vào bát.','Put the greens and noodles in a bowl.'],
           ['Chan một ít nước dùng, xếp gà và trứng lên trên.','Spoon over a little broth and top with chicken and eggs.'],
           ['Rắc lạc rang, bẻ bánh tráng mè vào bát.','Sprinkle with peanuts and break the sesame cracker over the bowl.']] },
- { id:'che-bap', vi:'Chè bắp', en:'Sweet corn pudding', region:'Hội An', protein:'Vegetarian', ve:'che-bap', img:'img/dish/chebap.jpg?v=20261222',
+ { id:'che-bap', introVi:"Chè bắp là món chè ngọt, ấm, nấu từ hạt ngô tươi với một ít bột năng cho đến khi sánh và bóng, bên trên rưới nước cốt dừa mằn mặn ngọt ngọt.", meaningVi:"Chè là tên gọi của cả một họ lớn các món ngọt dạng nước hoặc sánh của Việt Nam, ăn như món ăn vặt vào bất cứ lúc nào trong ngày. Chè bắp nổi tiếng ở Hội An, nơi ngô được trồng trên cồn sông Cẩm Nam. Chè được ăn nóng vào những ngày mát trời và ăn lạnh vào mùa hè.", vi:'Chè bắp', en:'Sweet corn pudding', region:'Hội An', protein:'Vegetarian', ve:'che-bap', img:'img/dish/chebap.jpg?v=20261222',
    wimg:['img/words/chebap-bap.jpg?v=20261222','img/words/chebap-bot-nang.jpg?v=20261222','img/words/phocuon-duong.jpg?v=20261222','img/words/chay-dua.jpg?v=20261222','img/words/xoigac-muoi.jpg?v=20261222','img/words/chebap-la-dua.jpg?v=20261222','img/words/chebap-noi.jpg?v=20261222','img/words/chebap-khuay.jpg?v=20261222'],
    photos:['img/steps/chebap-1.jpg?v=20261222','img/steps/chebap-2.jpg?v=20261222','img/steps/chebap-3.jpg?v=20261222','img/steps/chebap-4.jpg?v=20261222','img/steps/chebap-5.jpg?v=20261222','img/steps/chebap-6.jpg?v=20261222'],
    intro:"Chè bắp is a warm, sweet pudding of fresh corn kernels cooked with a little tapioca starch until thick and glossy, then topped with salty-sweet coconut cream.",
@@ -457,7 +461,7 @@ const MON_AN = [
           ['Thêm đường, khuấy bột năng cho sánh.','Add sugar and stir in tapioca starch to thicken.'],
           ['Đun nước cốt dừa với một chút muối.','Warm the coconut milk with a pinch of salt.'],
           ['Múc chè ra bát, rưới nước cốt dừa lên trên.','Spoon the chè into bowls and pour coconut cream on top.']] },
- { id:'banh-mi', vi:'Bánh mì', en:'Vietnamese baguette sandwich', region:'Saigon', protein:'Pork', ve:'banh-mi', img:'img/dish/banhmi.jpg?v=20261222',
+ { id:'banh-mi', introVi:"Bánh mì là ổ bánh mì giòn, xốp, được xẻ đôi và kẹp pa-tê, chả lụa, cà rốt và củ cải ngâm chua, dưa chuột, rau mùi, ớt và vài giọt xì dầu.", meaningVi:"Bánh mì Pháp đến Việt Nam vào những năm 1800, và những người thợ làm bánh Việt Nam đã làm cho bánh nhẹ hơn, giòn hơn. Vào giữa những năm 1900, những người bán hàng rong ở Sài Gòn bắt đầu kẹp vào bánh các hương vị địa phương, và bánh mì trở thành bữa sáng mang đi được yêu thích nhất của thành phố. Ngày nay, từ \"bánh mì\" được biết đến trên khắp thế giới.", vi:'Bánh mì', en:'Vietnamese baguette sandwich', region:'Saigon', protein:'Pork', ve:'banh-mi', img:'img/dish/banhmi.jpg?v=20261222',
    wimg:['img/words/banhmi-banh-mi.jpg?v=20261222','img/words/banhmi-pa-te.jpg?v=20261222','img/words/banhmi-cha-lua.jpg?v=20261222','img/words/banhmi-do-chua.jpg?v=20261222','img/words/banhmi-dua-chuot.jpg?v=20261222','img/words/phocuon-rau-mui.jpg?v=20261222','img/words/phoga-ot.jpg?v=20261222','img/words/chay-xi-dau.jpg?v=20261222'],
    photos:['img/steps/banhmi-1.jpg?v=20261222','img/steps/banhmi-2.jpg?v=20261222','img/steps/banhmi-3.jpg?v=20261222','img/steps/banhmi-4.jpg?v=20261222','img/steps/banhmi-5.jpg?v=20261222','img/steps/banhmi-6.jpg?v=20261222'],
    intro:"Bánh mì is a crisp, airy baguette split and filled with pâté, Vietnamese pork roll, pickled carrot and daikon, cucumber, coriander, chili and a few drops of soy sauce.",
@@ -469,7 +473,7 @@ const MON_AN = [
           ['Kẹp chả lụa và dưa chuột vào bánh.','Fill it with pork roll and cucumber.'],
           ['Thêm đồ chua, rau mùi và ớt.','Add the pickles, coriander and chili.'],
           ['Rưới vài giọt xì dầu rồi ăn ngay.','Add a few drops of soy sauce and eat it right away.']] },
- { id:'goi-cuon', vi:'Gỏi cuốn', en:'Fresh summer rolls', region:'Southern Vietnam', protein:'Shrimp', ve:'goi-cuon', img:'img/dish/goicuon.jpg?v=20261222',
+ { id:'goi-cuon', introVi:"Gỏi cuốn là những cuốn tươi, mềm: bánh tráng cuốn tôm, thịt lợn luộc thái lát, bún, xà lách và rau thơm, chấm với tương đen pha đậu phộng.", meaningVi:"Không có gì được chiên rán, nên gỏi cuốn nhẹ và mát, rất hợp với những buổi chiều nóng ở miền Nam. Qua lớp bánh tráng mỏng, có thể nhìn thấy con tôm màu hồng. Cuốn gỏi cuốn rất dễ và vui khi cả nhà cùng làm tại bàn.", vi:'Gỏi cuốn', en:'Fresh summer rolls', region:'Southern Vietnam', protein:'Shrimp', ve:'goi-cuon', img:'img/dish/goicuon.jpg?v=20261222',
    wimg:['img/words/goicuon-banh-trang.jpg?v=20261222','img/words/goicuon-tom.jpg?v=20261222','img/words/buncha-thit-ba-chi.jpg?v=20261222','img/words/bunmoc-bun.jpg?v=20261222','img/words/phocuon-xa-lach.jpg?v=20261222','img/words/phocuon-rau-thom.jpg?v=20261222','img/words/goicuon-tuong-den.jpg?v=20261222','img/words/chay-lac-rang.jpg?v=20261222'],
    photos:['img/steps/goicuon-1.jpg?v=20261222','img/steps/goicuon-2.jpg?v=20261222','img/steps/goicuon-3.jpg?v=20261222','img/steps/goicuon-4.jpg?v=20261222','img/steps/goicuon-5.jpg?v=20261222','img/steps/goicuon-6.jpg?v=20261222'],
    intro:"Gỏi cuốn are fresh, soft rolls: rice paper wrapped around shrimp, slices of boiled pork, rice vermicelli, lettuce and herbs, dipped in a thick hoisin and peanut sauce.",
@@ -481,7 +485,7 @@ const MON_AN = [
           ['Xếp rau, bún, thịt và tôm lên bánh tráng.','Lay herbs, noodles, pork and shrimp on the rice paper.'],
           ['Cuốn chặt tay để nhân không bị rơi ra.','Roll tightly so the filling stays inside.'],
           ['Chấm gỏi cuốn với tương đen và lạc rang.','Dip the rolls in hoisin sauce with roasted peanuts.']] },
- { id:'com-tam', vi:'Cơm tấm', en:'Broken rice with grilled pork', region:'Saigon', protein:'Pork', ve:'com-tam', img:'img/dish/comtam.jpg?v=20261222',
+ { id:'com-tam', introVi:"Cơm tấm là cơm nấu từ gạo tấm, bên trên có miếng sườn nướng thơm mùi sả, trứng ốp la, đồ chua và dưa leo, chan nước mắm ngọt và rưới mỡ hành.", meaningVi:"Tấm là những hạt gạo bị vỡ khi xay xát. Ngày trước, các gia đình nông dân ăn tấm vì rẻ hơn gạo nguyên hạt. Nay cơm tấm là bữa ăn hằng ngày được yêu thích nhất của Sài Gòn, bán từ sáng sớm đến tận khuya, và mùi sườn nướng trên bếp than đã trở thành một phần của đường phố nơi đây.", vi:'Cơm tấm', en:'Broken rice with grilled pork', region:'Saigon', protein:'Pork', ve:'com-tam', img:'img/dish/comtam.jpg?v=20261222',
    wimg:['img/words/comtam-gao-tam.jpg?v=20261222','img/words/comtam-suon-nuong.jpg?v=20261222','img/words/comtam-trung-op-la.jpg?v=20261222','img/words/comtam-mo-hanh.jpg?v=20261222','img/words/banhmi-dua-chuot.jpg?v=20261222','img/words/banhmi-do-chua.jpg?v=20261222','img/words/bunmoc-nuoc-mam.jpg?v=20261222','img/words/bolalot-sa.jpg?v=20261222'],
    photos:['img/steps/comtam-1.jpg?v=20261222','img/steps/comtam-2.jpg?v=20261222','img/steps/comtam-3.jpg?v=20261222','img/steps/comtam-4.jpg?v=20261222','img/steps/comtam-5.jpg?v=20261222','img/steps/comtam-6.jpg?v=20261222'],
    intro:"Cơm tấm is broken rice topped with a lemongrass-scented grilled pork chop, a fried egg, pickles and cucumber, with sweet fish sauce spooned over and spring-onion oil on top.",
@@ -493,7 +497,7 @@ const MON_AN = [
           ['Rán trứng ốp la.','Fry an egg, sunny side up.'],
           ['Phi hành lá với dầu làm mỡ hành.','Cook spring onions in hot oil to make spring-onion oil.'],
           ['Bày cơm, sườn, trứng, dưa chuột rồi chan nước mắm.','Plate the rice, pork, egg and cucumber, then spoon over fish sauce.']] },
- { id:'canh-chua', vi:'Canh chua cá', en:'Sweet-and-sour fish soup', region:'Mekong Delta', protein:'Fish', ve:'canh-chua', img:'img/dish/canhchua.jpg?v=20261222',
+ { id:'canh-chua', introVi:"Canh chua cá là món canh chua ngọt của miền Tây Nam Bộ: cá nấu trong nước me với dứa, cà chua, đậu bắp và giá đỗ, thêm tỏi phi và ngò om thơm.", meaningVi:"Ở miền Tây, sông ngòi và kênh rạch mang cá và rau đến mọi gian bếp, và canh chua có mặt trên mâm cơm gia đình gần như mỗi ngày, ăn cùng cơm. Vừa chua, vừa ngọt, vừa mặn, canh chua mang hương vị của miền quê Nam Bộ.", vi:'Canh chua cá', en:'Sweet-and-sour fish soup', region:'Mekong Delta', protein:'Fish', ve:'canh-chua', img:'img/dish/canhchua.jpg?v=20261222',
    wimg:['img/words/canhchua-ca.jpg?v=20261222','img/words/canhchua-me.jpg?v=20261222','img/words/canhchua-dua.jpg?v=20261222','img/words/chay-ca-chua.jpg?v=20261222','img/words/canhchua-dau-bap.jpg?v=20261222','img/words/chay-gia.jpg?v=20261222','img/words/canhchua-rau-ngo.jpg?v=20261222','img/words/canhchua-toi-phi.jpg?v=20261222'],
    photos:['img/steps/canhchua-1.jpg?v=20261222','img/steps/canhchua-2.jpg?v=20261222','img/steps/canhchua-3.jpg?v=20261222','img/steps/canhchua-4.jpg?v=20261222','img/steps/canhchua-5.jpg?v=20261222','img/steps/canhchua-6.jpg?v=20261222'],
    intro:"Canh chua cá is the Mekong Delta's sweet-and-sour soup: fish cooked in a tamarind broth with pineapple, tomato, okra and bean sprouts, finished with fried garlic and fragrant rice-paddy herb.",
@@ -535,8 +539,13 @@ if (typeof module!=='undefined') module.exports={splitTone};
   const card=(d,i)=>{const im=d.wimg&&d.wimg[i],w=d.words[i];return im?`<img class="wimg" src="${im}" width="600" height="600" loading="lazy" alt="${esc(w[0])}: ${esc(w[1])}">`:`<span class="wtile" role="img" aria-label="${esc(w[0])}: ${esc(w[1])}"><span lang="vi">${esc(w[0])}</span></span>`};
   /* Nhãn chỉ có tiếng Việt: hiện tiếng Anh khi người học chọn English (CSS .vne-vi/.vne-en) */
   const VN=(vi,en)=>'<span class="vne-vi" lang="vi">'+esc(vi)+'</span><span class="vne-en" lang="en">'+esc(en)+'</span>';
-  const RG={'Hanoi':'Hanoi','Cả nước':'Nationwide','Miền Trung':'Central Vietnam'};
-  const reg=r=>RG[r]&&RG[r]!==r?VN(r,RG[r]):esc(r);
+  // SN: tiếng Việt, dưới là tiếng Anh nhỏ (tiêu đề, nút lớn); SNn: cùng dòng
+  const SN=(vi,en)=>'<span lang="vi">'+vi+'</span><span class="sn-en" lang="en">'+en+'</span>';
+  const SNn=(vi,en)=>'<span lang="vi">'+vi+'</span><span class="sn-en ngang" lang="en">'+en+'</span>';
+  const PR={Beef:'Thịt bò',Chicken:'Thịt gà',Fish:'Cá',Pork:'Thịt lợn',Shrimp:'Tôm',Vegetarian:'Món chay'};
+  const prot=p=>PR[p]?VN(PR[p],p):esc(p);
+  const RG={'Hanoi':'Hà Nội','Cả nước':'Nationwide','Miền Trung':'Central Vietnam'};
+  const reg=r=>r==='Hanoi'?VN('Hà Nội','Hanoi'):RG[r]&&RG[r]!==r?VN(r,RG[r]):esc(r);
   const starStr=n=>'★'.repeat(n)+'☆'.repeat(3-n);
 
   /* ---------- stars (per-viewer, browser storage) ---------- */
@@ -614,7 +623,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
   });
   function renderVoiceStatus(el){
     if(!el) return;
-    if(!TTS){el.className='voice-status warn';el.textContent='This browser cannot read English aloud. Vietnamese audio still plays.';el.hidden=false;return}
+    if(!TTS){el.className='voice-status warn';el.innerHTML=SN('Trình duyệt này không đọc được tiếng Anh. Tiếng Việt vẫn nghe được.','This browser cannot read English aloud. Vietnamese audio still plays.');el.hidden=false;return}
     el.hidden=true;
   }
 
@@ -628,11 +637,11 @@ if (typeof module!=='undefined') module.exports={splitTone};
       <img src="img/trau-con.png" width="609" height="720" alt="">
       <div>
         <div class="bubble"><b lang="vi">Các bạn nấu giỏi quá! Đăng nhập để vào bếp tiếp với mình nhé.</b><span>Great cooking! Sign in to keep cooking with me.</span></div>
-        <h3 id="inv-h">Ready for all the dishes?</h3>
-        <p><span lang="vi">Về Nhà Em</span> is part of Trường Tiếng Việt Của Em, a non-profit project by CVCEC. Sign in once to:</p>
-        <ul><li>open all the cooking lessons;</li><li>keep your stars and progress;</li><li>help us keep these materials safe for the community.</li></ul>
-        <div class="row"><a class="btn btn-primary" href="${esc(dangNhap(false))}" target="_top">Sign in to keep learning</a><a class="btn btn-ghost" href="${esc(dangNhap(true))}" target="_top">Create an account</a></div>
-        <p class="note">Takes less than a minute.</p>
+        <h3 id="inv-h">${SN('Các bạn muốn học tất cả các món?','Ready for all the dishes?')}</h3>
+        <p>${SN('Góc này thuộc Trường Tiếng Việt Của Em, dự án phi lợi nhuận của CVCEC. Đăng nhập một lần để:','<span lang="vi">Về Nhà Em</span> is part of Trường Tiếng Việt Của Em, a non-profit project by CVCEC. Sign in once to:')}</p>
+        <ul><li>${SN('mở tất cả các bài nấu ăn;','open all the cooking lessons;')}</li><li>${SN('giữ sao và kết quả học;','keep your stars and progress;')}</li><li>${SN('giúp trường giữ an toàn tài liệu cho cộng đồng.','help us keep these materials safe for the community.')}</li></ul>
+        <div class="row"><a class="btn btn-primary" href="${esc(dangNhap(false))}" target="_top">${VN('Đăng nhập để học tiếp','Sign in to keep learning')}</a><a class="btn btn-ghost" href="${esc(dangNhap(true))}" target="_top">${VN('Tạo tài khoản','Create an account')}</a></div>
+        <p class="note">${VN('Chưa tới một phút.','Takes less than a minute.')}</p>
       </div></li>`}
 
   function home(){
@@ -649,44 +658,44 @@ if (typeof module!=='undefined') module.exports={splitTone};
     </section>
     <section aria-labelledby="dish-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Các món ăn Việt · </span>Vietnamese dishes</p>
-      <h2 id="dish-h">Choose a dish</h2>
+      <h2 id="dish-h">${SN('Chọn một món','Choose a dish')}</h2>
       <ul class="grid">
         ${MON_AN.map((d,i)=>`<li><a class="dcard${khoaMon(i)?' locked':''}" href="${khoaMon(i)?esc(dangNhap(false))+'" target="_top':'#'+d.id}">
           ${pic(d,'loading="lazy"')}
           <span class="meta"><span class="num">${VN('Món','Dish')} ${i+1} · ${reg(d.region)}</span><span class="name" lang="vi">${esc(d.vi)}</span>${ipa(d.vi)}<span class="en">${esc(d.en)}</span>
-          ${thuMon(i)?'<span class="try-tag">Try it</span>':''}<span class="foot"><span class="ptag p-${d.protein.toLowerCase()}">${d.protein}</span>${khoaMon(i)?'<span class="lock-tag">Sign in to learn</span>':`<span class="stars" aria-label="${dishStars(d.id)} of ${saoToiDa(d.id)} stars">★ ${dishStars(d.id)}/${saoToiDa(d.id)}</span>`}</span></span>
+          ${thuMon(i)?'<span class="try-tag">'+VN('Học thử','Try it')+'</span>':''}<span class="foot"><span class="ptag p-${d.protein.toLowerCase()}">${prot(d.protein)}</span>${khoaMon(i)?'<span class="lock-tag">'+VN('Đăng nhập để học','Sign in to learn')+'</span>':`<span class="stars" aria-label="${dishStars(d.id)} of ${saoToiDa(d.id)} stars">★ ${dishStars(d.id)}/${saoToiDa(d.id)}</span>`}</span></span>
         </a></li>${thuMon(i)?moiDangNhap():''}`).join('')}
       </ul>
     </section>
     <section aria-labelledby="read-h">
-      <p class="eyebrow">Pronunciation guide</p>
-      <h2 id="read-h">How Vietnamese sounds</h2>
-      <p class="lede" style="margin-top:8px">Listen first, then read the Vietnamese with all its marks. Tap any Vietnamese word to hear it.</p>
-      <p class="lede" style="margin-top:6px">The grey line under each Vietnamese word is its <b>IPA</b> (International Phonetic Alphabet), written simply, like the pronunciation in an English dictionary. Tones are not written in the IPA line: listen, and read the tone marks on the Vietnamese letters. The symbols are the same as the Sound chart in Speaking practice.</p>
+      <p class="eyebrow"><span class="vne-vi" lang="vi">Cách đọc · </span>Pronunciation guide</p>
+      <h2 id="read-h">${SN('Tiếng Việt đọc thế nào','How Vietnamese sounds')}</h2>
+      <p class="lede" style="margin-top:8px">${SN('Nghe trước, rồi đọc chữ tiếng Việt có đủ dấu. Chạm vào chữ tiếng Việt bất kỳ để nghe.','Listen first, then read the Vietnamese with all its marks. Tap any Vietnamese word to hear it.')}</p>
+      <p class="lede" style="margin-top:6px">${SN('Dòng xám dưới mỗi chữ tiếng Việt là phiên âm <b>IPA</b> (bảng phiên âm quốc tế), viết gọn như phiên âm trong từ điển tiếng Anh. Dòng IPA không ghi thanh: các bạn nghe, và đọc dấu thanh trên chữ tiếng Việt. Kí hiệu giống Bảng âm ở góc Luyện nói.','The grey line under each Vietnamese word is its <b>IPA</b> (International Phonetic Alphabet), written simply, like the pronunciation in an English dictionary. Tones are not written in the IPA line: listen, and read the tone marks on the Vietnamese letters. The symbols are the same as the Sound chart in Speaking practice.')}</p>
       <div class="guide">
         <div>
-          <h3>Six tones</h3>
+          <h3>${SN('Sáu thanh','Six tones')}</h3>
           <ul class="tones">
-            ${[['ma','level, steady','(none)'],['má','rising','↗'],['mà','falling, low','↘'],['mả','dipping, then up','↘↗'],['mã','rising with a catch','~↗'],['mạ','heavy, low and cut short','↓']].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span>${ipaThanh(t[0])}<span class="arrow">${t[2]}</span><small>${t[1]}</small></li>`).join('')}
+            ${[['ma','level, steady','(none)','thanh ngang, đều'],['má','rising','↗','thanh sắc, đi lên'],['mà','falling, low','↘','thanh huyền, thấp, đi xuống'],['mả','dipping, then up','↘↗','thanh hỏi, xuống rồi lên'],['mã','rising with a catch','~↗','thanh ngã, đi lên có ngắt'],['mạ','heavy, low and cut short','↓','thanh nặng, thấp và dứt'] ].map(t=>`<li><span class="vi" lang="vi" data-say="${t[0]}">${t[0]}</span>${ipaThanh(t[0])}<span class="arrow">${t[2]}</span><small>${SNn(t[3],t[1])}</small></li>`).join('')}
           </ul>
         </div>
         <div>
-          <h3>Sounds that surprise</h3>
+          <h3>${SN('Những âm dễ nhầm','Sounds that surprise')}</h3>
           <dl class="sounds">
-            <dt>d, gi · r<span class="ipa" aria-hidden="true">/z/ · /r/</span></dt><dd>sound like <b>z</b> in Hanoi (r too)</dd>
-            <dt>đ<span class="ipa" aria-hidden="true">/ɗ/</span></dt><dd>like English <b>d</b></dd>
-            <dt>nh<span class="ipa" aria-hidden="true">/ɲ/</span></dt><dd><b>ny</b>, as in "canyon"</dd>
-            <dt>ng<span class="ipa" aria-hidden="true">/ŋ/</span></dt><dd>as in "si<b>ng</b>", even at the start of a word</dd>
+            <dt>d, gi · r<span class="ipa" aria-hidden="true">/z/ · /r/</span></dt><dd>${SNn('đọc như <b>z</b> ở Hà Nội (cả r)','sound like <b>z</b> in Hanoi (r too)')}</dd>
+            <dt>đ<span class="ipa" aria-hidden="true">/ɗ/</span></dt><dd>${SNn('gần như <b>d</b> tiếng Anh','like English <b>d</b>')}</dd>
+            <dt>nh<span class="ipa" aria-hidden="true">/ɲ/</span></dt><dd>${SNn('như <b>ny</b> trong “canyon”','<b>ny</b>, as in "canyon"')}</dd>
+            <dt>ng<span class="ipa" aria-hidden="true">/ŋ/</span></dt><dd>${SNn('như “si<b>ng</b>”, cả khi đứng đầu chữ','as in "si<b>ng</b>", even at the start of a word')}</dd>
             <dt>ph · x · tr<span class="ipa" aria-hidden="true">/f/ · /s/ · /ʈ/</span></dt><dd><b>f</b> · <b>s</b> · <b>ch</b></dd>
-            <dt>kh<span class="ipa" aria-hidden="true">/x/</span></dt><dd>like "ch" in Scottish "loch"</dd>
-            <dt>a · ă<span class="ipa" aria-hidden="true">/aː/ · /a/</span></dt><dd><b>ah</b> · ă is a short, clipped "ah"</dd>
-            <dt>ơ, â<span class="ipa" aria-hidden="true">/əː/ · /ə/</span></dt><dd><b>uh</b>; ơ is longer</dd>
-            <dt>ư<span class="ipa" aria-hidden="true">/ɨ/</span></dt><dd>say "oo" with a smile</dd>
+            <dt>kh<span class="ipa" aria-hidden="true">/x/</span></dt><dd>${SNn('như “ch” trong “loch” (Scotland)','like "ch" in Scottish "loch"')}</dd>
+            <dt>a · ă<span class="ipa" aria-hidden="true">/aː/ · /a/</span></dt><dd>${SNn('<b>ah</b> · ă là “ah” ngắn','<b>ah</b> · ă is a short, clipped "ah"')}</dd>
+            <dt>ơ, â<span class="ipa" aria-hidden="true">/əː/ · /ə/</span></dt><dd>${SNn('<b>uh</b>; ơ dài hơn','<b>uh</b>; ơ is longer')}</dd>
+            <dt>ư<span class="ipa" aria-hidden="true">/ɨ/</span></dt><dd>${SNn('nói “oo” và cười mỉm','say "oo" with a smile')}</dd>
             <dt>o · ô · ê<span class="ipa" aria-hidden="true">/ɔ/ · /o/ · /e/</span></dt><dd><b>aw</b> · <b>oh</b> · <b>ay</b></dd>
           </dl>
         </div>
       </div>
-      <p class="note">Vietnamese audio uses our school's standard recorded voice. English is read aloud by your device's built-in voice. Stars are saved in this browser only.</p>
+      <p class="note">${SN('Tiếng Việt dùng giọng đọc chuẩn của trường. Tiếng Anh do giọng có sẵn của máy đọc. Sao được lưu trên trình duyệt này.','Vietnamese audio uses our school\'s standard recorded voice. English is read aloud by your device\'s built-in voice. Stars are saved in this browser only.')}</p>
     </section>`;
   }
 
@@ -694,52 +703,52 @@ if (typeof module!=='undefined') module.exports={splitTone};
     document.title=d.vi+' · Vào Bếp Nhà Em';
     const next=MON_AN[(idx+1)%MON_AN.length];
     app.innerHTML=`
-    <a class="back" href="#">← All dishes</a>
+    <a class="back" href="#">← ${VN('Các món','All dishes')}</a>
     <section class="dhero" aria-labelledby="dn">
       ${pic(d)}
       <div>
-        <p class="num">${VN('Món','Dish')} ${idx+1} · ${reg(d.region)} · ${d.protein}</p>
+        <p class="num">${VN('Món','Dish')} ${idx+1} · ${reg(d.region)} · ${prot(d.protein)}</p>
         <h1 id="dn" lang="vi" data-say="${esc(d.vi)}">${esc(d.vi)}</h1>
         ${ipa(d.vi)}
         <p class="en">${esc(d.en)}</p>
         <div class="audio" role="group" aria-label="Listen">
           <div class="row">
-            <button class="btn btn-primary btn-sm" type="button" id="play-en">▶︎ How to make it · English</button>
-            <button class="btn btn-ghost btn-sm" type="button" id="play-vi"><span class="vne-vi" lang="vi">▶︎ Đọc các bước · Vietnamese</span><span class="vne-en" lang="en">▶︎ Read the steps in Vietnamese</span></button>
-            <button class="btn btn-soft btn-sm" type="button" id="stop">■ Stop</button>
+            <button class="btn btn-primary btn-sm" type="button" id="play-en">▶︎ ${SN('Nghe cách làm bằng tiếng Anh','How to make it · English')}</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="play-vi">▶︎ ${SN('Đọc các bước bằng tiếng Việt','Read the steps in Vietnamese')}</button>
+            <button class="btn btn-soft btn-sm" type="button" id="stop">■ ${VN('Dừng','Stop')}</button>
           </div>
-          <div class="row"><span class="hint">Vietnamese speed</span>
-            <span class="seg" role="group" aria-label="Vietnamese speed"><button type="button" id="sp-slow" aria-pressed="${V.slow}">Slow</button><button type="button" id="sp-norm" aria-pressed="${!V.slow}">Normal</button></span>
+          <div class="row"><span class="hint">${VN('Tốc độ tiếng Việt','Vietnamese speed')}</span>
+            <span class="seg" role="group" aria-label="Vietnamese speed"><button type="button" id="sp-slow" aria-pressed="${V.slow}">${VN('Chậm','Slow')}</button><button type="button" id="sp-norm" aria-pressed="${!V.slow}">${VN('Thường','Normal')}</button></span>
           </div>
-          <p class="hint">Tip: tap any Vietnamese word or sentence to hear it.</p>
+          <p class="hint">${SN('Mẹo: chạm vào chữ hay câu tiếng Việt để nghe.','Tip: tap any Vietnamese word or sentence to hear it.')}</p>
           <p class="voice-status" id="voice-status" hidden></p>
         </div>
       </div>
     </section>
     <nav class="subnav" aria-label="Lesson sections">
-      <button type="button" data-go="sec-about">About</button><button type="button" data-go="sec-words">Words</button><button type="button" data-go="sec-steps">Steps</button><button type="button" data-go="sec-play">Play</button>
+      <button type="button" data-go="sec-about">${VN('Giới thiệu','About')}</button><button type="button" data-go="sec-words">${VN('Từ vựng','Words')}</button><button type="button" data-go="sec-steps">${VN('Cách làm','Steps')}</button><button type="button" data-go="sec-play">${VN('Trò chơi','Play')}</button>
     </nav>
     <section id="sec-about" aria-labelledby="ab-h">
       <h2 id="ab-h" class="sr">About the dish</h2>
       <div class="about">
-        <div><h3>What it is</h3><p>${esc(d.intro)}</p></div>
-        <div><h3>What it means</h3><p>${esc(d.meaning)}</p></div>
+        <div><h3>${SN('Món này là gì','What it is')}</h3>${d.introVi?`<p lang="vi">${esc(d.introVi)}</p>`:''}<p lang="en"${d.introVi?' class="muted"':''}>${esc(d.intro)}</p></div>
+        <div><h3>${SN('Ý nghĩa','What it means')}</h3>${d.meaningVi?`<p lang="vi">${esc(d.meaningVi)}</p>`:''}<p lang="en"${d.meaningVi?' class="muted"':''}>${esc(d.meaning)}</p></div>
       </div>
     </section>
     <section id="sec-words" aria-labelledby="w-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Từ vựng · </span>Key words</p>
-      <h2 id="w-h">Words for this dish</h2>
+      <h2 id="w-h">${SN('Từ vựng của món','Words for this dish')}</h2>
       <ul class="words${d.wimg?' words-img':''}">${d.words.map((w,i)=>d.wimg?`<li data-say="${esc(w[0])}" tabindex="0" role="button" aria-label="Hear ${esc(w[0])}, ${esc(w[1])}">${card(d,i)}${ipa(w[0])}<span class="en">${esc(w[1])}</span></li>`:`<li>${say(w[0])}${ipa(w[0])}<span class="en">${esc(w[1])}</span></li>`).join('')}</ul>
     </section>
     <section id="sec-steps" aria-labelledby="s-h">
       <p class="eyebrow"><span class="vne-vi" lang="vi">Cách làm · </span>How to make it</p>
-      <h2 id="s-h">${['','One','Two','Three','Four','Five','Six','Seven','Eight'][d.steps.length]||d.steps.length} steps</h2>
+      <h2 id="s-h">${SN(d.steps.length+' bước',(['','One','Two','Three','Four','Five','Six','Seven','Eight'][d.steps.length]||d.steps.length)+' steps')}</h2>
       <ol class="steps${d.photos?' steps-grid':''}" id="steps">${d.steps.map((s,i)=>{const ph=d.photos&&d.photos[i];return `<li>${ph?`<img class="step-ph" src="${ph}" width="800" height="600" loading="lazy" alt="Step ${i+1}: ${esc(s[1])}">`:''}<div>${say(s[0])}${ipa(s[0])}<span class="en">${esc(s[1])}</span></div></li>`}).join('')}</ol>
     </section>
     <section id="sec-play" aria-labelledby="p-h">
       <div class="play">
         <p class="eyebrow"><span class="vne-vi" lang="vi">Trò chơi · </span>Play</p>
-        <h2 id="p-h">Remember the steps, then say them</h2>
+        <h2 id="p-h">${SN('Nhớ các bước, rồi nói theo','Remember the steps, then say them')}</h2>
         <div class="tabs" role="tablist" aria-label="Games">
           <button role="tab" type="button" id="t-order" aria-selected="true">1 · ${VN('Xếp thứ tự','Put in order')} <span class="stars" data-st="order"></span></button>
           <button role="tab" type="button" id="t-listen" aria-selected="false">2 · ${VN('Nghe và chọn','Listen and choose')} <span class="stars" data-st="listen"></span></button>
@@ -753,7 +762,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
         <img class="trau" src="img/trau-con.png" width="609" height="720" alt="Trâu Con waving goodbye.">
         <div>
           <div class="bubble" id="bye-say" aria-live="polite">${byeSay(d)}</div>
-          <p><a class="btn btn-primary" href="#${next.id}">Next: ${esc(next.vi)} →</a></p>
+          <p><a class="btn btn-primary" href="#${next.id}">${VN('Món tiếp','Next')}: <span lang="vi">${esc(next.vi)}</span> →</a></p>
         </div>
       </div>
     </section>`;
@@ -784,7 +793,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
     const s=STARS[d.id]||{};
     const bye=document.getElementById('bye-say'); if(bye) bye.innerHTML=byeSay(d);
     document.querySelectorAll('[data-st]').forEach(el=>{const n=s[el.dataset.st]||0;el.textContent=n?('★'.repeat(n)):''});
-    const t=document.getElementById('total'); if(t) t.textContent='Your stars for this dish: '+dishStars(d.id)+' of '+saoToiDa(d.id);
+    const t=document.getElementById('total'); if(t) t.innerHTML=VN('Sao của món này: '+dishStars(d.id)+' / '+saoToiDa(d.id),'Your stars for this dish: '+dishStars(d.id)+' of '+saoToiDa(d.id));
   }
 
   /* ---------- games ---------- */
@@ -814,14 +823,14 @@ if (typeof module!=='undefined') module.exports={splitTone};
     if(pool.every((v,i)=>v===i)) pool=shuffle(pool);
     const draw=(msg)=>{
       el.innerHTML=`<h3><span class="vne-vi" lang="vi">Xếp thứ tự · </span>Put the steps in order</h3>
-        <p class="muted">Tap the steps in the order you cook them. Tap a step in your list to send it back.</p>
-        <label class="chk"><input type="checkbox" id="hint" ${hints?'checked':''}> Show English hints</label>
+        <p class="muted">${SN('Chạm các bước theo thứ tự nấu. Chạm bước trong danh sách của bạn để trả lại.','Tap the steps in the order you cook them. Tap a step in your list to send it back.')}</p>
+        <label class="chk"><input type="checkbox" id="hint" ${hints?'checked':''}> ${VN('Hiện gợi ý tiếng Anh','Show English hints')}</label>
         <div class="cols">
-          <div><span class="lbl">Steps to place</span><ul class="pick${d.photos?' with-ph':''}">${pool.map(i=>`<li><button type="button" data-p="${i}">${d.photos?`<img class="gth" src="${d.photos[i]}" width="800" height="600" alt="">`:''}<span class="txt"><span class="vi" lang="vi">${esc(d.steps[i][0])}</span>${hints?`<span class="en">${esc(d.steps[i][1])}</span>`:''}</span></button></li>`).join('')||'<li class="muted" style="font-size:14px">All steps placed.</li>'}</ul></div>
-          <div><span class="lbl">Your order</span><ol class="slots">${d.steps.map((s,k)=>picked[k]!==undefined?`<li><button type="button" data-q="${k}" class="${d.photos?'with-ph ':''}${locked.has(k)?'right':(wrongSet.has(k)?'wrong':'')}">${d.photos?`<img class="gth" src="${d.photos[picked[k]]}" width="800" height="600" alt="">`:''}<span class="vi" lang="vi">${esc(d.steps[picked[k]][0])}</span></button></li>`:`<li class="empty">Step ${k+1}</li>`).join('')}</ol></div>
+          <div><span class="lbl">${VN('Các bước','Steps to place')}</span><ul class="pick${d.photos?' with-ph':''}">${pool.map(i=>`<li><button type="button" data-p="${i}">${d.photos?`<img class="gth" src="${d.photos[i]}" width="800" height="600" alt="">`:''}<span class="txt"><span class="vi" lang="vi">${esc(d.steps[i][0])}</span>${hints?`<span class="en">${esc(d.steps[i][1])}</span>`:''}</span></button></li>`).join('')||'<li class="muted" style="font-size:14px">'+VN('Đã xếp hết các bước.','All steps placed.')+'</li>'}</ul></div>
+          <div><span class="lbl">${VN('Thứ tự của bạn','Your order')}</span><ol class="slots">${d.steps.map((s,k)=>picked[k]!==undefined?`<li><button type="button" data-q="${k}" class="${d.photos?'with-ph ':''}${locked.has(k)?'right':(wrongSet.has(k)?'wrong':'')}">${d.photos?`<img class="gth" src="${d.photos[picked[k]]}" width="800" height="600" alt="">`:''}<span class="vi" lang="vi">${esc(d.steps[picked[k]][0])}</span></button></li>`:`<li class="empty">${VN('Bước '+(k+1),'Step '+(k+1))}</li>`).join('')}</ol></div>
         </div>
         ${msg&&msg.html?msg.html:''}
-        <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" type="button" id="check" ${picked.filter(x=>x!==undefined).length<d.steps.length||finished?'disabled':''}>Check my order</button><button class="btn btn-ghost" type="button" id="again">Start again</button></div>`;
+        <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" type="button" id="check" ${picked.filter(x=>x!==undefined).length<d.steps.length||finished?'disabled':''}>${VN('Kiểm tra','Check my order')}</button><button class="btn btn-ghost" type="button" id="again">${VN('Làm lại','Start again')}</button></div>`;
       el.querySelector('#hint').onchange=e=>{hints=e.target.checked;draw(msg)};
       el.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{if(finished)return;const i=+b.dataset.p;pool=pool.filter(x=>x!==i);const slot=d.steps.findIndex((s,k)=>picked[k]===undefined);picked[slot]=i;draw()});
       el.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const k=+b.dataset.q;if(locked.has(k)||finished)return;wrongSet.delete(k);pool.push(picked[k]);picked[k]=undefined;draw()});
@@ -836,9 +845,9 @@ if (typeof module!=='undefined') module.exports={splitTone};
         if(!wrong.size){
           finished=true;const n=attempts===1?3:attempts===2?2:1;setStar(d.id,'order',n);done();
           ghiKetQua(d,'order',dungLan1,d.steps.length,n,batDau,cauLan1);
-          draw({html:`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Well done!</span> <small>Correct, in ${attempts} ${attempts===1?'try':'tries'}.</small></div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div>`});
+          draw({html:`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Correct!</span> <small>${VN('Đúng sau '+attempts+' lần.','Correct, in '+attempts+' '+(attempts===1?'try':'tries')+'.')}</small></div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div>`});
         } else {
-          draw({html:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again!</span> <small>${d.steps.length-wrong.size} of ${d.steps.length} are in the right place (green). Tap the red ones to move them.</small></div>`});
+          draw({html:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again</span> <small>${VN((d.steps.length-wrong.size)+'/'+d.steps.length+' bước đúng chỗ (xanh). Chạm bước đỏ để đổi chỗ.',(d.steps.length-wrong.size)+' of '+d.steps.length+' are in the right place (green). Tap the red ones to move them.')}</small></div>`});
         }
       };
     };
@@ -853,17 +862,17 @@ if (typeof module!=='undefined') module.exports={splitTone};
       if(r>=rounds.length){
         const n=score>=6?3:score>=4?2:score>=2?1:0; setStar(d.id,'listen',n); done();
         ghiKetQua(d,'listen',score,rounds.length,n,batDau,cau);
-        el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nghe và chọn · </span>Listen and choose</h3><div class="fb ${n?'ok':'bad'}">${score} / ${rounds.length} correct</div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div><div><button class="btn btn-primary" type="button" id="again">Play again</button></div>`;
+        el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nghe và chọn · </span>Listen and choose</h3><div class="fb ${n?'ok':'bad'}">${VN(score+' / '+rounds.length+' câu đúng',score+' / '+rounds.length+' correct')}</div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div><div><button class="btn btn-primary" type="button" id="again">${VN('Chơi lại','Play again')}</button></div>`;
         el.querySelector('#again').onclick=()=>GAMES.listen(d,el,done); return;
       }
       const t=rounds[r]; const others=shuffle(d.words.map((w,i)=>i).filter(i=>i!==t)).slice(0,3); const opts=shuffle([t,...others]);
       el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nghe và chọn · </span>Listen and choose</h3>
-        <p class="prog">Word ${r+1} of ${rounds.length} · ${score} correct</p>
-        ${audioOK?`<p class="muted">Play the word, then tap the one you heard.</p><div><button class="btn btn-primary" type="button" id="hear">▶︎ Play the word</button></div>`
-                 :`<p class="mode-note">No Vietnamese voice on this device, so read instead: which word means <b>${esc(d.words[t][1])}</b>?</p>`}
+        <p class="prog">${VN('Từ '+(r+1)+'/'+rounds.length+' · đúng '+score,'Word '+(r+1)+' of '+rounds.length+' · '+score+' correct')}</p>
+        ${audioOK?`<p class="muted">${SN('Nghe từ, rồi chạm vào từ các bạn nghe được.','Play the word, then tap the one you heard.')}</p><div><button class="btn btn-primary" type="button" id="hear">▶︎ ${VN('Nghe từ','Play the word')}</button></div>`
+                 :`<p class="mode-note">${SN('Máy này chưa có giọng tiếng Việt, các bạn đọc nhé: từ nào nghĩa là <b>'+esc(d.words[t][1])+'</b>?','No Vietnamese voice on this device, so read instead: which word means <b>'+esc(d.words[t][1])+'</b>?')}</p>`}
         <div class="opts${d.wimg?' opts-img':''}">${opts.map(i=>`<button type="button" data-o="${i}">${d.wimg?card(d,i):`<span class="vi" lang="vi">${esc(d.words[i][0])}</span>`}${answered?ipa(d.words[i][0])+`<span class="muted" style="font-size:13.5px">${esc(d.words[i][1])}</span>`:''}</button>`).join('')}</div>
         ${fb||''}
-        ${answered?`<div><button class="btn btn-primary" type="button" id="next">${r+1<rounds.length?'Next word':'See my stars'}</button></div>`:''}`;
+        ${answered?`<div><button class="btn btn-primary" type="button" id="next">${r+1<rounds.length?VN('Từ tiếp','Next word'):VN('Xem sao','See my stars')}</button></div>`:''}`;
       const hear=el.querySelector('#hear'); if(hear) hear.onclick=()=>sayOne(d.words[t][0],'vi',null);
       el.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
         if(answered) return; answered=true;
@@ -872,7 +881,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
         const chon=d.words[+b.dataset.o][0];
         cau.push(cauKQ('tu-'+(t+1),d.words[t][0],ok,audioOK?'nghe-hieu':'tu-vung',
           audioOK?(TTV_LOAI_LOI(d.words[t][0],chon)||'nghia'):'nghia'));
-        const f=ok?`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Well done!</span> <small>“${esc(d.words[t][0])}” means ${esc(d.words[t][1])}.</small></div>`:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again!</span> <small>It was “${esc(d.words[t][0])}”, ${esc(d.words[t][1])}.</small></div>`;
+        const f=ok?`<div class="fb ok"><span class="vne-vi" lang="vi">Đúng rồi!</span><span class="vne-en" lang="en">Correct!</span> <small>“<span lang="vi">${esc(d.words[t][0])}</span>” = ${esc(d.words[t][1])}.</small></div>`:`<div class="fb bad"><span class="vne-vi" lang="vi">Thử lại nhé!</span><span class="vne-en" lang="en">Try again</span> <small>${VN('Từ đúng là','It was')} “<span lang="vi">${esc(d.words[t][0])}</span>”, ${esc(d.words[t][1])}.</small></div>`;
         const pickedIdx=+b.dataset.o; draw(f);
         el.querySelectorAll('[data-o]').forEach(x=>{const i=+x.dataset.o;if(i===t)x.classList.add('right');else if(i===pickedIdx)x.classList.add('wrong')});
       });
@@ -901,17 +910,17 @@ if (typeof module!=='undefined') module.exports={splitTone};
         const avg=got.reduce((a,b)=>a+b,0)/got.length, n=Math.round(avg); setStar(d.id,'speak',n); done();
         const cau=d.steps.map((s,k)=>{const l=lan1[k]||{dung:got[k]===3};return cauKQ('buoc-'+(k+1),s[0],l.dung,'noi',l.loi||'khac')});
         ghiKetQua(d,'speak',got.reduce((a,b)=>a+b,0),3*got.length,n,batDau,cau); // mỗi câu 0–3 sao
-        el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nói theo · </span>Say it</h3><div class="fb ${n?'ok':'bad'}">You said all ${d.steps.length} steps${selfMode?' (self-rated)':''}.</div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div><div><button class="btn btn-primary" type="button" id="again">Practise again</button></div>`;
+        el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nói theo · </span>Say it</h3><div class="fb ${n?'ok':'bad'}">${VN('Các bạn đã nói cả '+d.steps.length+' bước'+(selfMode?' (tự chấm)':'')+'.','You said all '+d.steps.length+' steps'+(selfMode?' (self-rated)':'')+'.')}</div><div class="big-star">${'★'.repeat(n)}<span class="off">${'★'.repeat(3-n)}</span></div><div><button class="btn btn-primary" type="button" id="again">${VN('Luyện lại','Practise again')}</button></div>`;
         el.querySelector('#again').onclick=()=>GAMES.speak(d,el,done); return;
       }
       const s=d.steps[r];
       el.innerHTML=`<h3><span class="vne-vi" lang="vi">Nói theo · </span>Say it</h3>
-        <p class="prog">Step ${r+1} of ${d.steps.length}</p>
+        <p class="prog">${VN('Bước '+(r+1)+'/'+d.steps.length,'Step '+(r+1)+' of '+d.steps.length)}</p>
         <div class="target">${d.photos&&d.photos[r]?`<img class="tph" src="${d.photos[r]}" width="800" height="600" alt="Step ${r+1}: ${esc(s[1])}">`:''}${say(s[0])}${ipa(s[0])}<span class="muted" style="font-size:15px;display:block">${esc(s[1])}</span></div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-ghost" type="button" id="model">▶︎ Listen first</button>${selfMode?'':'<button class="btn btn-primary" type="button" id="rec">Speak now</button>'}</div>
-        ${selfMode?'':'<p style="font-size:14px"><button class="btn btn-soft btn-sm" type="button" id="self">Microphone not working? Rate yourself instead</button></p>'}
-        ${selfMode?`<p class="mode-note">Automatic scoring needs your microphone, which this page can't use here. Say the sentence aloud, then rate how close you were.</p>
-          <div class="rate">${[1,2,3].map(n=>`<button class="btn btn-soft" type="button" data-rate="${n}">${'★'.repeat(n)} ${['Getting there','Close','Just like it'][n-1]}</button>`).join('')}</div>`:''}
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-ghost" type="button" id="model">▶︎ ${VN('Nghe trước','Listen first')}</button>${selfMode?'':'<button class="btn btn-primary" type="button" id="rec">'+VN('Nói','Speak now')+'</button>'}</div>
+        ${selfMode?'':'<p style="font-size:14px"><button class="btn btn-soft btn-sm" type="button" id="self">'+VN('Micro không chạy? Tự chấm','Microphone not working? Rate yourself instead')+'</button></p>'}
+        ${selfMode?`<p class="mode-note">${SN('Chấm tự động cần micro, ở đây trang chưa dùng được. Các bạn đọc to câu, rồi tự chấm xem giống tới đâu.','Automatic scoring needs your microphone, which this page can\'t use here. Say the sentence aloud, then rate how close you were.')}</p>
+          <div class="rate">${[1,2,3].map(n=>`<button class="btn btn-soft" type="button" data-rate="${n}">${'★'.repeat(n)} ${VN(['Sắp được','Gần giống','Giống hệt'][n-1],['Getting there','Close','Just like it'][n-1])}</button>`).join('')}</div>`:''}
         <div id="fb">${fb||''}</div>`;
       el.querySelector('#model').onclick=()=>sayOne(s[0],'vi',el.querySelector('.target .vi'));
       el.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{if(!lan1[r])lan1[r]={dung:+b.dataset.rate===3,loi:'khac'};got.push(+b.dataset.rate);r++;draw()});

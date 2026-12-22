@@ -336,8 +336,10 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 @media print{body>*:not(.print-only){display:none !important}.print-only{display:block !important;padding:40px;font:18px/1.6 system-ui,sans-serif;text-align:center;color:#000}}
 
 /* Song ngữ: nhãn đổi theo ngôn ngữ người học chọn */
-html[data-vne-nn="en"] .vne-vi{display:none !important}
-html:not([data-vne-nn="en"]) .vne-en{display:none !important}
+/* Song ngữ (CVCEC 22-12-2026): luôn hiện cả tiếng Việt và tiếng Anh, tiếng Việt trước */
+.vne-vi+.vne-en::before{content:" · "}
+.vne-en{font-weight:400;opacity:.8}
+text.vne-en{display:none}
 .so-tay-dong{margin:14px 0 0}
 .so-tay-dong a{text-decoration:none}
 /* Banner ảnh Trâu Con (CVCEC duyệt 14-12-2026): bộ mẫu chèn img.ttv-banner-anh vào section có data-ttv-banner
