@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, noimageindex, noarchive, noai, noimageai">
+<title>Nấu cùng Trâu Con · chạy thử</title>
+<link rel="icon" href="../img/trau-con.png">
+<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
+<style>
+  /* Trang chạy thử riêng game Nấu cùng Trâu Con (để thay ảnh Gemini/Canva rồi xem ngay).
+     Người học chơi trong Vào Bếp (vao-bep/#nem, tab 4). Trang này không lưu sao, không gửi kết quả. */
+  :root{--paper-2:var(--ttv-vien);--card:var(--ttv-the);--straw:var(--ttv-goc);--peach:var(--ttv-goc-nhat);--f-display:var(--ttv-phong-tieu-de);--f-body:var(--ttv-phong)}
+  body{margin:0;background:var(--ttv-nen);color:var(--ttv-chu);font-family:var(--ttv-phong)}
+  main{max-width:1040px;margin:0 auto;padding:16px}
+  .btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid transparent;font:700 16px/1.15 var(--ttv-phong);cursor:pointer;background:var(--ttv-vien);color:var(--ttv-chu)}
+  .btn-primary{background:var(--ttv-goc)}
+  .fb{border-radius:12px;padding:10px 14px;font-weight:600}.fb.ok{background:var(--ttv-dung-nen);color:var(--ttv-dung)}.fb.bad{background:var(--ttv-sai-nen);color:var(--ttv-sai)}
+  .fb small{display:block;font-weight:400}.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.06em}.muted{opacity:.8}
+  .vne-vi+.vne-en::before{content:" · "}.vne-en{font-weight:400;opacity:.8}
+  .ban-quyen{text-align:center;font-size:12px;opacity:.55;margin:24px 0 8px}
+</style>
+</head>
+<body data-ttv-nen="don-gian">
+<main>
+  <div id="game"></div>
+  <p class="ban-quyen">Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</p>
+</main>
+<script src="../am-ai.js"></script>
+<script src="nau-canvas.js?v=2026122203"></script>
+<script>
+(function(){
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const VN=(vi,en)=>'<span class="vne-vi" lang="vi">'+esc(vi)+'</span><span class="vne-en" lang="en">'+esc(en)+'</span>';
+  // chỉ phát tệp giọng có sẵn của trường (am-ai/); câu chưa có tệp thì im lặng
+  let a=null;
+  const noi=t=>{const ma=(window.AM_AI||{})[String(t).normalize('NFC')];if(!ma)return;if(a)a.pause();a=new Audio('../am-ai/'+ma+'.mp3');a.play().catch(()=>{})};
+  const d={id:'nem',vi:'Nem rán',en:'Crispy fried spring rolls',img:'../img/dish/nem.jpg',
+    meaning:"No northern family feast is complete without a plate of nem.",meaningVi:"Mâm cỗ của các gia đình miền Bắc không thể thiếu một đĩa nem.",
+    steps:[['Ngâm miến và mộc nhĩ cho mềm.'],['Thái nhỏ mộc nhĩ, cà rốt và hành khô.'],['Trộn thịt với rau củ, miến và trứng.'],['Đặt nhân lên bánh đa nem rồi cuốn chặt tay.'],['Rán nem trong dầu nóng đến khi vàng giòn.'],['Ăn nem với bún, rau sống và nước chấm.']]};
+  const tron=x=>{x=x.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};
+  VAOBEP_NAU.chay(d,document.getElementById('game'),()=>{},{VN,esc,tron,noi,setStar(){},ghiKetQua(){},cauKQ:()=>({})});
+})();
+</script>
+</body>
+</html>
