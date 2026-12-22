@@ -287,7 +287,7 @@ img,svg,video,picture{-webkit-user-drag:none;user-select:none;-webkit-user-selec
 <div class="print-only">Vào Bếp Nhà Em chỉ để xem trực tuyến tại venhaem.cvcec.org/vao-bep.<br>This page is for online viewing only.</div>
 
 <script src="am-ai.js"></script>
-<script src="nau-an.js?v=2026122202"></script>
+<script src="nau/nau-canvas.js?v=2026122203"></script>
 <script src="../data/ve-mon.js?v=20261204"></script>
 <script src="../tools/ipa.js?v=2026121301"></script>
 <script>
@@ -812,7 +812,7 @@ if (typeof module!=='undefined') module.exports={splitTone};
   }
   const TTV_LOAI_LOI=(a,b)=>{try{return (window.TTV&&TTV.loaiLoi)?TTV.loaiLoi(a,b):null}catch(e){return null}};
   const GAMES={};
-  // Trò 4 – Nấu cùng Trâu Con (nau-an.js): mô phỏng nấu từng bước, chỉ cho món có dữ liệu trong VAOBEP_NAU
+  // Trò 4 – Nấu cùng Trâu Con (nau/nau-canvas.js, game Canvas): mô phỏng nấu từng bước, chỉ cho món có dữ liệu trong VAOBEP_NAU
   GAMES.cook=function(d,el,done){
     VAOBEP_NAU.chay(d,el,done,{VN:VN,esc:esc,tron:shuffle,setStar:setStar,ghiKetQua:ghiKetQua,cauKQ:cauKQ,
       noi:t=>{stop();return phatViet(t,V.slow?0.9:1)}});
