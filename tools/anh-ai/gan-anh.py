@@ -12,7 +12,8 @@ Cách dùng (chạy ở gốc kho venhaem):
 - Ảnh đại diện (dish) và ảnh bước (step): cắt 4:3, thu về 800×600 JPG (~110 KB).
   Ảnh đại diện ghi vào CẢ vao-bep/img/dish/ và img/dish/ (trang chủ).
 - Ảnh từ (word): làm thẻ 600×600 như 53 thẻ cũ (viền xanh, nền trắng bo góc, chữ tiếng Việt ở dưới).
-- Mọi ảnh đóng dấu chữ mờ chéo "© CVCEC · Trường Tiếng Việt Của Em · Chỉ xem, không sao chép".
+- Mọi ảnh có một dòng chữ nhỏ ở góc dưới phải "Ảnh: © CVCEC · Trường Tiếng Việt Của Em"
+  (CVCEC 22-12-2026: bỏ chữ mờ chéo phủ kín ảnh).
 - Cập nhật MON_AN trong vao-bep/index.html: món có ảnh đại diện thì thêm img:'img/dish/…?v=…'
   (giữ ve làm dự phòng); đủ 6 ảnh bước thì thêm photos:[…]; đủ 8 ảnh từ thì thêm wimg:[…]
   (từ đã có ảnh ở món cũ thì dùng lại ảnh đó). Món cũ chỉ đổi ảnh đại diện (thêm ?v= để máy tải ảnh mới).
@@ -28,7 +29,7 @@ import argparse, csv, datetime, io, json, math, os, re, sys, unicodedata
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 DAY = os.path.dirname(os.path.abspath(__file__))
-DAU_MO = "© CVCEC · Trường Tiếng Việt Của Em · Chỉ xem, không sao chép · "
+DAU_MO = "Ảnh: © CVCEC · Trường Tiếng Việt Của Em"
 XANH_VIEN = (144, 178, 118)     # viền thẻ từ (đo từ ảnh cũ vao-bep/img/words/*.jpg)
 DUOI_ANH = ('.jpg', '.jpeg', '.png', '.webp')
 
@@ -63,22 +64,18 @@ def cat_ty_le(im, w, h):
 
 
 def dong_dau(im):
-    """Dấu chữ mờ chéo (chữ trắng viền xám nhạt, nghiêng ~25°) như ảnh hiện có."""
+    """Một dòng chữ nhỏ ở góc dưới phải (CVCEC 22-12-2026: bỏ chữ mờ chéo phủ kín ảnh)."""
     w, h = im.size
-    co = max(13, round(min(w, h) * 15 / 600))
+    co = max(11, round(min(w, h) * 14 / 600))
     f = tim_phong(PHONG_DAU, co)
-    d = int(math.hypot(w, h)) + 40
-    lop = Image.new('RGBA', (d, d), (0, 0, 0, 0))
-    ve = ImageDraw.Draw(lop)
-    dong = DAU_MO * 12
-    buoc = round(co * 6)
-    for i, y in enumerate(range(0, d, buoc)):
-        lech = -((i * co * 9) % (co * 30))
-        ve.text((lech, y), dong, font=f, fill=(255, 255, 255, 125),
-                stroke_width=1, stroke_fill=(110, 110, 110, 55))
-    lop = lop.rotate(25, resample=Image.BICUBIC)
-    lop = lop.crop(((d - w) // 2, (d - h) // 2, (d - w) // 2 + w, (d - h) // 2 + h))
     goc = im.convert('RGBA')
+    lop = Image.new('RGBA', goc.size, (0, 0, 0, 0))
+    ve = ImageDraw.Draw(lop)
+    x0, y0, x1, y1 = ve.textbbox((0, 0), DAU_MO, font=f)
+    le = round(co * 0.8)
+    x, y = w - (x1 - x0) - le - x0, h - (y1 - y0) - le - y0
+    ve.text((x, y), DAU_MO, font=f, fill=(255, 255, 255, 215),
+            stroke_width=max(1, co // 8), stroke_fill=(0, 0, 0, 120))
     goc.alpha_composite(lop)
     return goc.convert('RGB')
 
@@ -238,7 +235,7 @@ def main():
         im = Image.open(p)
         im = ImageOps.exif_transpose(im)
         if r['loai'] == 'word':
-            luu_jpg(dong_dau(the_tu(im, r['chu'])), dich, 50)
+            luu_jpg(the_tu(dong_dau(cat_ty_le(im, 400, 400)), r['chu']), dich, 50)
         else:
             out = dong_dau(cat_ty_le(im, 800, 600))
             luu_jpg(out, dich, 112)
