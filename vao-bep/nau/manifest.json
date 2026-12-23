@@ -35,7 +35,21 @@
     "grill": "assets/grill.png",
     "steamer": "assets/steamer.png",
     "tray": "assets/tray.png",
-    "water_bowl": "assets/water_bowl.png"
+    "water_bowl": "assets/water_bowl.png",
+    "bun-cha/belly_grilled": "assets/bun-cha/belly_grilled.png",
+    "bun-cha/bun": "assets/bun-cha/bun.png",
+    "bun-cha/bun_cha_set": "assets/bun-cha/bun_cha_set.png",
+    "bun-cha/charcoal": "assets/bun-cha/charcoal.png",
+    "bun-cha/dipping_bowl": "assets/bun-cha/dipping_bowl.png",
+    "bun-cha/fish_sauce": "assets/bun-cha/fish_sauce.png",
+    "bun-cha/herbs": "assets/bun-cha/herbs.png",
+    "bun-cha/papaya_carrot": "assets/bun-cha/papaya_carrot.png",
+    "bun-cha/patties_grilled": "assets/bun-cha/patties_grilled.png",
+    "bun-cha/patties_raw": "assets/bun-cha/patties_raw.png",
+    "bun-cha/pork_belly": "assets/bun-cha/pork_belly.png",
+    "bun-cha/pork_belly_sliced": "assets/bun-cha/pork_belly_sliced.png",
+    "bun-cha/pork_mince": "assets/bun-cha/pork_mince.png",
+    "bun-cha/shallot": "assets/bun-cha/shallot.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"

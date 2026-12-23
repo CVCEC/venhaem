@@ -27,7 +27,8 @@
   <p class="ban-quyen">Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</p>
 </main>
 <script src="../am-ai.js"></script>
-<script src="nau-canvas.js?v=2026122305"></script>
+<script src="cong-thuc.js?v=2026122401"></script>
+<script src="nau-canvas.js?v=2026122401"></script>
 <script>
 (function(){
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -39,7 +40,15 @@
     meaning:"No northern family feast is complete without a plate of nem.",meaningVi:"Mâm cỗ của các gia đình miền Bắc không thể thiếu một đĩa nem.",
     steps:[['Ngâm miến và mộc nhĩ cho mềm.'],['Thái nhỏ mộc nhĩ, cà rốt và hành khô.'],['Trộn thịt với rau củ, miến và trứng.'],['Đặt nhân lên bánh đa nem rồi cuốn chặt tay.'],['Rán nem trong dầu nóng đến khi vàng giòn.'],['Ăn nem với bún, rau sống và nước chấm.']]};
   const tron=x=>{x=x.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};
-  VAOBEP_NAU.chay(d,document.getElementById('game'),()=>{},{VN,esc,tron,noi,setStar(){},ghiKetQua(){},cauKQ:()=>({})});
+  const API={VN,esc,tron,noi,setStar(){},ghiKetQua(){},cauKQ:()=>({})};
+  // ?mon=<mã món>: lấy dữ liệu món (câu Cách làm, từ vựng) từ MON_AN trong vao-bep/index.html
+  const ma=new URLSearchParams(location.search).get('mon');
+  if(!ma||ma==='nem') return VAOBEP_NAU.chay(d,document.getElementById('game'),()=>{},API);
+  fetch('../index.html').then(r=>r.text()).then(t=>{
+    const a=t.indexOf('const MON_AN');let i=t.indexOf('[',a),dd=0,j=i;for(;j<t.length;j++){if(t[j]==='[')dd++;else if(t[j]===']'){dd--;if(!dd)break}}
+    const m=(new Function('return '+t.slice(i,j+1)))().find(x=>x.id===ma); if(!m) return;
+    m.img='../'+m.img; VAOBEP_NAU.chay(m,document.getElementById('game'),()=>{},API);
+  });
 })();
 </script>
 </body>
