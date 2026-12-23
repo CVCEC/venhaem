@@ -42,13 +42,13 @@
     E(c, 50, 74, 40, 12, 'rgba(0,0,0,.08)');
     for (let i = 0; i < so; i++) { const a = ng() * Math.PI * 2, r = Math.sqrt(ng()) * 32, x = 50 + Math.cos(a) * r, y = 58 + Math.sin(a) * r * .55; hat(x, y, mau, sang, ng); } };
   const FB = {
-    board: c => { R(c, 3, 10, 94, 86, 14, '#B98552'); R(c, 3, 4, 94, 86, 14, '#D7A46F'); P(c, 'M14 26h40M20 74h58M60 50h28', null, '#C48F5B', 1.4); E(c, 89, 14, 3, 3, '#B98552'); },
-    knife: c => { R(c, 34, 0, 32, 34, 10, '#6B4226'); E(c, 50, 10, 3, 3, '#E7CF9A'); E(c, 50, 24, 3, 3, '#E7CF9A'); R(c, 30, 32, 40, 6, 2, '#9AA3A8'); P(c, 'M30 38h40v46c0 8-20 16-40 16z', '#DCE2E5', '#A9B2B7', 1.5); },
-    spoon: c => { R(c, 44, 0, 12, 70, 6, '#B3854F'); E(c, 50, 84, 16, 14, '#C79A63', '#8C6038', 1.5); },
-    bowl: c => { E(c, 50, 34, 46, 16, '#C9D9DE'); P(c, 'M4 34Q8 96 50 96T96 34Z', '#EEF3F4'); P(c, 'M14 62q36 14 72 0', null, '#4A7FA0', 3); E(c, 50, 35, 41, 12, '#F8FAFA'); },
-    pan_empty: c => { R(c, 80, 40, 22, 7, 3, '#3A2E28'); E(c, 45, 50, 43, 42, '#3A2E28'); E(c, 45, 48, 37, 35, '#5B4A40'); E(c, 34, 36, 10, 5, 'rgba(255,255,255,.15)'); },
-    pan_frying: c => { FB.pan_empty(c); E(c, 45, 49, 36, 34, 'rgba(233,184,74,.75)'); E(c, 34, 38, 12, 5, 'rgba(255,255,255,.3)'); },
-    plate_done: c => { E(c, 50, 56, 48, 40, '#E4E9EA'); E(c, 50, 52, 48, 40, '#fff'); E(c, 50, 52, 36, 29, null, '#9CC3D8', 1.2); },
+    board: c => { R(c, 3, 12, 94, 84, 16, '#A9733F', '#4A2E1C', 2.4); R(c, 3, 5, 94, 84, 16, '#E0AE72', '#4A2E1C', 2.4); R(c, 9, 10, 82, 16, 8, 'rgba(255,255,255,.22)'); P(c, 'M16 34h36M22 70h52M58 52h26', null, '#C48A52', 1.6); E(c, 88, 16, 3.4, 3.4, '#8A5A30', '#4A2E1C', 1.2); },
+    knife: c => { R(c, 36, 0, 28, 36, 10, '#8A5230', '#4A2E1C', 2.4); R(c, 40, 4, 6, 26, 3, 'rgba(255,255,255,.25)'); E(c, 50, 11, 2.6, 2.6, '#F2D9A0'); E(c, 50, 25, 2.6, 2.6, '#F2D9A0'); R(c, 31, 34, 38, 7, 3, '#B8C2C8', '#4A2E1C', 2); P(c, 'M31 41h38v44c0 9-20 15-38 15z', '#E9EEF1', '#4A2E1C', 2.4); P(c, 'M36 45v42', null, 'rgba(255,255,255,.9)', 3); },
+    spoon: c => { R(c, 44, 0, 12, 68, 6, '#C68E52', '#4A2E1C', 2.2); E(c, 50, 82, 17, 15, '#D9A066', '#4A2E1C', 2.4); E(c, 45, 78, 6, 4, 'rgba(255,255,255,.35)'); },
+    bowl: c => { P(c, 'M4 34Q8 96 50 96T96 34Z', '#9FD3EE', '#4A2E1C', 2.4); E(c, 50, 34, 46, 15, '#E8F5FB', '#4A2E1C', 2.4); E(c, 50, 37, 38, 10, '#CFE9F5'); P(c, 'M14 54q8 24 26 30', null, 'rgba(255,255,255,.5)', 4); },
+    pan_empty: c => { R(c, 80, 42, 22, 8, 4, '#6B4630', '#4A2E1C', 2); E(c, 45, 50, 43, 42, '#2F2A28', '#4A2E1C', 2.6); E(c, 45, 49, 36, 35, '#4A4340'); E(c, 32, 34, 11, 5, 'rgba(255,255,255,.16)'); },
+    pan_frying: c => { FB.pan_empty(c); E(c, 45, 49, 36, 35, '#E9B84A'); E(c, 45, 49, 30, 29, 'rgba(255,214,110,.6)'); E(c, 33, 37, 12, 5, 'rgba(255,255,255,.45)'); },
+    plate_done: c => { E(c, 50, 55, 48, 40, '#D7E3E8', '#4A2E1C', 2.2); E(c, 50, 52, 48, 40, '#FFFFFF', '#4A2E1C', 2.2); E(c, 50, 52, 41, 33, null, '#7FB7D8', 2.2); E(c, 50, 52, 33, 26, '#F7FAFB'); },
     rice_paper: c => { E(c, 50, 50, 46, 46, '#F5ECD2', '#DCCDA3', 2); c.globalAlpha = .7; for (let i = 18; i <= 82; i += 16) { P(c, 'M' + i + ' 8v84', null, '#E6D9B5', 1); P(c, 'M8 ' + i + 'h84', null, '#E6D9B5', 1); } c.globalAlpha = 1; },
     carrot_raw: c => { P(c, 'M16 30c6-8 18-6 22 2L88 84c2 4-2 6-6 4L20 50c-8-4-10-14-4-20z', '#F08A24', '#D9721A', 1.5); P(c, 'M34 46l6-2M50 60l6-3M64 70l5-2', null, '#C9661A', 2.5); P(c, 'M20 30c-6-10-4-20 2-22 0 8 2 14 6 18M24 28c2-12 10-18 16-14-6 4-8 10-10 16M18 34c-10-2-16 2-16 8 6-4 12-4 16-2', '#5E9E3A', '#4B8A2C', 1.2); },
     carrot_sliced: c => { for (let i = 0; i < 6; i++) { const x = 20 + i * 12, y = 52 + (i % 2) * 6; E(c, x, y, 13, 13, '#F08A24', '#D9721A', 1.5); E(c, x, y, 6, 6, '#F7B061'); } },
@@ -286,7 +286,7 @@
         if (nhat < 3) tieuDe('Thái ' + vi, 'Slice the ' + en); else tieuDe('Cắt nhỏ ' + vi, 'Dice the ' + en);
       };
       capNhat(); API.noi(TEN_THAI[vatNay()][0]);
-      S.dao = { x: 600, y: 250, t: -9 };
+      S.dao = { x: 560, y: 250, t: -9 };
       const chat = () => {
         if (k >= ds.length || S.dao.t > S.t - 180) return;
         S.dao.t = S.t; nhat++; AM.dao();
@@ -303,12 +303,21 @@
         ve(c2, 'board', thot.x, thot.y, thot.w, thot.h);
         daThai.forEach((n, i) => ve(c2, n + '_diced', 230 + i * 120, 500, 110, 110));
         if (k < ds.length) {
-          const tt = nhat === 0 ? 'raw' : nhat < 3 ? 'raw' : nhat < 6 && nhat > 3 ? 'sliced' : giai();
-          const ten = vatNay() + '_' + (nhat < 3 ? 'raw' : nhat === 3 ? 'sliced' : nhat < 6 ? 'sliced' : 'diced');
-          // lát tách dần trong lúc thái, hạt nhỏ dần trong lúc cắt
-          ve(c2, ten, 430, 360, 250, 250, { sy: nhat < 3 ? 1 - nhat * .04 : 1 });
-          for (let i = 0; i < 6; i++) { E(c2, 360 + i * 26, 470, 8, 8, i < nhat ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2); }
-          void tt;
+          const n = vatNay(), nay = S.t - S.dao.t, nay01 = Math.min(1, nay / 260);
+          const nay2 = nay < 160 ? 1 - Math.sin(nay / 160 * Math.PI) * .05 : 1; // nảy nhẹ khi dao chặt
+          if (nhat < 3) {
+            // thái: phần củ còn nguyên hụt dần bên phải, lát thái hiện dần bên cạnh
+            const con = 1 - (nhat - 1 + nay01) / 3.4, cl = nhat === 0 ? 1 : Math.max(.2, con);
+            c2.save(); c2.beginPath(); c2.rect(300, 200, 260 * cl, 320); c2.clip();
+            ve(c2, n + '_raw', 430, 360, 260, 260, { sy: nay2 }); c2.restore();
+            if (nhat > 0) ve(c2, n + '_sliced', 600, 380, 150 + nhat * 25, 150 + nhat * 25, { mo: Math.min(1, (nhat - 1 + nay01) / 2 + .35) });
+          } else {
+            // cắt nhỏ: lát chuyển dần thành hạt lựu
+            const tien = Math.min(1, (nhat - 3 + (nhat < 6 ? nay01 : 0)) / 3);
+            ve(c2, n + '_sliced', 440, 360, 270, 270, { mo: 1 - tien, sy: nay2 });
+            ve(c2, n + '_diced', 440, 360, 250, 250, { mo: Math.min(1, tien * 1.2), sy: nay2 });
+          }
+          for (let i = 0; i < 6; i++) { E(c2, 360 + i * 26, 500, 8, 8, i < nhat ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2); }
         }
       };
       S.veTren = (c2, ts) => {
@@ -358,24 +367,49 @@
       tieuDe('Đặt nhân lên bánh đa nem rồi cuốn', 'Put the filling on the rice paper and roll');
       const giay = { x: 430, y: 380, w: 320, h: 320 }; S.dich = giay; S.keoDuoc = true;
       S.vat.push(vat('filling', 800, 400, 150, 120, { vi: 'nhân', en: 'filling' }));
-      let gd = -1;
+      let gd = -1, tg = 0;
+      const R0 = 150;
+      // vẽ một mảnh bánh đa (đường clip) bằng chính tranh bánh đa, có viền
+      const giayTrong = (c2, x, y, duong, mo) => { c2.save(); c2.globalAlpha = mo == null ? 1 : mo; c2.clip(duong); ve(c2, 'rice_paper', x, y, R0 * 2.3, R0 * 2.3); c2.strokeStyle = '#B49A6A'; c2.lineWidth = 5; c2.stroke(duong); c2.restore(); };
+      // khúc nhân nem: lấy phần nhân trong tranh bát nhân, cắt thành khúc dài bo tròn
+      const khucNhan = (c2, x, y, mo) => { c2.save(); c2.globalAlpha = mo == null ? 1 : mo; const kh = new Path2D(); kh.roundRect ? kh.roundRect(x - 100, y - 26, 200, 52, 26) : kh.rect(x - 100, y - 26, 200, 52); c2.clip(kh); ve(c2, 'filling', x, y + 22, 560, 560); c2.strokeStyle = 'rgba(120,60,50,.55)'; c2.lineWidth = 4; c2.stroke(kh); c2.restore(); };
       S.ve = (c2, ts) => {
         ve(c2, 'board', 470, 400, 640, 330);
-        const x = giay.x, y = giay.y;
-        if (gd < 1) { ve(c2, 'rice_paper', x, y, 300, 300); if (gd === 0) ve(c2, 'filling', x, y + 40, 150, 70); }
-        else if (gd === 1) { c2.save(); c2.beginPath(); c2.ellipse(x, y, 150, 150, 0, Math.PI, 0); c2.fillStyle = '#F5ECD2'; c2.fill(); c2.restore(); R(c2, x - 110, y - 10, 220, 60, 18, '#EFE3C2', '#DCCDA3', 2); R(c2, x - 90, y - 30, 180, 30, 15, '#C98A7E'); }
-        else if (gd === 2) { R(c2, x - 110, y - 100, 220, 190, 14, '#F5ECD2', '#DCCDA3', 2); R(c2, x - 110, y - 100, 50, 190, 10, '#EFE3C2'); R(c2, x + 60, y - 100, 50, 190, 10, '#EFE3C2'); R(c2, x - 110, y + 30, 220, 60, 10, '#EFE3C2'); }
-        else { ve(c2, 'nem_raw', x, y, 280, 280); ve(c2, 'nem_raw', x + 60, y + 110, 180, 180, { mo: .9 }); ve(c2, 'nem_raw', x - 70, y + 110, 180, 180, { mo: .9 }); }
-        if (gd >= 0 && gd < 3 && !it()) { c2.font = '44px sans-serif'; c2.textAlign = 'center'; c2.fillText('⬆️', x + 190, y + 60 - ((ts / 8) % 80)); }
+        const x = giay.x, y = giay.y, k = Math.min(1, (ts - tg) / 450), e = 1 - Math.pow(1 - k, 3);
+        const tron = new Path2D(); tron.ellipse(x, y, R0, R0, 0, 0, Math.PI * 2);
+        if (gd < 0) { ve(c2, 'rice_paper', x, y, R0 * 2.3, R0 * 2.3); return; }
+        if (gd === 0) { ve(c2, 'rice_paper', x, y, R0 * 2.3, R0 * 2.3); khucNhan(c2, x, y + 62 + (1 - e) * -40, e); return; }
+        // gấp: phản chiếu một chỏm bánh đa qua đường gấp, có hoạt hình
+        const L = y + 96, xT = x - 104, xP = x + 104;
+        const gap = (c2, kep, lat, ky) => { c2.save(); lat(c2, ky); c2.beginPath(); kep(c2); c2.clip(); giayTrong(c2, x, y, tron, .93); c2.restore(); };
+        if (gd <= 2) {
+          c2.save(); c2.beginPath(); c2.rect(x - R0, y - R0, R0 * 2, L - (y - R0)); if (gd === 2) { c2.rect(0, 0, 0, 0); } c2.clip();
+          if (gd === 2) { c2.beginPath(); c2.rect(xT, y - R0, xP - xT, R0 * 2); c2.clip(); }
+          giayTrong(c2, x, y, tron); c2.restore();
+          khucNhan(c2, x, y + 62);
+          const k1 = gd === 1 ? e : 1;
+          gap(c2, c3 => c3.rect(x - R0, L, R0 * 2, R0), (c3) => { c3.translate(0, L); c3.scale(1, 1 - 2 * k1); c3.translate(0, -L); });
+          if (gd === 2) {
+            gap(c2, c3 => c3.rect(x - R0, y - R0, xT - (x - R0), R0 * 2), c3 => { c3.translate(xT, 0); c3.scale(1 - 2 * e, 1); c3.translate(-xT, 0); });
+            gap(c2, c3 => c3.rect(xP, y - R0, R0, R0 * 2), c3 => { c3.translate(xP, 0); c3.scale(1 - 2 * e, 1); c3.translate(-xP, 0); });
+          }
+          return;
+        }
+        // gd 3: cuộn tròn: cuộn nem chạy lên, bánh đa phía trên thu dần
+        const dinh = y + 70 - 110 * e;
+        if (e < 1) { c2.save(); c2.beginPath(); c2.rect(x - R0, y - R0, R0 * 2, Math.max(0, dinh - (y - R0))); c2.clip(); const t2 = new Path2D(); t2.roundRect ? t2.roundRect(x - 82, y - R0 + 10, 164, R0 * 2 - 20, 60) : t2.rect(x - 82, y - R0 + 10, 164, R0 * 2 - 20); giayTrong(c2, x, y, t2); c2.restore(); }
+        ve(c2, 'nem_raw', x, dinh, 240 + 40 * e, 240 + 40 * e, { xoay: Math.sin(e * Math.PI) * .04 });
+        if (e >= 1) { ve(c2, 'nem_raw', x + 80, y + 105, 200, 200); ve(c2, 'nem_raw', x - 90, y + 105, 200, 200); }
       };
+      S.veTren = (c2, ts) => { if (gd >= 0 && gd < 3 && !it()) { c2.font = '44px sans-serif'; c2.textAlign = 'center'; c2.fillText('⬆️', giay.x + 210, giay.y + 60 - ((ts / 8) % 80)); } };
       S.tha = (v, p) => {
         if (!trong(p, giay)) return traVe(v);
-        v.an = true; gd = 0; S.keoDuoc = false; AM.dung(); API.noi('bánh đa nem');
+        v.an = true; gd = 0; tg = S.t; S.keoDuoc = false; AM.dung(); API.noi('bánh đa nem');
         fb(true, 'Vuốt lên để cuốn.', 'Swipe up to roll.');
         nut([['Cuốn', 'Roll', () => cuon(), true]]);
       };
       const cuon = () => {
-        if (gd < 0 || gd >= 3) return; gd++; AM.bop();
+        if (gd < 0 || gd >= 3 || S.t - tg < 350) return; gd++; tg = S.t; AM.bop();
         if (gd === 3) { AM.dung(); API.noi('cuốn'); fb(true, 'Cuốn chặt tay rồi. Mình cuốn thêm hai cái nữa nhé!', 'Rolled tightly. Here are two more!'); nut([]); tiep(1600); }
       };
       S.len = (p) => { if (gd >= 0 && y0 - p.y > 60 && Math.abs(p.x - x0) < 120) cuon(); };
@@ -396,8 +430,12 @@
         ve(c2, vao.length ? 'pan_frying' : 'pan_empty', chao.x, chao.y, chao.w, chao.h);
         const p = tienDo(), m = mauLuc(Math.min(1, p));
         vao.forEach((_, i) => {
-          const lat = ts - R0.lat < 350 ? Math.cos((ts - R0.lat) / 350 * Math.PI * 2) : 1;
-          ve(c2, R0.dang || R0.xong ? 'nem_fried' : 'nem_raw', chao.x - 20, chao.y - 70 + i * 70, 250, 250, { sy: lat, loc: R0.dang ? 'brightness(' + (1.35 - Math.min(1, p) * .45) + ')' : '' });
+          const dl = ts - R0.lat, lat = dl < 420 ? Math.cos(dl / 420 * Math.PI * 2) : 1, nhay = dl < 420 ? -Math.sin(dl / 420 * Math.PI) * 46 : 0;
+          const vang = R0.xong ? 1 : R0.dang ? Math.min(1, p / .66) : 0, chay = R0.dang ? Math.max(0, (p - .82) / .2) : 0;
+          const nx = chao.x - 20 + (R0.dang ? Math.sin(ts / 55 + i * 2) * 1.6 : 0), ny = chao.y - 70 + i * 70 + nhay;
+          const xoay = dl < 420 ? Math.sin(dl / 420 * Math.PI) * .12 * (i % 2 ? 1 : -1) : 0;
+          if (vang < 1) ve(c2, 'nem_raw', nx, ny, 250, 250, { sy: lat, xoay });
+          if (vang > 0) ve(c2, 'nem_fried', nx, ny, 250, 250, { sy: lat, xoay, mo: vang, loc: chay > 0 ? 'brightness(' + (1 - Math.min(1, chay) * .5) + ')' : '' });
           if (R0.dang && !ANH.nem_fried) { c2.save(); c2.globalAlpha = .9; R(c2, chao.x - 125, chao.y - 70 + i * 70 - 16, 210, 32, 16, 'rgb(' + m.join(',') + ')'); c2.restore(); }
         });
         if (vao.length && !R0.xong) for (let i = 0; i < 9; i++) { const k = ((ts / 900) + i / 9) % 1; c2.beginPath(); c2.arc(chao.x - 200 + i * 45, chao.y + 90 - k * 150, 5 + i % 3, 0, Math.PI * 2); c2.strokeStyle = 'rgba(255,255,255,' + (0.8 - k * .8) + ')'; c2.lineWidth = 2; c2.stroke(); }
