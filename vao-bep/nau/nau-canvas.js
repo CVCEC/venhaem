@@ -19,7 +19,7 @@
     trau: '../img/trau-con.png'
   };
   ['carrot', 'shallot', 'mushroom'].forEach(n => ['raw', 'sliced', 'diced'].forEach(t => { MAC_DINH[n + '_' + t] = 'assets/ingredients/' + n + '_' + t + '.png'; }));
-  ['pork', 'noodles', 'egg', 'lime', 'filling', 'nem_raw', 'nem_fried', 'herbs', 'dipping_sauce'].forEach(n => { MAC_DINH[n] = 'assets/ingredients/' + n + '.png'; });
+  ['pork', 'noodles', 'egg', 'lime', 'filling', 'nem_raw', 'nem_fried', 'herbs', 'dipping_sauce', 'bun'].forEach(n => { MAC_DINH[n] = 'assets/ingredients/' + n + '.png'; });
   const ANH = {};
   let daNap = null;
   function napAnh() {
@@ -66,6 +66,7 @@
     filling: c => { P(c, 'M8 74c0-24 18-40 42-40s42 16 42 40z', '#C98A7E', '#A86E62', 1.5); hatLuu(c, '#F08A24', '#3C2519', 18, (x, y, m, s, ng) => R(c, x - 2, y - 6, 4, 4, 1, ng() > .5 ? m : s)); c.lineCap = 'round'; P(c, 'M30 46q6 4 12 0M56 62q6 4 12 0', null, '#F6F0E2', 1.4); },
     nem_raw: c => { R(c, 8, 38, 84, 26, 13, '#F3E8CB', '#DCCDA3', 2); P(c, 'M30 40v22M50 40v22M70 40v22', null, '#E6D9B5', 1.4); },
     nem_fried: c => { R(c, 8, 38, 84, 26, 13, '#D99030', '#A9661C', 2); [[22, 46], [38, 55], [56, 45], [72, 54], [84, 47]].forEach(([x, y]) => E(c, x, y, 2.2, 2.2, '#B8711F')); P(c, 'M14 44q36-6 72 0', null, 'rgba(255,240,200,.5)', 2); },
+    bun: c => { E(c, 50, 58, 40, 26, '#FFFFFF', '#4A2E1C', 2.2); c.lineCap = 'round'; ['M16 56q10-12 20 0t20 0 20 0 14 -2', 'M18 64q10-10 20 0t20 0 20 0', 'M24 48q10-10 20 0t20 0 14 0', 'M26 72q10-8 18 0t18 0 16 0'].forEach(d => P(c, d, null, '#D9D2C2', 2)); E(c, 38, 46, 8, 4, 'rgba(255,255,255,.8)'); },
     herbs: c => { P(c, 'M10 72c-4-22 14-40 30-36-2-12 18-20 26-8 14-4 26 12 20 24 6 10-2 22-14 22H22c-6 0-12 0-12-2z', '#7CC24E', '#5A9E36', 1.5); P(c, 'M26 70c4-14 12-24 22-30M52 70c0-12 6-22 16-26', null, '#5A9E36', 2.2); P(c, 'M70 28c4-8 12-10 16-6-4 6-10 8-16 6zM74 34c8-2 14 2 14 8-6 0-12-2-14-8z', '#3F8A2A'); },
     dipping_sauce: c => { P(c, 'M10 44h80c0 24-18 42-40 42S10 68 10 44z', '#fff', '#4A7FA0', 2.5); E(c, 50, 44, 40, 11, '#E8A548'); E(c, 38, 43, 3.5, 3.5, '#D23B2B'); E(c, 60, 45, 3.5, 3.5, '#D23B2B'); E(c, 48, 41, 2.5, 2.5, '#F8F1DC'); E(c, 68, 42, 2, 2, '#F8F1DC'); },
     trau: c => { E(c, 50, 60, 30, 32, '#555D68'); E(c, 50, 70, 16, 11, '#9AA0A8'); E(c, 40, 52, 5, 6, '#fff'); E(c, 60, 52, 5, 6, '#fff'); E(c, 41, 53, 2.5, 3, '#222'); E(c, 61, 53, 2.5, 3, '#222'); P(c, 'M14 36L50 8 86 36Z', '#F3D27A', '#D6A94A', 2); }
@@ -112,18 +113,18 @@
   const NAU = {
     nem: {
       ke: [ // kệ nguyên liệu chặng 1
-        { id: 'pork', vi: 'thịt lợn xay', en: 'minced pork' }, { id: 'noodles', vi: 'miến', en: 'glass noodles' },
-        { id: 'mushroom_raw', vi: 'mộc nhĩ', en: 'wood-ear mushroom', thai: 'mushroom' }, { id: 'carrot_raw', vi: 'cà rốt', en: 'carrot', thai: 'carrot' },
+        { id: 'pork', vi: 'thịt lợn xay', en: 'minced pork' }, { id: 'noodles', vi: 'miến', en: 'glass noodles', ngam: true },
+        { id: 'mushroom_raw', vi: 'mộc nhĩ', en: 'wood-ear mushroom', thai: 'mushroom', ngam: true }, { id: 'carrot_raw', vi: 'cà rốt', en: 'carrot', thai: 'carrot' },
         { id: 'shallot_raw', vi: 'hành khô', en: 'shallot', thai: 'shallot' }, { id: 'egg', vi: 'trứng', en: 'egg' },
         { id: 'rice_paper', vi: 'bánh đa nem', en: 'rice paper' }
       ],
       chang: [
-        { ma: 'nguyen-lieu', vi: 'Nguyên liệu', en: 'Ingredients', buoc: 0 },
-        { ma: 'thai', vi: 'Thái & cắt nhỏ', en: 'Slice & dice', buoc: 1 },
-        { ma: 'tron', vi: 'Trộn nhân', en: 'Mix', buoc: 2 },
-        { ma: 'cuon', vi: 'Cuốn nem', en: 'Roll', buoc: 3 },
-        { ma: 'ran', vi: 'Rán nem', en: 'Fry', buoc: 4 },
-        { ma: 'xong', vi: 'Thành phẩm', en: 'Done!', buoc: 5 }
+        { ma: 'ngam', vi: 'Ngâm', en: 'Soak', buoc: 0 },
+        { ma: 'thai', vi: 'Thái', en: 'Chop', buoc: 1 },
+        { ma: 'tron', vi: 'Trộn', en: 'Mix', buoc: 2 },
+        { ma: 'cuon', vi: 'Cuốn', en: 'Roll', buoc: 3 },
+        { ma: 'ran', vi: 'Rán', en: 'Fry', buoc: 4 },
+        { ma: 'an', vi: 'Ăn', en: 'Eat', buoc: 5 }
       ]
     }
   };
@@ -236,7 +237,7 @@
       const p = diem(e);
       if (S.keo) {
         const v = S.keo.v; S.keo = null;
-        if (!daDi) { S.chon = S.chon === v ? null : v; if (S.chon) { AM.bop(); if (v.vi) API.noi(v.vi); } v.ve_nha = true; return; }
+        if (!daDi) { S.chon = S.chon === v ? null : v; if (S.chon) { AM.bop(); noi1(v.vi); } v.ve_nha = true; return; }
         S.chon = null;
         if (S.tha) S.tha(v, p); else v.ve_nha = true;
         return;
@@ -251,27 +252,36 @@
       xoaFb(); chang = i; S.vat = []; S.ve = S.veTren = null; S.tha = null; S.dich = null; S.keoDuoc = false; S.chon = null; xoaCuChi(); nut([]);
       AM.tatXeo();
       el.querySelectorAll('.nc-buoc li').forEach((li, k) => li.className = k < i ? 'xong' : k === i ? 'dang' : '');
-      const ch = mon.chang[i]; cauLoa = d.steps[Math.min(ch.buoc, d.steps.length - 1)][0];
-      ({ 'nguyen-lieu': cNguyenLieu, thai: cThai, tron: cTron, cuon: cCuon, ran: cRan, xong: cXong })[ch.ma]();
+      const ch = mon.chang[i], cau = d.steps[Math.min(ch.buoc, d.steps.length - 1)];
+      cauLoa = cau[0]; tieuDe(cau[0], cau[1] || ''); docCau(cau[0]);
+      ({ ngam: cNgam, thai: cThai, tron: cTron, cuon: cCuon, ran: cRan, an: cAn })[ch.ma]();
     }
+    // mỗi từ khoá chỉ đọc một lần trong cả trò; câu của bài đọc ở đầu mỗi chặng
+    const TU_KHOA = ['thịt lợn xay', 'miến', 'mộc nhĩ', 'cà rốt', 'hành khô', 'trứng', 'bánh đa nem', 'chanh', 'bún', 'rau sống', 'nước chấm'];
+    const daNoi = new Set();
+    const noi1 = t => { if (!t || daNoi.has(t)) return; daNoi.add(t); API.noi(t); };
+    const docCau = cau => { const thuong = cau.toLowerCase(); TU_KHOA.forEach(t => { if (thuong.includes(t)) daNoi.add(t); }); API.noi(cau); };
     const tiep = (ms) => { const id = setTimeout(() => sang(chang + 1), ms || 1300); huyDs.push(() => clearTimeout(id)); };
     const huyDs = [];
 
-    /* 1. Nguyên liệu: đưa thứ cần thái lên thớt */
-    function cNguyenLieu() {
-      tieuDe('Đưa rau củ cần thái lên thớt', 'Put the vegetables to chop on the board');
-      const thot = { x: 480, y: 400, w: 470, h: 250 }; S.dich = thot; S.keoDuoc = true;
-      mon.ke.forEach((k, i) => S.vat.push(vat(k.id, 84 + i * 132, 132, 104, 104, { vi: k.vi, en: k.en, thai: k.thai })));
-      let tren = 0; const can = mon.ke.filter(k => k.thai).length;
-      S.ve = c => { ve(c, 'board', thot.x, thot.y, thot.w, thot.h); };
-      S.tha = (v, p) => {
-        if (!trong(p, thot)) return traVe(v);
-        if (!v.thai) { traVe(v); return sai(v.vi + ' không cần thái.', 'No need to chop the ' + v.en + '.'); }
-        v.nhaX = 340 + tren * 140; v.nhaY = 400; v.ve_nha = true; v.khoa = true; v.nhan = false; tren++;
-        AM.dung(); API.noi(v.vi); vun(v.nhaX, v.nhaY, '#F6C34A', 8);
-        if (tren >= can) { fb(true, 'Mình thái nhé!', 'Let’s chop!'); tiep(); } else fb(true, tren + ' / ' + can, tren + ' / ' + can);
+    /* 1. Ngâm miến và mộc nhĩ cho mềm: thả đúng hai thứ vào bát nước */
+    function cNgam() {
+      const bat = { x: 480, y: 420, w: 400, h: 270 }; S.dich = bat; S.keoDuoc = true;
+      mon.ke.forEach((k, i) => S.vat.push(vat(k.id, 84 + i * 132, 132, 104, 104, { vi: k.vi, en: k.en, ngam: k.ngam })));
+      const vao = []; const can = mon.ke.filter(k => k.ngam).length; let tg = 0;
+      S.ve = (c2, ts) => {
+        ve(c2, 'bowl', bat.x, bat.y, bat.w, bat.h);
+        c2.save(); c2.globalAlpha = .55; E(c2, bat.x, bat.y - 64, 166, 40, '#8FD0EE'); c2.restore();
+        vao.forEach((id, i) => { const no = Math.min(1, (ts - tg) / 1500), to = id === 'mushroom_raw' ? 110 + 40 * no : 120; ve(c2, id, bat.x - 60 + i * 120, bat.y - 70 + Math.sin(ts / 500 + i) * 4, to, to, { mo: .95 }); });
+        for (let i = 0; i < 6; i++) { const k = ((ts / 1400) + i / 6) % 1; c2.beginPath(); c2.arc(bat.x - 120 + i * 48, bat.y - 60 - k * 40, 4, 0, Math.PI * 2); c2.strokeStyle = 'rgba(255,255,255,' + (0.8 - k * .8) + ')'; c2.lineWidth = 2; c2.stroke(); }
       };
-      if (!it()) { const v = S.vat.find(v => v.thai); let t0 = performance.now(); S.veTren = (c2, ts) => { const k = (ts - t0) / 2000; if (k > 1) { S.veTren = null; return; } const e = k < .5 ? k * 2 : 1; c2.save(); c2.globalAlpha = .55 * (1 - Math.max(0, k - .8) * 5); ve(c2, v.id, v.x + (thot.x - v.x) * e, v.y + (thot.y - v.y) * e, 80, 80); c2.font = '40px sans-serif'; c2.fillText('👆', v.x + (thot.x - v.x) * e + 20, v.y + (thot.y - v.y) * e + 50); c2.restore(); }; }
+      S.tha = (v, p) => {
+        if (!trong(p, bat)) return traVe(v);
+        if (!v.ngam) { traVe(v); return sai('Chỉ ngâm miến và mộc nhĩ.', 'Only soak the noodles and mushrooms.'); }
+        v.an = true; vao.push(v.id); tg = S.t; AM.dung(); noi1(v.vi); vun(bat.x, bat.y - 70, '#8FD0EE', 10);
+        if (vao.length >= can) { fb(true, 'Miến và mộc nhĩ mềm rồi!', 'The noodles and mushrooms are soft!'); S.keoDuoc = false; tiep(1800); } else fb(true, vao.length + ' / ' + can, vao.length + ' / ' + can);
+      };
+      if (!it()) { const v = S.vat.find(v => v.ngam); let t0 = performance.now(); S.veTren = (c2, ts) => { const k = (ts - t0) / 2000; if (k > 1) { S.veTren = null; return; } const e = k < .5 ? k * 2 : 1; c2.save(); c2.globalAlpha = .55 * (1 - Math.max(0, k - .8) * 5); ve(c2, v.id, v.x + (bat.x - v.x) * e, v.y + (bat.y - 60 - v.y) * e, 80, 80); c2.font = '40px sans-serif'; c2.fillText('👆', v.x + (bat.x - v.x) * e + 20, v.y + (bat.y - 60 - v.y) * e + 50); c2.restore(); }; }
     }
 
     /* 2. Thái rồi cắt nhỏ: mỗi thứ 3 nhát thái → lát, 3 nhát nữa → hạt lựu */
@@ -281,22 +291,18 @@
       const thot = { x: 470, y: 380, w: 620, h: 330 };
       const vatNay = () => ds[k];
       const giai = () => nhat < 3 ? 'sliced' : 'diced';
-      const capNhat = () => {
-        const [vi, en] = TEN_THAI[vatNay()];
-        if (nhat < 3) tieuDe('Thái ' + vi, 'Slice the ' + en); else tieuDe('Cắt nhỏ ' + vi, 'Dice the ' + en);
-      };
-      capNhat(); API.noi(TEN_THAI[vatNay()][0]);
+      const capNhat = () => {};
       S.dao = { x: 560, y: 250, t: -9 };
       const chat = () => {
         if (k >= ds.length || S.dao.t > S.t - 180) return;
         S.dao.t = S.t; nhat++; AM.dao();
         const mau = { carrot: '#F08A24', shallot: '#C46A8A', mushroom: '#4B2F24' }[vatNay()];
         vun(S.dao.x - 20, 360, mau, 8);
-        if (nhat === 3) { AM.dung(); fb(true, 'Đã thái. Giờ cắt nhỏ!', 'Sliced. Now dice it!'); capNhat(); }
+        if (nhat === 3) { AM.dung(); fb(true, 'Thái nhỏ thêm nữa!', 'Chop it finer!'); }
         if (nhat === 6) {
-          AM.dung(); daThai.push(vatNay()); fb(true, 'Cắt nhỏ xong ' + TEN_THAI[vatNay()][0] + '.', 'Diced!');
+          AM.dung(); daThai.push(vatNay()); fb(true, 'Thái nhỏ xong ' + TEN_THAI[vatNay()][0] + '.', 'Finely chopped!');
           k++; nhat = 0;
-          if (k >= ds.length) { nut([]); tiep(1200); } else { const id = setTimeout(() => { capNhat(); API.noi(TEN_THAI[vatNay()][0]); }, 700); huyDs.push(() => clearTimeout(id)); }
+          if (k >= ds.length) { nut([]); tiep(1200); } 
         }
       };
       S.ve = (c2, ts) => {
@@ -317,6 +323,7 @@
             ve(c2, n + '_sliced', 440, 360, 270, 270, { mo: 1 - tien, sy: nay2 });
             ve(c2, n + '_diced', 440, 360, 250, 250, { mo: Math.min(1, tien * 1.2), sy: nay2 });
           }
+          { const [tv, te] = TEN_THAI[n]; c2.save(); c2.font = '800 26px ' + PHONG; const w = c2.measureText(tv).width + 40; R(c2, 240 - w / 2, 120, w, 58, 16, 'rgba(255,255,255,.95)'); chu(tv, 240, 148, 26, '#003060', 'center', 800); chu(te, 240, 170, 16, '#55606a', 'center', 400); c2.restore(); }
           for (let i = 0; i < 6; i++) { E(c2, 360 + i * 26, 500, 8, 8, i < nhat ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2); }
         }
       };
@@ -333,7 +340,6 @@
 
     /* 3. Trộn nhân: cho đủ vào bát (chanh thì không), rồi khuấy 2 vòng bằng thìa */
     function cTron() {
-      tieuDe('Cho vào bát rồi khuấy đều', 'Put them in the bowl, then stir');
       const bat = { x: 480, y: 420, w: 400, h: 270 }; S.dich = bat; S.keoDuoc = true;
       const ke = [['mushroom_diced', 'mộc nhĩ', 'mushroom'], ['carrot_diced', 'cà rốt', 'carrot'], ['shallot_diced', 'hành khô', 'shallot'], ['pork', 'thịt lợn xay', 'minced pork'], ['noodles', 'miến', 'glass noodles'], ['egg', 'trứng', 'egg'], ['lime', 'chanh', 'lime']];
       API.tron(ke).forEach((k, i) => S.vat.push(vat(k[0], 84 + i * 132, 132, 100, 100, { vi: k[1], en: k[2], dung: k[0] !== 'lime' })));
@@ -347,7 +353,7 @@
       S.tha = (v, p) => {
         if (!trong(p, bat)) return traVe(v);
         if (!v.dung) { traVe(v); return sai('Nhân nem không có chanh.', 'There is no lime in the filling.'); }
-        v.an = true; vao.push(v.id); AM.dung(); API.noi(v.vi); vun(bat.x, bat.y - 60, '#F6C34A', 8);
+        v.an = true; vao.push(v.id); AM.dung(); noi1(v.vi); vun(bat.x, bat.y - 60, '#F6C34A', 8);
         const can = S.vat.filter(x => x.dung).length;
         if (vao.length < can) return fb(true, vao.length + ' / ' + can, vao.length + ' / ' + can);
         khuay = true; S.keoDuoc = false; fb(true, 'Giờ khuấy đều nhé: vẽ vòng tròn trên bát.', 'Now stir: draw circles on the bowl.');
@@ -364,7 +370,6 @@
 
     /* 4. Cuốn nem: kéo nhân lên bánh đa nem, vuốt lên 3 lần */
     function cCuon() {
-      tieuDe('Đặt nhân lên bánh đa nem rồi cuốn', 'Put the filling on the rice paper and roll');
       const giay = { x: 430, y: 380, w: 320, h: 320 }; S.dich = giay; S.keoDuoc = true;
       S.vat.push(vat('filling', 800, 400, 150, 120, { vi: 'nhân', en: 'filling' }));
       let gd = -1, tg = 0;
@@ -404,20 +409,19 @@
       S.veTren = (c2, ts) => { if (gd >= 0 && gd < 3 && !it()) { c2.font = '44px sans-serif'; c2.textAlign = 'center'; c2.fillText('⬆️', giay.x + 210, giay.y + 60 - ((ts / 8) % 80)); } };
       S.tha = (v, p) => {
         if (!trong(p, giay)) return traVe(v);
-        v.an = true; gd = 0; tg = S.t; S.keoDuoc = false; AM.dung(); API.noi('bánh đa nem');
+        v.an = true; gd = 0; tg = S.t; S.keoDuoc = false; AM.dung();
         fb(true, 'Vuốt lên để cuốn.', 'Swipe up to roll.');
         nut([['Cuốn', 'Roll', () => cuon(), true]]);
       };
       const cuon = () => {
         if (gd < 0 || gd >= 3 || S.t - tg < 350) return; gd++; tg = S.t; AM.bop();
-        if (gd === 3) { AM.dung(); API.noi('cuốn'); fb(true, 'Cuốn chặt tay rồi. Mình cuốn thêm hai cái nữa nhé!', 'Rolled tightly. Here are two more!'); nut([]); tiep(1600); }
+        if (gd === 3) { AM.dung(); fb(true, 'Cuốn chặt tay rồi. Mình cuốn thêm hai cái nữa nhé!', 'Rolled tightly. Here are two more!'); nut([]); tiep(1600); }
       };
       S.len = (p) => { if (gd >= 0 && y0 - p.y > 60 && Math.abs(p.x - x0) < 120) cuon(); };
     }
 
     /* 5. Rán: thả 3 cái nem vào chảo dầu sôi; chạm khi vàng để lật, rồi vớt ra; để quá thì cháy */
     function cRan() {
-      tieuDe('Thả nem vào chảo dầu nóng', 'Put the rolls into the hot oil');
       const chao = { x: 430, y: 380, w: 560, h: 380 }; S.dich = chao; S.keoDuoc = true;
       [0, 1, 2].forEach(i => S.vat.push(vat('nem_raw', 840, 250 + i * 100, 170, 170, { nhan: false })));
       const vao = []; const R0 = { dang: false, bd: 0, mat: 0, lat: -9 }; S.ran = R0;
@@ -470,17 +474,37 @@
       S.tha = (v, p) => {
         if (!trong(p, chao)) return traVe(v);
         v.an = true; vao.push(1); AM.bop(); AM.batXeo();
-        if (vao.length === 1) API.noi('rán');
         if (vao.length === 3) { S.keoDuoc = false; R0.dang = true; R0.bd = performance.now(); fb(true, 'Chạm vào chảo khi nem vàng đều để lật.', 'Tap the pan when golden to flip.'); nut([['Lật', 'Flip', bam, true]]); }
       };
       S.xuong = () => bam();
     }
 
     /* 6. Thành phẩm */
-    function cXong() {
+    function cAn() {
+      const dia = { x: 540, y: 410, w: 540, h: 350 }; S.dich = dia; S.keoDuoc = true;
+      const ke = [['bun', 'bún', 'rice noodles', 1], ['herbs', 'rau sống', 'fresh herbs', 1], ['dipping_sauce', 'nước chấm', 'dipping sauce', 1], ['lime', 'chanh', 'lime', 0]];
+      API.tron(ke).forEach((k, i) => S.vat.push(vat(k[0], 150 + i * 220, 120, 120, 120, { vi: k[1], en: k[2], dung: !!k[3] })));
+      const VI_TRI = { bun: [-150, 30, 170], herbs: [150, -40, 190], dipping_sauce: [170, 90, 140] }, coRoi = [];
+      S.ve = (c2) => {
+        ve(c2, 'plate_done', dia.x, dia.y, dia.w, dia.h);
+        [0, 1, 2].forEach(i => ve(c2, 'nem_fried', dia.x - 10 + (i - 1) * 18, dia.y - 40 + i * 44, 240, 240, { xoay: -.1 + i * .05 }));
+        coRoi.forEach(id => { const [dx, dy, to] = VI_TRI[id]; ve(c2, id, dia.x + dx, dia.y + dy, to, to); });
+      };
+      S.tha = (v, p) => {
+        if (!trong(p, dia)) return traVe(v);
+        if (!v.dung) { traVe(v); return sai('Nem ăn với bún, rau sống và nước chấm.', 'Nem goes with rice noodles, herbs and dipping sauce.'); }
+        v.an = true; coRoi.push(v.id); AM.dung(); noi1(v.vi); vun(dia.x, dia.y, '#8CCB6A', 10);
+        const can = S.vat.filter(x => x.dung).length;
+        if (coRoi.length < can) return fb(true, coRoi.length + ' / ' + can, coRoi.length + ' / ' + can);
+        S.keoDuoc = false; const id = setTimeout(ketThuc, 900); huyDs.push(() => clearTimeout(id));
+      };
+    }
+    function ketThuc() {
+      xoaFb(); S.vat = []; S.tha = null; S.dich = null; xoaCuChi(); chang = mon.chang.length;
+      el.querySelectorAll('.nc-buoc li').forEach(li => li.className = 'xong');
       tieuDe('Ngon tuyệt! Hoàn thành!', 'Delicious! All done!');
       AM.tatXeo(); AM.vui();
-      const tong = mon.chang.length - 1, dung = mon.chang.slice(0, tong).filter((x, i) => !loi[i]).length, tile = dung / tong;
+      const tong = mon.chang.length, dung = mon.chang.slice(0, tong).filter((x, i) => !loi[i]).length, tile = dung / tong;
       const sao = tile >= .8 ? 3 : tile >= .5 ? 2 : 1;
       API.setStar(d.id, 'cook', sao); xongTro();
       API.ghiKetQua(d, 'cook', dung, tong, sao, batDau, mon.chang.slice(0, tong).map((x, i) => API.cauKQ('chang-' + (i + 1), d.steps[Math.min(x.buoc, d.steps.length - 1)][0], !loi[i], 'tu-vung', 'khac')));
@@ -489,7 +513,7 @@
       S.ve = (c2, ts) => {
         ve(c2, 'trau', 150, 360, 220, 260);
         ve(c2, 'plate_done', 560, 390, 520, 340);
-        ve(c2, 'herbs', 700, 330, 170, 170); ve(c2, 'dipping_sauce', 720, 470, 130, 130);
+        ve(c2, 'herbs', 700, 315, 160, 160); ve(c2, 'bun', 660, 430, 130, 130); ve(c2, 'dipping_sauce', 770, 480, 120, 120);
         [0, 1, 2].forEach(i => ve(c2, 'nem_fried', 500 + (i - 1) * 20, 360 + i * 46, 260, 260, { xoay: -.1 + i * .05 }));
         for (let i = 0; i < 3; i++) { const on = i < sao; c2.save(); c2.translate(410 + i * 80, 120 + (i === 1 ? -14 : 0)); c2.scale(1 + Math.sin(ts / 300 + i) * .04, 1 + Math.sin(ts / 300 + i) * .04); chu('★', 0, 26, 86, on ? '#F6B21A' : 'rgba(0,0,0,.12)'); c2.restore(); }
       };

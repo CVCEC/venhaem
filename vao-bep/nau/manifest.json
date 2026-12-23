@@ -28,7 +28,8 @@
     "nem_raw": "assets/ingredients/nem_raw.png",
     "nem_fried": "assets/ingredients/nem_fried.png",
     "herbs": "assets/ingredients/herbs.png",
-    "dipping_sauce": "assets/ingredients/dipping_sauce.png"
+    "dipping_sauce": "assets/ingredients/dipping_sauce.png",
+    "bun": "assets/ingredients/bun.png"
   },
   "kich_thuoc": {
     "bg_kitchen": "1920 x 1280 (3:2), PNG hoặc JPG, không cần trong suốt",
