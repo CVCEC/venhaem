@@ -30,7 +30,7 @@
       im.src = new URL(ds[ten], GOC).href;
     })));
     daNap = fetch(new URL('manifest.json', GOC).href, { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-      .then(m => nap(Object.assign({}, MAC_DINH, (m && m.sprites) || {})));
+      .then(m => nap(Object.assign({ trau: MAC_DINH.trau }, (m && m.sprites) || {}))); // chỉ nạp ảnh đã có (ghi trong manifest), tránh lỗi 404
     return daNap;
   }
 
@@ -190,7 +190,9 @@
     const trong = (p, r) => p.x > r.x - r.w / 2 && p.x < r.x + r.w / 2 && p.y > r.y - r.h / 2 && p.y < r.y + r.h / 2;
     const vun = (x, y, mau, so) => { for (let i = 0; i < (so || 10); i++) S.hat.push({ x, y, vx: (Math.random() - .5) * 6, vy: -Math.random() * 5 - 1, s: 3 + Math.random() * 4, mau: mau || '#F6C34A', song: 40 }); };
     const chu = (text, x, y, co, mau, canh, dam) => { c.font = (dam || 700) + ' ' + co + 'px ' + PHONG; c.textAlign = canh || 'center'; c.fillStyle = mau || '#003060'; c.fillText(text, x, y); };
-    const nhan = (v) => { if (!v.vi) return; c.save(); c.font = '700 19px ' + PHONG; const w = Math.max(c.measureText(v.vi).width, 60) + 24; R(c, v.x - w / 2, v.y + v.h / 2 + 2, w, 44, 12, 'rgba(255,255,255,.92)'); chu(v.vi, v.x, v.y + v.h / 2 + 22, 19); chu(v.en, v.x, v.y + v.h / 2 + 40, 13, '#55606a', 'center', 400); c.restore(); };
+    // nhãn dưới vật: trên điện thoại khung nhỏ lại nên phóng chữ lên cho đọc được
+    const coChu = () => { const r = cv.clientWidth || W; return Math.max(1, Math.min(1.45, (W / r) * .55)); };
+    const nhan = (v) => { if (!v.vi) return; const k = coChu(), a = Math.round(19 * k), b = Math.round(14 * k); c.save(); c.font = '700 ' + a + 'px ' + PHONG; const w = Math.max(c.measureText(v.vi).width, 60) + 20; R(c, v.x - w / 2, v.y + v.h / 2 + 2, w, a + b + 18, 12, 'rgba(255,255,255,.94)'); chu(v.vi, v.x, v.y + v.h / 2 + 6 + a, a); chu(v.en, v.x, v.y + v.h / 2 + 10 + a + b, b, '#4a545e', 'center', 600); c.restore(); };
     const xoaCuChi = () => { S.xuong = S.di = S.len = null; };
 
     function veVat(v) {
