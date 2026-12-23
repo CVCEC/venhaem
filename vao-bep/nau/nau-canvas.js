@@ -286,7 +286,7 @@
         if (nhat < 3) tieuDe('Thái ' + vi, 'Slice the ' + en); else tieuDe('Cắt nhỏ ' + vi, 'Dice the ' + en);
       };
       capNhat(); API.noi(TEN_THAI[vatNay()][0]);
-      S.dao = { x: 600, y: 250, t: -9 };
+      S.dao = { x: 560, y: 250, t: -9 };
       const chat = () => {
         if (k >= ds.length || S.dao.t > S.t - 180) return;
         S.dao.t = S.t; nhat++; AM.dao();
@@ -303,12 +303,21 @@
         ve(c2, 'board', thot.x, thot.y, thot.w, thot.h);
         daThai.forEach((n, i) => ve(c2, n + '_diced', 230 + i * 120, 500, 110, 110));
         if (k < ds.length) {
-          const tt = nhat === 0 ? 'raw' : nhat < 3 ? 'raw' : nhat < 6 && nhat > 3 ? 'sliced' : giai();
-          const ten = vatNay() + '_' + (nhat < 3 ? 'raw' : nhat === 3 ? 'sliced' : nhat < 6 ? 'sliced' : 'diced');
-          // lát tách dần trong lúc thái, hạt nhỏ dần trong lúc cắt
-          ve(c2, ten, 430, 360, 250, 250, { sy: nhat < 3 ? 1 - nhat * .04 : 1 });
-          for (let i = 0; i < 6; i++) { E(c2, 360 + i * 26, 470, 8, 8, i < nhat ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2); }
-          void tt;
+          const n = vatNay(), nay = S.t - S.dao.t, nay01 = Math.min(1, nay / 260);
+          const nay2 = nay < 160 ? 1 - Math.sin(nay / 160 * Math.PI) * .05 : 1; // nảy nhẹ khi dao chặt
+          if (nhat < 3) {
+            // thái: phần củ còn nguyên hụt dần bên phải, lát thái hiện dần bên cạnh
+            const con = 1 - (nhat - 1 + nay01) / 3.4, cl = nhat === 0 ? 1 : Math.max(.2, con);
+            c2.save(); c2.beginPath(); c2.rect(300, 200, 260 * cl, 320); c2.clip();
+            ve(c2, n + '_raw', 430, 360, 260, 260, { sy: nay2 }); c2.restore();
+            if (nhat > 0) ve(c2, n + '_sliced', 600, 380, 150 + nhat * 25, 150 + nhat * 25, { mo: Math.min(1, (nhat - 1 + nay01) / 2 + .35) });
+          } else {
+            // cắt nhỏ: lát chuyển dần thành hạt lựu
+            const tien = Math.min(1, (nhat - 3 + (nhat < 6 ? nay01 : 0)) / 3);
+            ve(c2, n + '_sliced', 440, 360, 270, 270, { mo: 1 - tien, sy: nay2 });
+            ve(c2, n + '_diced', 440, 360, 250, 250, { mo: Math.min(1, tien * 1.2), sy: nay2 });
+          }
+          for (let i = 0; i < 6; i++) { E(c2, 360 + i * 26, 500, 8, 8, i < nhat ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2); }
         }
       };
       S.veTren = (c2, ts) => {
