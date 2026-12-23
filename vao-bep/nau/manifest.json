@@ -19,10 +19,7 @@
     "filling": "assets/ingredients/filling.png",
     "nem_raw": "assets/ingredients/nem_raw.png",
     "nem_fried": "assets/ingredients/nem_fried.png",
-    "dipping_sauce": "assets/ingredients/dipping_sauce.png"
-  },
-  "chua_co": {
-    "bg_kitchen": "assets/bg_kitchen.png",
+    "dipping_sauce": "assets/ingredients/dipping_sauce.png",
     "board": "assets/board.png",
     "knife": "assets/knife.png",
     "bowl": "assets/bowl.png",
@@ -31,7 +28,17 @@
     "pan_frying": "assets/pan_frying.png",
     "plate_done": "assets/plate_done.png",
     "herbs": "assets/ingredients/herbs.png",
-    "bun": "assets/ingredients/bun.png"
+    "bun": "assets/ingredients/bun.png",
+    "ladle": "assets/ladle.png",
+    "pot": "assets/pot.png",
+    "bowl_pho": "assets/bowl_pho.png",
+    "grill": "assets/grill.png",
+    "steamer": "assets/steamer.png",
+    "tray": "assets/tray.png",
+    "water_bowl": "assets/water_bowl.png"
+  },
+  "chua_co": {
+    "bg_kitchen": "assets/bg_kitchen.png"
   },
   "kich_thuoc": {
     "bg_kitchen": "1920 x 1280 (3:2), PNG hoặc JPG, không cần trong suốt",
