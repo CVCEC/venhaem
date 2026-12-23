@@ -1,14 +1,6 @@
 {
-  "_ghi_chu": "Bộ ảnh của trò Nấu cùng Trâu Con (Nem rán). Ghi đè đúng tên tệp PNG nền trong suốt là game tự dùng ảnh mới; tệp nào chưa có hoặc lỗi thì game tự vẽ hình 2D thay thế. Đường dẫn tính từ thư mục vao-bep/nau/. Kích thước gợi ý (px) ở mục kich_thuoc; ảnh vuông giữ tỉ lệ 1:1, nền trong suốt, vật nằm giữa, chừa lề khoảng 6%.",
+  "_ghi_chu": "Bộ ảnh của trò Nấu cùng Trâu Con (Nem rán). Ghi đè đúng tên tệp PNG nền trong suốt là game tự dùng ảnh mới; tệp nào chưa có hoặc lỗi thì game tự vẽ hình 2D thay thế. Đường dẫn tính từ thư mục vao-bep/nau/. Kích thước gợi ý (px) ở mục kich_thuoc; ảnh vuông giữ tỉ lệ 1:1, nền trong suốt, vật nằm giữa, chừa lề khoảng 6%. Game chỉ nạp ảnh trong mục sprites (ảnh đã có). Khi thêm ảnh mới, chuyển tên đó từ mục chua_co sang sprites.",
   "sprites": {
-    "bg_kitchen": "assets/bg_kitchen.png",
-    "board": "assets/board.png",
-    "knife": "assets/knife.png",
-    "bowl": "assets/bowl.png",
-    "spoon": "assets/spoon.png",
-    "pan_empty": "assets/pan_empty.png",
-    "pan_frying": "assets/pan_frying.png",
-    "plate_done": "assets/plate_done.png",
     "rice_paper": "assets/rice_paper.png",
     "trau": "../img/trau-con.png",
     "carrot_raw": "assets/ingredients/carrot_raw.png",
@@ -27,8 +19,18 @@
     "filling": "assets/ingredients/filling.png",
     "nem_raw": "assets/ingredients/nem_raw.png",
     "nem_fried": "assets/ingredients/nem_fried.png",
+    "dipping_sauce": "assets/ingredients/dipping_sauce.png"
+  },
+  "chua_co": {
+    "bg_kitchen": "assets/bg_kitchen.png",
+    "board": "assets/board.png",
+    "knife": "assets/knife.png",
+    "bowl": "assets/bowl.png",
+    "spoon": "assets/spoon.png",
+    "pan_empty": "assets/pan_empty.png",
+    "pan_frying": "assets/pan_frying.png",
+    "plate_done": "assets/plate_done.png",
     "herbs": "assets/ingredients/herbs.png",
-    "dipping_sauce": "assets/ingredients/dipping_sauce.png",
     "bun": "assets/ingredients/bun.png"
   },
   "kich_thuoc": {
