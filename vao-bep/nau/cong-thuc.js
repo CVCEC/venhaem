@@ -6,6 +6,30 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'com-tam': {
+    an: true,
+    thanhPham: 'com-tam/com_tam_plate',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Ướp', en: 'Marinate', loai: 'tha', dich: 'bowl', khuay: true, nutKhuay: ['Trộn', 'Mix'],
+        ke: [['com-tam/pork_chop_raw', 'sườn', 'pork chop', 1], ['com-tam/lemongrass', 'sả', 'lemongrass', 1], ['com-tam/garlic', 'tỏi', 'garlic', 1], ['com-tam/fish_sauce', 'nước mắm', 'fish sauce', 1], ['com-tam/sugar', 'đường', 'sugar', 1], ['com-tam/cucumber_sliced', 'dưa chuột', 'cucumber', 0]],
+        sai: ['Dưa chuột để ăn kèm, không ướp.', 'Cucumber is a side, not for the marinade.'], xong: ['Sườn đã ướp thơm.', 'The pork chop is marinated.'] },
+      { buoc: 1, vi: 'Nấu cơm', en: 'Cook rice', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60, giay: 5,
+        song: 'com-tam/broken_rice', chin: 'com-tam/broken_rice_cooked', ten: ['gạo tấm', 'broken rice'], nut: ['Cơm chín', 'Done'],
+        cho: ['⏳ Chờ cơm chín…', 'Wait for the rice…'], ok: ['Chạm vào khi cơm chín!', 'Tap when the rice is cooked!'], xong: ['Cơm tấm chín dẻo rồi.', 'The broken rice is cooked.'] },
+      { buoc: 2, vi: 'Nướng', en: 'Grill', loai: 'nau', bep: 'grill', bepCo: [440, 385], so: 1, co: 230, dy: 30, lat: true, xeo: true,
+        song: 'com-tam/pork_chop_raw', chin: 'com-tam/pork_chop_grilled', ten: ['sườn', 'pork chop'],
+        cho: ['⏳ Chờ sườn vàng…', 'Wait until golden…'], xong: ['Sườn nướng vàng thơm.', 'The pork chop is golden.'] },
+      { buoc: 3, vi: 'Rán trứng', en: 'Fry egg', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', so: 1, co: 210, dy: 20, xeo: true,
+        song: 'com-tam/egg', chin: 'com-tam/fried_egg', ten: ['trứng', 'egg'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ trứng chín…', 'Wait for the egg…'], xong: ['Trứng ốp la đẹp quá!', 'A lovely fried egg!'] },
+      { buoc: 4, vi: 'Phi hành', en: 'Scallion oil', loai: 'bien', nen: 'pan_frying', nenCo: [560, 380], lan: 3, nut: ['Phi', 'Fry'], mau: '#7CC24E',
+        ds: [{ tu: 'com-tam/spring_onion', den: 'com-tam/scallion_oil', vi: 'mỡ hành', en: 'scallion oil' }], xong: ['Mỡ hành thơm rồi.', 'The scallion oil is ready.'] },
+      { buoc: 5, vi: 'Bày', en: 'Serve', loai: 'tha', dich: 'plate_done', dichCo: [520, 340], sau: 'com-tam/com_tam_plate', sauCo: 330, sauY: 30,
+        ke: [['com-tam/broken_rice_cooked', 'cơm', 'rice', 1], ['com-tam/pork_chop_grilled', 'sườn nướng', 'grilled pork chop', 1], ['com-tam/fried_egg', 'trứng ốp la', 'fried egg', 1], ['com-tam/cucumber_sliced', 'dưa chuột', 'cucumber', 1], ['com-tam/fish_sauce', 'nước mắm', 'fish sauce', 1], ['com-tam/lemongrass', 'sả', 'lemongrass', 0]],
+        sai: ['Sả đã ướp trong sườn rồi.', 'The lemongrass is already in the marinade.'], xong: ['Mời các bạn ăn cơm tấm!', 'Enjoy your cơm tấm!'] }
+    ]
+  },
   'pho-bo': {
     an: false,
     thanhPham: 'pho-bo/pho_bo_bowl',
