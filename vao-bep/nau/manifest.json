@@ -49,7 +49,22 @@
     "bun-cha/pork_belly": "assets/bun-cha/pork_belly.png",
     "bun-cha/pork_belly_sliced": "assets/bun-cha/pork_belly_sliced.png",
     "bun-cha/pork_mince": "assets/bun-cha/pork_mince.png",
-    "bun-cha/shallot": "assets/bun-cha/shallot.png"
+    "bun-cha/shallot": "assets/bun-cha/shallot.png",
+    "pho-bo/beef_bones": "assets/pho-bo/beef_bones.png",
+    "pho-bo/beef_bones_clean": "assets/pho-bo/beef_bones_clean.png",
+    "pho-bo/beef_raw": "assets/pho-bo/beef_raw.png",
+    "pho-bo/beef_sliced": "assets/pho-bo/beef_sliced.png",
+    "pho-bo/broth_pot": "assets/pho-bo/broth_pot.png",
+    "pho-bo/cinnamon": "assets/pho-bo/cinnamon.png",
+    "pho-bo/fish_sauce": "assets/pho-bo/fish_sauce.png",
+    "pho-bo/ginger": "assets/pho-bo/ginger.png",
+    "pho-bo/ginger_charred": "assets/pho-bo/ginger_charred.png",
+    "pho-bo/pho_bo_bowl": "assets/pho-bo/pho_bo_bowl.png",
+    "pho-bo/pho_noodles": "assets/pho-bo/pho_noodles.png",
+    "pho-bo/shallot": "assets/pho-bo/shallot.png",
+    "pho-bo/shallot_charred": "assets/pho-bo/shallot_charred.png",
+    "pho-bo/spring_onion": "assets/pho-bo/spring_onion.png",
+    "pho-bo/star_anise": "assets/pho-bo/star_anise.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"

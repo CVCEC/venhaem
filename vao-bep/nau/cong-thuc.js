@@ -6,6 +6,30 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'pho-bo': {
+    an: false,
+    thanhPham: 'pho-bo/pho_bo_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Chần', en: 'Blanch', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60,
+        song: 'pho-bo/beef_bones', chin: 'pho-bo/beef_bones_clean', ten: ['xương bò', 'beef bones'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ nước sôi…', 'Wait for the boil…'], xong: ['Xương đã chần và rửa sạch.', 'The bones are blanched and clean.'] },
+      { buoc: 1, vi: 'Nướng', en: 'Char', loai: 'bien', nen: 'grill', nenCo: [440, 385], lan: 3, nut: ['Nướng', 'Char'], mau: '#5A3412',
+        ds: [{ tu: 'pho-bo/ginger', den: 'pho-bo/ginger_charred', vi: 'gừng', en: 'ginger' }, { tu: 'pho-bo/shallot', den: 'pho-bo/shallot_charred', vi: 'hành khô', en: 'shallot' }],
+        xong: ['Gừng và hành đã thơm.', 'The ginger and shallot smell lovely.'] },
+      { buoc: 2, vi: 'Ninh', en: 'Simmer', loai: 'tha', dich: 'pot', dichCo: [470, 350], sau: 'pho-bo/broth_pot', sauCo: 300, sauY: 10,
+        ke: [['pho-bo/beef_bones_clean', 'xương bò', 'beef bones', 1], ['pho-bo/ginger_charred', 'gừng', 'ginger', 1], ['pho-bo/shallot_charred', 'hành khô', 'shallot', 1], ['pho-bo/star_anise', 'hoa hồi', 'star anise', 1], ['pho-bo/cinnamon', 'quế', 'cinnamon', 1], ['lime', 'chanh', 'lime', 0]],
+        sai: ['Nước dùng phở không ninh với chanh.', 'No lime in the broth.'], xong: ['Nồi nước dùng thơm mùi hồi, quế.', 'The broth smells of star anise and cinnamon.'] },
+      { buoc: 3, vi: 'Nêm', en: 'Season', loai: 'tha', dich: 'pho-bo/broth_pot', dichCo: [420, 420], dichY: 400, khuay: true,
+        ke: [['pho-bo/fish_sauce', 'nước mắm', 'fish sauce', 1], ['pho-bo/beef_raw', 'thịt bò', 'beef', 0]],
+        sai: ['Thịt bò để sau, giờ mình nêm nước mắm.', 'The beef comes later; now add fish sauce.'], xong: ['Nước dùng trong và vừa ăn.', 'The broth is clear and well seasoned.'] },
+      { buoc: 4, vi: 'Thái', en: 'Slice', loai: 'bien', cu: 'knife', lan: 5, nut: ['Thái', 'Slice'], mau: '#C9483C',
+        ds: [{ tu: 'pho-bo/beef_raw', den: 'pho-bo/beef_sliced', vi: 'thịt bò', en: 'beef' }], xong: ['Thịt bò thái thật mỏng.', 'The beef is sliced very thin.'] },
+      { buoc: 5, vi: 'Chan', en: 'Serve', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315], sau: 'pho-bo/pho_bo_bowl', sauCo: 320, sauY: 40,
+        ke: [['pho-bo/pho_noodles', 'bánh phở', 'pho noodles', 1], ['pho-bo/beef_sliced', 'thịt bò', 'beef', 1], ['pho-bo/spring_onion', 'hành lá', 'spring onion', 1], ['pho-bo/ginger', 'gừng', 'ginger', 0]],
+        sai: ['Gừng đã ninh trong nước dùng rồi.', 'The ginger is already in the broth.'], xong: ['Mời các bạn ăn phở!', 'Enjoy your phở!'] }
+    ]
+  },
   'bun-cha': {
     an: false,
     thanhPham: 'bun-cha/bun_cha_set',
