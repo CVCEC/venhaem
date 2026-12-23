@@ -444,6 +444,18 @@
           const g = c2.createLinearGradient(bx, 0, bx + bw, 0); g.addColorStop(0, '#F3E3B5'); g.addColorStop(.52, '#F3E3B5'); g.addColorStop(.52, '#E2A33A'); g.addColorStop(.82, '#E2A33A'); g.addColorStop(.82, '#5A3412'); g.addColorStop(1, '#5A3412');
           R(c2, bx, by, bw, 18, 9, g); R(c2, bx + bw * Math.min(1, p) - 4, by - 8, 8, 34, 4, '#003060');
           chu('vàng / golden', bx + bw * .67, by - 12, 14, '#7a4a10', 'center', 700);
+          // gợi ý rõ: chờ vàng → chạm vào chảo (không kéo)
+          const vx = bx + bw * .67, nhip = Math.sin(ts / 160);
+          c2.save(); c2.fillStyle = '#C9483C'; c2.beginPath(); c2.moveTo(vx - 12, by - 44 + nhip * 3); c2.lineTo(vx + 12, by - 44 + nhip * 3); c2.lineTo(vx, by - 28 + nhip * 3); c2.closePath(); c2.fill(); c2.restore();
+          const bong = (vi, en, mau) => { c2.save(); c2.font = '800 38px ' + PHONG; const w = Math.max(c2.measureText(vi).width, 260) + 56; R(c2, 480 - w / 2, 70, w, 108, 26, 'rgba(255,255,255,.97)', mau, 4); c2.beginPath(); c2.moveTo(456, 176); c2.lineTo(470, 206); c2.lineTo(500, 176); c2.closePath(); c2.fillStyle = 'rgba(255,255,255,.97)'; c2.fill(); chu(vi, 480, 122, 38, mau, 'center', 800); chu(en, 480, 160, 26, '#55606a', 'center', 400); c2.restore(); };
+          if (p < .52) bong('⏳ Chờ nem vàng…', 'Wait until golden…', '#7a4a10');
+          else if (p <= .82) {
+            const lat1 = R0.mat === 0;
+            bong(lat1 ? 'Chạm vào chảo để LẬT!' : 'Chạm vào chảo để VỚT RA!', lat1 ? 'Tap the pan to FLIP!' : 'Tap the pan to TAKE OUT!', '#2E7D32');
+            const k = (ts % 700) / 700, nhan = k < .3 ? k / .3 : 1 - (k - .3) / .7;
+            c2.save(); c2.globalAlpha = .9 - nhan * .5; c2.strokeStyle = '#F6B21A'; c2.lineWidth = 6; c2.beginPath(); c2.arc(chao.x - 10, chao.y - 10, 40 + nhan * 50, 0, Math.PI * 2); c2.stroke(); c2.restore();
+            c2.save(); c2.font = '96px sans-serif'; c2.textAlign = 'center'; c2.fillText('👆', chao.x + 10, chao.y + 90 - (1 - nhan) * 26); c2.restore();
+          }
           if (p >= 1) { sai('Cháy rồi! Mình rán lại nhé.', 'It burned! Let’s fry again.'); R0.bd = performance.now(); }
         }
       };
