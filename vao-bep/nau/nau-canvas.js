@@ -91,6 +91,7 @@
     const im = ANH[ten];
     if (im) c.drawImage(im, -w / 2, -h / 2, w, h);
     else if (FB[ten]) { c.translate(-w / 2, -h / 2); c.scale(w / 100, h / 100); FB[ten](c); }
+    else if (ten && ten.indexOf('/') > 0) { E(c, 0, 0, w * .42, h * .36, 'rgba(255,255,255,.75)', '#C9A877', 3); }
     c.restore();
   }
 
@@ -128,6 +129,7 @@
       ]
     }
   };
+  Object.assign(NAU, window.VAOBEP_CONG_THUC || {});
   const TEN_THAI = { mushroom: ['mộc nhĩ', 'mushroom'], carrot: ['cà rốt', 'carrot'], shallot: ['hành khô', 'shallot'] };
 
   function ganCSS() {
@@ -256,14 +258,15 @@
       el.querySelectorAll('.nc-buoc li').forEach((li, k) => li.className = k < i ? 'xong' : k === i ? 'dang' : '');
       const ch = mon.chang[i], cau = d.steps[Math.min(ch.buoc, d.steps.length - 1)];
       cauLoa = cau[0]; tieuDe(cau[0], cau[1] || ''); docCau(cau[0]);
-      ({ ngam: cNgam, thai: cThai, tron: cTron, cuon: cCuon, ran: cRan, an: cAn })[ch.ma]();
+      if (ch.loai) ({ tha: gTha, bien: gBien, nau: gNau })[ch.loai](ch);
+      else ({ ngam: cNgam, thai: cThai, tron: cTron, cuon: cCuon, ran: cRan, an: cAn })[ch.ma]();
     }
     // mỗi từ khoá chỉ đọc một lần trong cả trò; câu của bài đọc ở đầu mỗi chặng
-    const TU_KHOA = ['thịt lợn xay', 'miến', 'mộc nhĩ', 'cà rốt', 'hành khô', 'trứng', 'bánh đa nem', 'chanh', 'bún', 'rau sống', 'nước chấm'];
+    const TU_KHOA = ['thịt lợn xay', 'miến', 'mộc nhĩ', 'cà rốt', 'hành khô', 'trứng', 'bánh đa nem', 'chanh', 'bún', 'rau sống', 'nước chấm'].concat((d.words || []).map(w => w[0]));
     const daNoi = new Set();
     const noi1 = t => { if (!t || daNoi.has(t)) return; daNoi.add(t); API.noi(t); };
     const docCau = cau => { const thuong = cau.toLowerCase(); TU_KHOA.forEach(t => { if (thuong.includes(t)) daNoi.add(t); }); API.noi(cau); };
-    const tiep = (ms) => { const id = setTimeout(() => sang(chang + 1), ms || 1300); huyDs.push(() => clearTimeout(id)); };
+    const tiep = (ms) => { const id = setTimeout(() => chang + 1 >= mon.chang.length ? ketThuc() : sang(chang + 1), ms || 1300); huyDs.push(() => clearTimeout(id)); };
     const huyDs = [];
 
     /* 1. Ngâm miến và mộc nhĩ cho mềm: thả đúng hai thứ vào bát nước */
@@ -501,6 +504,124 @@
         S.keoDuoc = false; const id = setTimeout(ketThuc, 900); huyDs.push(() => clearTimeout(id));
       };
     }
+    /* ---------- chặng dùng chung cho các món (dữ liệu ở nau/cong-thuc.js) ---------- */
+    const hang = (n, y, to) => { const gap = Math.min(150, 880 / Math.max(1, n)); return i => ({ x: 480 + (i - (n - 1) / 2) * gap, y: y, w: Math.min(to || 104, gap - 18), h: Math.min(to || 104, gap - 18) }); };
+    // thả đúng nguyên liệu vào đồ đựng (sai thì về chỗ), có thể khuấy, xong thì hiện thành phẩm của chặng
+    function gTha(ch) {
+      const co = ch.dichCo || [400, 270], dich = { x: 480, y: ch.dichY || 420, w: co[0], h: co[1] }; S.dich = dich; S.keoDuoc = true;
+      const ke = API.tron(ch.ke.slice()), vt = hang(ke.length, 132);
+      ke.forEach((k, i) => { const q = vt(i); S.vat.push(vat(k[0], q.x, q.y, q.w, q.h, { vi: k[1], en: k[2], dung: k[3] !== 0 })); });
+      const can = S.vat.filter(x => x.dung).length, vao = []; let goc = 0, tong = 0, cu = null, khuay = false, xong = false;
+      S.ve = (c2) => {
+        ve(c2, ch.dich || 'bowl', dich.x, dich.y, dich.w, dich.h);
+        (ch.trong || []).forEach((id, i) => ve(c2, id, dich.x + (i - ((ch.trong.length - 1) / 2)) * 90, dich.y - 40, 150, 150));
+        if (xong && ch.sau) { const t = ch.sauCo || 240; ve(c2, ch.sau, dich.x, dich.y - (ch.sauY == null ? 30 : ch.sauY), t, t); return; }
+        vao.forEach((id, i) => { const a = goc + i * Math.PI * 2 / Math.max(1, vao.length), r = vao.length > 1 ? Math.min(90, co[0] * .2) : 0; ve(c2, id, dich.x + Math.cos(a) * r, dich.y - 40 + Math.sin(a) * r * .3, 100, 100); });
+      };
+      S.veTren = (c2) => { if (khuay && !xong) ve(c2, 'spoon', dich.x + Math.cos(goc) * 110, dich.y - 90 + Math.sin(goc) * 30, 40, 160, { xoay: Math.cos(goc) * .3 }); };
+      const hoanTat = () => { xong = true; AM.dung(); vun(dich.x, dich.y - 40, ch.mau || '#F6C34A', 14); fb(true, (ch.xong || [])[0], (ch.xong || [])[1]); nut([]); tiep(1500); };
+      S.tha = (v, p) => {
+        if (!trong(p, dich)) return traVe(v);
+        if (!v.dung) { traVe(v); const m = ch.sai || ['Món này không cần ' + v.vi + '.', 'This dish doesn’t need ' + v.en + '.']; return sai(m[0], m[1]); }
+        v.an = true; vao.push(v.id); AM.dung(); noi1(v.vi); vun(dich.x, dich.y - 60, ch.mau || '#F6C34A', 8);
+        if (vao.length < can) return fb(true, vao.length + ' / ' + can, vao.length + ' / ' + can);
+        S.keoDuoc = false;
+        if (!ch.khuay) return hoanTat();
+        khuay = true; fb(true, 'Giờ khuấy đều nhé: vẽ vòng tròn trên bát.', 'Now stir: draw circles on the bowl.');
+        nut([[ch.nutKhuay ? ch.nutKhuay[0] : 'Khuấy', ch.nutKhuay ? ch.nutKhuay[1] : 'Stir', () => buoc(Math.PI / 2), true]]);
+      };
+      const buoc = (dg) => {
+        if (!khuay || xong) return; goc += dg; tong += Math.abs(dg);
+        if (Math.floor(tong / Math.PI) !== Math.floor((tong - Math.abs(dg)) / Math.PI)) AM.bop();
+        if (tong >= Math.PI * 4) hoanTat();
+      };
+      S.di = (p, bam) => { if (!khuay || !bam) { cu = null; return; } const a = Math.atan2(p.y - (dich.y - 40), p.x - dich.x); if (cu !== null) { let dg = a - cu; if (dg > Math.PI) dg -= 2 * Math.PI; if (dg < -Math.PI) dg += 2 * Math.PI; buoc(dg); } cu = a; };
+      S.len = () => { cu = null; };
+      if (!it()) { const v = S.vat.find(v => v.dung); let t0 = performance.now(); const sau = S.veTren; S.veTren = (c2, ts) => { sau(c2, ts); const k = (ts - t0) / 2000; if (k > 1 || !v || v.an) return; const e = k < .5 ? k * 2 : 1; c2.save(); c2.globalAlpha = .55 * (1 - Math.max(0, k - .8) * 5); c2.font = '44px sans-serif'; c2.textAlign = 'center'; c2.fillText('👆', v.x + (dich.x - v.x) * e + 20, v.y + (dich.y - 60 - v.y) * e + 50); c2.restore(); }; }
+    }
+    // chạm nhiều lần để biến đổi (thái, nặn, xé, bóc, cuốn…): tranh "tu" mờ dần thành "den"
+    function gBien(ch) {
+      const ds = ch.ds, L = ch.lan || 4, cu = ch.cu, xong = []; let k = 0, lan = 0, tg = -9;
+      const nen = { x: 470, y: 380 }, co = ch.nenCo || [620, 330];
+      const bam = () => {
+        if (k >= ds.length || S.t - tg < 180) return;
+        tg = S.t; lan++; if (cu === 'knife') AM.dao(); else AM.bop();
+        vun(nen.x, nen.y - 20, ds[k].mau || ch.mau || '#F6C34A', 8);
+        if (lan === 1) noi1(ds[k].vi);
+        if (lan >= L) {
+          AM.dung(); xong.push(ds[k].den); k++; lan = 0;
+          if (k >= ds.length) { fb(true, (ch.xong || [])[0], (ch.xong || [])[1]); nut([]); tiep(1300); }
+          else fb(true, k + ' / ' + ds.length, k + ' / ' + ds.length);
+        }
+      };
+      S.ve = (c2) => {
+        ve(c2, ch.nen || 'board', nen.x, nen.y, co[0], co[1]);
+        const n = xong.length; xong.forEach((id, i) => ve(c2, id, 480 + (i - (n - 1) / 2) * 130 + (k < ds.length ? 0 : 0), k < ds.length ? 530 : 380, k < ds.length ? 110 : 220, k < ds.length ? 110 : 220));
+        if (k >= ds.length) return;
+        const m = ds[k], nay = S.t - tg, e = Math.min(1, (lan - (nay < 260 ? 1 - nay / 260 : 0)) / L), sy = nay < 160 ? 1 - Math.sin(nay / 160 * Math.PI) * .06 : 1;
+        ve(c2, m.tu, 440, 360, 270, 270, { mo: 1 - e * .9, sy });
+        ve(c2, m.den, 440, 360, 260, 260, { mo: Math.min(1, e * 1.1), sy });
+        c2.save(); c2.font = '800 26px ' + PHONG; const w = c2.measureText(m.vi).width + 40; R(c2, 240 - w / 2, 120, w, 58, 16, 'rgba(255,255,255,.95)'); chu(m.vi, 240, 148, 26, '#003060', 'center', 800); chu(m.en, 240, 170, 16, '#55606a', 'center', 400); c2.restore();
+        for (let i = 0; i < L; i++) E(c2, 440 - (L - 1) * 13 + i * 26, 520, 8, 8, i < lan ? '#5BA34A' : 'rgba(255,255,255,.8)', '#5BA34A', 2);
+      };
+      S.veTren = (c2, ts) => {
+        if (k >= ds.length) return;
+        const dt = ts - tg, xuong = dt < 180 ? Math.sin(dt / 180 * Math.PI) * 70 : Math.sin(ts / 400) * 4;
+        if (cu) ve(c2, cu, 610, 250 + xuong, cu === 'knife' ? 90 : 50, cu === 'knife' ? 225 : 190, { xoay: -.12 });
+        if (lan === 0 && k === 0 && !it()) { c2.font = '56px sans-serif'; c2.textAlign = 'center'; c2.fillText('👆', 470, 330 + Math.sin(ts / 250) * 12); }
+      };
+      S.xuong = () => bam();
+      nut([[ch.nut[0], ch.nut[1], bam, true]]);
+    }
+    // nấu trên bếp: thả vào nồi/chảo/vỉ, chờ thanh canh giờ tới vùng vàng rồi chạm (lật nếu cần)
+    function gNau(ch) {
+      const co = ch.bepCo || [560, 380], bep = { x: 430, y: 380, w: co[0], h: co[1] }; S.dich = bep; S.keoDuoc = true;
+      const so = ch.so || 1, ten = ch.ten || ['', ''];
+      for (let i = 0; i < so; i++) S.vat.push(vat(ch.song, 840, so > 1 ? 230 + i * 110 : 330, 150, 150, i ? { nhan: false } : { vi: ten[0], en: ten[1] }));
+      const vao = []; const R0 = { dang: false, bd: 0, mat: 0, lat: -9 };
+      const lan = ch.lat ? 2 : 1, nhanh = it() ? 9000 : (ch.giay || 6) * 1000;
+      const tienDo = () => R0.dang ? Math.min(1.05, (performance.now() - R0.bd) / nhanh) : 0;
+      const choVi = ch.cho || ['⏳ Chờ chín…', 'Wait until cooked…'], ok1 = ch.ok || ['Chạm vào để VỚT RA!', 'Tap to TAKE OUT!'], okLat = ['Chạm vào để LẬT!', 'Tap to FLIP!'];
+      S.ve = (c2, ts) => {
+        ve(c2, vao.length && ch.bepDang ? ch.bepDang : ch.bep, bep.x, bep.y, bep.w, bep.h);
+        const p = tienDo(), chin = R0.xong ? 1 : R0.dang ? Math.min(1, p / .66) : 0, chay = R0.dang ? Math.max(0, (p - .82) / .2) : 0;
+        vao.forEach((_, i) => {
+          const dl = ts - R0.lat, lat = dl < 420 ? Math.cos(dl / 420 * Math.PI * 2) : 1, nhay = dl < 420 ? -Math.sin(dl / 420 * Math.PI) * 46 : 0;
+          const t = ch.co || 200, nx = bep.x - 10 + (so > 1 ? (i - (so - 1) / 2) * (t * .55) : 0) + (R0.dang ? Math.sin(ts / 70 + i * 2) * 1.5 : 0), ny = bep.y - (ch.dy == null ? 40 : ch.dy) + nhay;
+          if (chin < 1) ve(c2, ch.song, nx, ny, t, t, { sy: lat });
+          if (chin > 0) ve(c2, ch.chin, nx, ny, t, t, { sy: lat, mo: chin, loc: chay > 0 ? 'brightness(' + (1 - Math.min(1, chay) * .5) + ')' : '' });
+        });
+        if (vao.length && !R0.xong) for (let i = 0; i < 9; i++) { const k = ((ts / 900) + i / 9) % 1; c2.beginPath(); c2.arc(bep.x - 200 + i * 45, bep.y - 30 - k * 170, 5 + i % 3, 0, Math.PI * 2); c2.strokeStyle = 'rgba(255,255,255,' + (0.8 - k * .8) + ')'; c2.lineWidth = 2; c2.stroke(); }
+        if (!R0.dang) return;
+        const bx = 230, bw = 500, by = 600;
+        const g = c2.createLinearGradient(bx, 0, bx + bw, 0); g.addColorStop(0, '#F3E3B5'); g.addColorStop(.52, '#F3E3B5'); g.addColorStop(.52, '#E2A33A'); g.addColorStop(.82, '#E2A33A'); g.addColorStop(.82, '#5A3412'); g.addColorStop(1, '#5A3412');
+        R(c2, bx, by, bw, 18, 9, g); R(c2, bx + bw * Math.min(1, p) - 4, by - 8, 8, 34, 4, '#003060');
+        chu('vừa / ready', bx + bw * .67, by - 12, 14, '#7a4a10', 'center', 700);
+        const bong = (vi, en, mau) => { c2.save(); c2.font = '800 38px ' + PHONG; const w = Math.max(c2.measureText(vi).width, 260) + 56; R(c2, 480 - w / 2, 70, w, 108, 26, 'rgba(255,255,255,.97)', mau, 4); chu(vi, 480, 122, 38, mau, 'center', 800); chu(en, 480, 160, 26, '#55606a', 'center', 400); c2.restore(); };
+        if (p < .52) bong(choVi[0], choVi[1], '#7a4a10');
+        else if (p <= .82) {
+          const m = (lan === 2 && R0.mat === 0) ? okLat : ok1; bong(m[0], m[1], '#2E7D32');
+          const k = (ts % 700) / 700, nh = k < .3 ? k / .3 : 1 - (k - .3) / .7;
+          c2.save(); c2.globalAlpha = .9 - nh * .5; c2.strokeStyle = '#F6B21A'; c2.lineWidth = 6; c2.beginPath(); c2.arc(bep.x, bep.y - 20, 40 + nh * 50, 0, Math.PI * 2); c2.stroke(); c2.restore();
+          c2.save(); c2.font = '96px sans-serif'; c2.textAlign = 'center'; c2.fillText('👆', bep.x + 20, bep.y + 80 - (1 - nh) * 26); c2.restore();
+        }
+        if (p >= 1) { sai('Quá lửa rồi! Mình làm lại nhé.', 'Overcooked! Let’s try again.'); R0.bd = performance.now(); }
+      };
+      const bam = () => {
+        if (!R0.dang) return; const p = tienDo();
+        if (p < .52) return sai('Chưa được, chờ thêm chút.', 'Not ready yet, wait a little.');
+        if (p > .82) { R0.bd = performance.now(); return sai('Quá lửa rồi! Mình làm lại nhé.', 'Overcooked! Let’s try again.'); }
+        R0.mat++; R0.lat = S.t; AM.dung(); vun(bep.x, bep.y - 40, '#F6C34A', 12);
+        if (R0.mat < lan) { R0.bd = performance.now(); fb(true, 'Giờ làm mặt kia.', 'Now the other side.'); nut([['Vớt ra', 'Take out', bam, true]]); }
+        else { R0.dang = false; R0.xong = true; AM.tatXeo(); fb(true, (ch.xong || [])[0], (ch.xong || [])[1]); nut([]); tiep(1300); }
+      };
+      S.tha = (v, p) => {
+        if (!trong(p, bep)) return traVe(v);
+        v.an = true; vao.push(1); AM.bop(); if (ch.xeo) AM.batXeo(); if (vao.length === 1) noi1(ten[0]);
+        if (vao.length === so) { S.keoDuoc = false; R0.dang = true; R0.bd = performance.now(); fb(true, 'Chạm vào khi thanh tới vùng vàng.', 'Tap when the bar reaches the yellow zone.'); nut([[lan === 2 ? 'Lật' : (ch.nut || ['Vớt ra', 'Take out'])[0], lan === 2 ? 'Flip' : (ch.nut || ['Vớt ra', 'Take out'])[1], bam, true]]); }
+      };
+      S.xuong = () => bam();
+    }
     function ketThuc() {
       xoaFb(); S.vat = []; S.tha = null; S.dich = null; xoaCuChi(); chang = mon.chang.length;
       el.querySelectorAll('.nc-buoc li').forEach(li => li.className = 'xong');
@@ -514,9 +635,12 @@
       for (let i = 0; i < (it() ? 0 : 140); i++) S.phao.push({ x: Math.random() * W, y: -Math.random() * 300, vx: (Math.random() - .5) * 2, vy: 1 + Math.random() * 3, q: Math.random() * 6, vq: (Math.random() - .5) * .3, mau: mau[i % mau.length] });
       S.ve = (c2, ts) => {
         ve(c2, 'trau', 150, 360, 220, 260);
+        if (mon.thanhPham) ve(c2, mon.thanhPham, 580, 390, 420, 420);
+        else {
         ve(c2, 'plate_done', 560, 390, 520, 340);
         ve(c2, 'herbs', 700, 315, 160, 160); ve(c2, 'bun', 660, 430, 130, 130); ve(c2, 'dipping_sauce', 770, 480, 120, 120);
         [0, 1, 2].forEach(i => ve(c2, 'nem_fried', 500 + (i - 1) * 20, 360 + i * 46, 260, 260, { xoay: -.1 + i * .05 }));
+        }
         for (let i = 0; i < 3; i++) { const on = i < sao; c2.save(); c2.translate(410 + i * 80, 120 + (i === 1 ? -14 : 0)); c2.scale(1 + Math.sin(ts / 300 + i) * .04, 1 + Math.sin(ts / 300 + i) * .04); chu('★', 0, 26, 86, on ? '#F6B21A' : 'rgba(0,0,0,.12)'); c2.restore(); }
       };
       const yNghia = String(d.meaningVi || d.meaning || '').split(/(?<=\.)\s/)[0], yEn = String(d.meaning || '').split(/(?<=\.)\s/)[0];
@@ -533,7 +657,8 @@
         R(c2, 360, 150, 520, 300, 30, 'rgba(255,255,255,.93)');
         chu('Nấu ăn cùng Trâu Con', 620, 220, 40, '#C9483C', 'center', 800);
         chu('Cook with Trâu Con', 620, 256, 22, '#55606a', 'center', 400);
-        mon.ke.slice(0, 5).forEach((k, i) => ve(c2, k.id, 450 + i * 85, 340 + Math.sin(ts / 400 + i) * 5, 80, 80));
+        if (mon.thanhPham) ve(c2, mon.thanhPham, 620, 330, 150, 150);
+        else mon.ke.slice(0, 5).forEach((k, i) => ve(c2, k.id, 450 + i * 85, 340 + Math.sin(ts / 400 + i) * 5, 80, 80));
         chu(d.vi, 620, 430, 26, '#003060', 'center', 800);
       };
       nut([['Vào bếp', 'Start cooking', () => { AM.lay(); API.noi('Cách làm ' + d.vi + '.'); sang(0); }, true]]);
@@ -542,11 +667,12 @@
     el.__ncHuy = () => { cancelAnimationFrame(raf); AM.tatXeo(); huyDs.forEach(f => { try { f(); } catch (e) {} }); };
     // tab khác thay nội dung thì dừng vòng vẽ và tiếng xèo
     const mo = new MutationObserver(() => { if (!cv.isConnected) { el.__ncHuy(); mo.disconnect(); } }); mo.observe(el, { childList: true });
+    el.__ncS = S; // để kiểm thử tự động đọc vị trí vật
     moDau();
     raf = requestAnimationFrame(khung);
     napAnh();
     void song;
   }
 
-  window.VAOBEP_NAU = { co: id => !!NAU[id], chay: chay, napAnh: napAnh, manifest: MAC_DINH };
+  window.VAOBEP_NAU = { co: id => !!NAU[id] && NAU[id].an !== true, chay: chay, napAnh: napAnh, manifest: MAC_DINH };
 })();
