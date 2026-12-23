@@ -1,7 +1,7 @@
 # Nấu cùng Trâu Con – game nấu ăn 2D (Nem rán)
 
 Game Canvas trong Vào Bếp Nhà Em (tab 4 của món Nem rán). 6 chặng, theo ảnh mẫu CVCEC 22-12-2026:
-**Nguyên liệu → Thái & cắt nhỏ → Trộn nhân → Cuốn nem → Rán nem → Thành phẩm**.
+**Ngâm → Thái → Trộn → Cuốn → Rán → Ăn**, mỗi chặng dùng đúng câu của bài (Cách làm) làm tiêu đề và lời đọc; mỗi từ khoá chỉ đọc một lần.
 
 | Tệp | Việc |
 |---|---|
@@ -38,7 +38,7 @@ Mỗi tệp dưới 25 MB (nên dưới 300 KB, nén bằng TinyPNG hoặc xuấ
 | pork, noodles, egg, lime | Thịt lợn xay trong bát nhỏ, bó miến, quả trứng, quả chanh | 800 × 800 |
 | filling | Bát nhân nem đã trộn | 800 × 800 |
 | nem_raw / nem_fried | Một cái nem sống nằm ngang / nem rán vàng nằm ngang | 800 × 800 |
-| herbs, dipping_sauce | Rổ rau sống / bát nước chấm có ớt tỏi | 800 × 800 |
+| herbs, dipping_sauce, bun | Rổ rau sống / bát nước chấm có ớt tỏi / một nắm bún trắng | 800 × 800 |
 
 ## 2. Prompt mẫu cho Gemini (bộ ảnh đồng nhất)
 
