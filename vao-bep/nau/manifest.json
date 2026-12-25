@@ -93,7 +93,21 @@
     "goi-cuon/shrimp_cooked": "assets/goi-cuon/shrimp_cooked.png",
     "goi-cuon/shrimp_halved": "assets/goi-cuon/shrimp_halved.png",
     "goi-cuon/shrimp_raw": "assets/goi-cuon/shrimp_raw.png",
-    "goi-cuon/water_bowl": "assets/goi-cuon/water_bowl.png"
+    "goi-cuon/water_bowl": "assets/goi-cuon/water_bowl.png",
+    "banh-mi/baguette": "assets/banh-mi/baguette.png",
+    "banh-mi/baguette_open": "assets/banh-mi/baguette_open.png",
+    "banh-mi/banh_mi_full": "assets/banh-mi/banh_mi_full.png",
+    "banh-mi/carrot": "assets/banh-mi/carrot.png",
+    "banh-mi/cha_lua": "assets/banh-mi/cha_lua.png",
+    "banh-mi/chili": "assets/banh-mi/chili.png",
+    "banh-mi/coriander": "assets/banh-mi/coriander.png",
+    "banh-mi/cucumber": "assets/banh-mi/cucumber.png",
+    "banh-mi/cucumber_sliced": "assets/banh-mi/cucumber_sliced.png",
+    "banh-mi/daikon": "assets/banh-mi/daikon.png",
+    "banh-mi/pate": "assets/banh-mi/pate.png",
+    "banh-mi/pickles": "assets/banh-mi/pickles.png",
+    "banh-mi/soy_sauce": "assets/banh-mi/soy_sauce.png",
+    "banh-mi/vinegar": "assets/banh-mi/vinegar.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
