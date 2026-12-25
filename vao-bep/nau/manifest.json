@@ -79,7 +79,21 @@
     "com-tam/pork_chop_raw": "assets/com-tam/pork_chop_raw.png",
     "com-tam/scallion_oil": "assets/com-tam/scallion_oil.png",
     "com-tam/spring_onion": "assets/com-tam/spring_onion.png",
-    "com-tam/sugar": "assets/com-tam/sugar.png"
+    "com-tam/sugar": "assets/com-tam/sugar.png",
+    "goi-cuon/bun": "assets/goi-cuon/bun.png",
+    "goi-cuon/goi_cuon_plate": "assets/goi-cuon/goi_cuon_plate.png",
+    "goi-cuon/goi_cuon_roll": "assets/goi-cuon/goi_cuon_roll.png",
+    "goi-cuon/herbs": "assets/goi-cuon/herbs.png",
+    "goi-cuon/hoisin": "assets/goi-cuon/hoisin.png",
+    "goi-cuon/lettuce": "assets/goi-cuon/lettuce.png",
+    "goi-cuon/peanuts": "assets/goi-cuon/peanuts.png",
+    "goi-cuon/pork_belly": "assets/goi-cuon/pork_belly.png",
+    "goi-cuon/pork_belly_sliced": "assets/goi-cuon/pork_belly_sliced.png",
+    "goi-cuon/rice_paper": "assets/goi-cuon/rice_paper.png",
+    "goi-cuon/shrimp_cooked": "assets/goi-cuon/shrimp_cooked.png",
+    "goi-cuon/shrimp_halved": "assets/goi-cuon/shrimp_halved.png",
+    "goi-cuon/shrimp_raw": "assets/goi-cuon/shrimp_raw.png",
+    "goi-cuon/water_bowl": "assets/goi-cuon/water_bowl.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
