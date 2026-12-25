@@ -6,6 +6,31 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'banh-mi': {
+    an: true,
+    thanhPham: 'banh-mi/banh_mi_full',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Đồ chua', en: 'Pickles', loai: 'tha', dich: 'bowl', sau: 'banh-mi/pickles', sauCo: 220,
+        ke: [['banh-mi/carrot', 'cà rốt', 'carrot', 1], ['banh-mi/daikon', 'củ cải', 'daikon', 1], ['banh-mi/vinegar', 'giấm', 'vinegar', 1], ['banh-mi/chili', 'ớt', 'chili', 0]],
+        sai: ['Ớt để sau, giờ mình làm đồ chua.', 'The chili comes later; now make the pickles.'], xong: ['Đồ chua giòn, chua ngọt.', 'The pickles are crunchy and tangy.'] },
+      { buoc: 1, vi: 'Nướng', en: 'Toast', loai: 'nau', bep: 'grill', bepCo: [440, 385], so: 1, co: 300, dy: 30,
+        song: 'banh-mi/baguette', chin: 'banh-mi/baguette', ten: ['bánh mì', 'baguette'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ bánh giòn…', 'Wait until crispy…'], ok: ['Giòn rồi, LẤY RA!', 'Crispy! TAKE OUT!'], xong: ['Bánh mì giòn rụm.', 'The baguette is crispy.'] },
+      { buoc: 2, vi: 'Xẻ bánh', en: 'Split', loai: 'bien', cu: 'knife', lan: 3, nut: ['Xẻ', 'Split'], mau: '#E2B07A',
+        ds: [{ tu: 'banh-mi/baguette', den: 'banh-mi/baguette_open', vi: 'bánh mì', en: 'baguette' }, { tu: 'banh-mi/pate', den: 'banh-mi/baguette_open', vi: 'pa tê', en: 'pâté' }],
+        xong: ['Bánh đã xẻ và phết pa tê.', 'Split and spread with pâté.'] },
+      { buoc: 3, vi: 'Kẹp', en: 'Fill', loai: 'tha', dich: 'banh-mi/baguette_open', dichCo: [480, 330], dichY: 410,
+        ke: [['banh-mi/cha_lua', 'chả lụa', 'pork roll', 1], ['banh-mi/cucumber_sliced', 'dưa chuột', 'cucumber', 1], ['banh-mi/vinegar', 'giấm', 'vinegar', 0]],
+        sai: ['Giấm đã ngâm trong đồ chua rồi.', 'The vinegar is already in the pickles.'], xong: ['Đã kẹp chả lụa và dưa chuột.', 'Pork roll and cucumber are in.'] },
+      { buoc: 4, vi: 'Thêm', en: 'Top', loai: 'tha', dich: 'banh-mi/baguette_open', dichCo: [480, 330], dichY: 410,
+        ke: [['banh-mi/pickles', 'đồ chua', 'pickles', 1], ['banh-mi/coriander', 'rau mùi', 'coriander', 1], ['banh-mi/chili', 'ớt', 'chili', 1], ['banh-mi/daikon', 'củ cải', 'daikon', 0]],
+        sai: ['Củ cải phải làm đồ chua trước.', 'The daikon goes into the pickles first.'], xong: ['Bánh mì đầy đủ rồi.', 'The bánh mì is full.'] },
+      { buoc: 5, vi: 'Ăn ngay', en: 'Eat', loai: 'tha', dich: 'banh-mi/baguette_open', dichCo: [480, 330], dichY: 410, sau: 'banh-mi/banh_mi_full', sauCo: 380, sauY: 10,
+        ke: [['banh-mi/soy_sauce', 'xì dầu', 'soy sauce', 1], ['banh-mi/vinegar', 'giấm', 'vinegar', 0]],
+        sai: ['Mình rưới xì dầu nhé.', 'Let’s drizzle soy sauce.'], xong: ['Mời các bạn ăn bánh mì!', 'Enjoy your bánh mì!'] }
+    ]
+  },
   'goi-cuon': {
     an: false,
     thanhPham: 'goi-cuon/goi_cuon_plate',
