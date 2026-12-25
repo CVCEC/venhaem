@@ -6,6 +6,30 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'goi-cuon': {
+    an: true,
+    thanhPham: 'goi-cuon/goi_cuon_plate',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Luộc', en: 'Boil', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60, giay: 5,
+        song: 'goi-cuon/shrimp_raw', chin: 'goi-cuon/shrimp_cooked', ten: ['tôm', 'shrimp'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ tôm đỏ…', 'Wait until pink…'], ok: ['Tôm chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Tôm và thịt đã chín.', 'The shrimp and pork are cooked.'] },
+      { buoc: 1, vi: 'Thái', en: 'Slice', loai: 'bien', cu: 'knife', lan: 4, nut: ['Thái', 'Slice'], mau: '#F4A28C',
+        ds: [{ tu: 'goi-cuon/shrimp_cooked', den: 'goi-cuon/shrimp_halved', vi: 'tôm', en: 'shrimp' }, { tu: 'goi-cuon/pork_belly', den: 'goi-cuon/pork_belly_sliced', vi: 'thịt ba chỉ', en: 'pork belly' }],
+        xong: ['Tôm đã bổ đôi, thịt thái mỏng.', 'Shrimp halved, pork sliced thin.'] },
+      { buoc: 2, vi: 'Nhúng', en: 'Dip', loai: 'tha', dich: 'water_bowl', dichCo: [480, 320],
+        ke: [['goi-cuon/rice_paper', 'bánh tráng', 'rice paper', 1], ['goi-cuon/peanuts', 'lạc rang', 'roasted peanuts', 0]],
+        sai: ['Chỉ nhúng bánh tráng thôi.', 'Only dip the rice paper.'], xong: ['Bánh tráng mềm rồi.', 'The rice paper is soft.'] },
+      { buoc: 3, vi: 'Xếp', en: 'Fill', loai: 'tha', dich: 'goi-cuon/rice_paper', dichCo: [420, 420], dichY: 400,
+        ke: [['goi-cuon/lettuce', 'xà lách', 'lettuce', 1], ['goi-cuon/herbs', 'rau thơm', 'herbs', 1], ['goi-cuon/bun', 'bún', 'rice noodles', 1], ['goi-cuon/pork_belly_sliced', 'thịt ba chỉ', 'pork belly', 1], ['goi-cuon/shrimp_halved', 'tôm', 'shrimp', 1], ['goi-cuon/hoisin', 'tương đen', 'hoisin sauce', 0]],
+        sai: ['Tương đen để chấm, không cuốn vào.', 'The sauce is for dipping.'], xong: ['Nhân đã xếp đủ.', 'The filling is ready.'] },
+      { buoc: 4, vi: 'Cuốn', en: 'Roll', loai: 'bien', lan: 4, nut: ['Cuốn', 'Roll'], mau: '#BFE3A8',
+        ds: [{ tu: 'goi-cuon/rice_paper', den: 'goi-cuon/goi_cuon_roll', vi: 'gỏi cuốn', en: 'fresh spring roll' }], xong: ['Cuốn chặt tay rồi!', 'Rolled up tightly!'] },
+      { buoc: 5, vi: 'Chấm', en: 'Dip', loai: 'tha', dich: 'plate_done', dichCo: [520, 340], sau: 'goi-cuon/goi_cuon_plate', sauCo: 330, sauY: 30,
+        ke: [['goi-cuon/hoisin', 'tương đen', 'hoisin sauce', 1], ['goi-cuon/peanuts', 'lạc rang', 'roasted peanuts', 1], ['goi-cuon/shrimp_raw', 'tôm sống', 'raw shrimp', 0]],
+        sai: ['Tôm sống thì chưa ăn được.', 'Raw shrimp isn’t ready to eat.'], xong: ['Mời các bạn ăn gỏi cuốn!', 'Enjoy your fresh spring rolls!'] }
+    ]
+  },
   'com-tam': {
     an: false,
     thanhPham: 'com-tam/com_tam_plate',
