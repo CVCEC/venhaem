@@ -64,7 +64,22 @@
     "pho-bo/shallot": "assets/pho-bo/shallot.png",
     "pho-bo/shallot_charred": "assets/pho-bo/shallot_charred.png",
     "pho-bo/spring_onion": "assets/pho-bo/spring_onion.png",
-    "pho-bo/star_anise": "assets/pho-bo/star_anise.png"
+    "pho-bo/star_anise": "assets/pho-bo/star_anise.png",
+    "com-tam/broken_rice": "assets/com-tam/broken_rice.png",
+    "com-tam/broken_rice_cooked": "assets/com-tam/broken_rice_cooked.png",
+    "com-tam/com_tam_plate": "assets/com-tam/com_tam_plate.png",
+    "com-tam/cucumber_sliced": "assets/com-tam/cucumber_sliced.png",
+    "com-tam/egg": "assets/com-tam/egg.png",
+    "com-tam/fish_sauce": "assets/com-tam/fish_sauce.png",
+    "com-tam/fried_egg": "assets/com-tam/fried_egg.png",
+    "com-tam/garlic": "assets/com-tam/garlic.png",
+    "com-tam/lemongrass": "assets/com-tam/lemongrass.png",
+    "com-tam/pickles": "assets/com-tam/pickles.png",
+    "com-tam/pork_chop_grilled": "assets/com-tam/pork_chop_grilled.png",
+    "com-tam/pork_chop_raw": "assets/com-tam/pork_chop_raw.png",
+    "com-tam/scallion_oil": "assets/com-tam/scallion_oil.png",
+    "com-tam/spring_onion": "assets/com-tam/spring_onion.png",
+    "com-tam/sugar": "assets/com-tam/sugar.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
