@@ -6,6 +6,31 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'bun-bo-hue': {
+    an: false,
+    thanhPham: 'bun-bo-hue/bun_bo_hue_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Ninh', en: 'Simmer', loai: 'tha', dich: 'pot', dichCo: [470, 350],
+        ke: [['bun-bo-hue/beef_bones', 'xương bò', 'beef bones', 1], ['bun-bo-hue/lemongrass_crushed', 'sả', 'lemongrass', 1], ['bun-bo-hue/lime', 'chanh', 'lime', 0]],
+        sai: ['Chanh để ăn kèm, không ninh.', 'The lime is served on the side.'], xong: ['Nồi xương thơm mùi sả.', 'The broth smells of lemongrass.'] },
+      { buoc: 1, vi: 'Luộc', en: 'Boil', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 220, dy: 60,
+        song: 'bun-bo-hue/beef_shank', chin: 'bun-bo-hue/beef_shank_sliced', ten: ['bắp bò', 'beef shank'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ bắp bò chín…', 'Wait until cooked…'], ok: ['Chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Bắp bò chín, thái mỏng rồi.', 'The beef shank is cooked and sliced.'] },
+      { buoc: 2, vi: 'Mắm ruốc', en: 'Shrimp paste', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true, sau: 'bun-bo-hue/broth_red', sauCo: 300, sauY: 10,
+        ke: [['bun-bo-hue/shrimp_paste', 'mắm ruốc', 'shrimp paste', 1], ['bun-bo-hue/herbs', 'rau thơm', 'herbs', 0]],
+        sai: ['Rau thơm để ăn kèm.', 'The herbs are served on the side.'], xong: ['Nước dùng đậm đà rồi.', 'The broth is rich now.'] },
+      { buoc: 3, vi: 'Sa tế', en: 'Chili oil', loai: 'tha', dich: 'pan_frying', dichCo: [560, 380], dichY: 400, sau: 'bun-bo-hue/satay', sauCo: 200, sauY: 20,
+        ke: [['bun-bo-hue/lemongrass', 'sả', 'lemongrass', 1], ['bun-bo-hue/chili', 'ớt', 'chili', 1], ['bun-bo-hue/banana_flower', 'hoa chuối', 'banana blossom', 0]],
+        sai: ['Hoa chuối ăn sống, không phi.', 'Banana blossom is eaten fresh.'], xong: ['Sa tế cay thơm.', 'The chili oil is ready.'] },
+      { buoc: 4, vi: 'Trần bún', en: 'Blanch', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 210, dy: 60,
+        song: 'bun-bo-hue/bun_thick', chin: 'bun-bo-hue/bun_thick', ten: ['bún', 'rice noodles'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ bún nóng…', 'Wait until hot…'], ok: ['Được rồi, VỚT RA!', 'Ready! TAKE OUT!'], xong: ['Bún đã vào bát.', 'The noodles are in the bowl.'] },
+      { buoc: 5, vi: 'Chan', en: 'Serve', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315], sau: 'bun-bo-hue/bun_bo_hue_bowl', sauCo: 320, sauY: 40,
+        ke: [['bun-bo-hue/bun_thick', 'bún', 'rice noodles', 1], ['bun-bo-hue/beef_shank_sliced', 'bắp bò', 'beef shank', 1], ['bun-bo-hue/satay', 'sa tế', 'chili oil', 1], ['bun-bo-hue/herbs', 'rau thơm', 'herbs', 1], ['bun-bo-hue/banana_flower', 'hoa chuối', 'banana blossom', 1], ['bun-bo-hue/shrimp_paste', 'mắm ruốc', 'shrimp paste', 0]],
+        sai: ['Mắm ruốc đã hoà vào nước dùng rồi.', 'The shrimp paste is already in the broth.'], xong: ['Mời các bạn ăn bún bò Huế!', 'Enjoy your bún bò Huế!'] }
+    ]
+  },
   'pho-ga': {
     an: false,
     thanhPham: 'pho-ga/pho_ga_bowl',
