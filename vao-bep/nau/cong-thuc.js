@@ -6,6 +6,30 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'pho-ga': {
+    an: true,
+    thanhPham: 'pho-ga/pho_ga_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Nướng', en: 'Char', loai: 'bien', nen: 'grill', nenCo: [440, 385], lan: 3, nut: ['Nướng', 'Char'], mau: '#5A3412',
+        ds: [{ tu: 'pho-ga/ginger', den: 'pho-ga/ginger_charred', vi: 'gừng', en: 'ginger' }, { tu: 'pho-ga/shallot', den: 'pho-ga/shallot_charred', vi: 'hành khô', en: 'shallot' }],
+        xong: ['Gừng và hành đã thơm.', 'The ginger and shallot smell lovely.'] },
+      { buoc: 1, vi: 'Luộc gà', en: 'Boil', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 230, dy: 60,
+        song: 'pho-ga/chicken_raw', chin: 'pho-ga/chicken_boiled', ten: ['gà', 'chicken'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ gà chín…', 'Wait until cooked…'], ok: ['Gà chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Gà luộc vàng óng.', 'The chicken is golden.'] },
+      { buoc: 2, vi: 'Xé gà', en: 'Shred', loai: 'bien', lan: 4, nut: ['Xé', 'Shred'], mau: '#F3D9A4',
+        ds: [{ tu: 'pho-ga/chicken_boiled', den: 'pho-ga/chicken_shredded', vi: 'gà luộc', en: 'boiled chicken' }], xong: ['Gà đã xé nhỏ.', 'The chicken is shredded.'] },
+      { buoc: 3, vi: 'Nêm', en: 'Season', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true,
+        ke: [['pho-ga/fish_sauce', 'nước mắm', 'fish sauce', 1], ['pho-ga/chili', 'ớt', 'chili', 0]],
+        sai: ['Ớt để ăn kèm, không nêm vào nồi.', 'The chili is served on the side.'], xong: ['Nước dùng trong và vừa ăn.', 'The broth is clear and well seasoned.'] },
+      { buoc: 4, vi: 'Trần phở', en: 'Blanch', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 210, dy: 60,
+        song: 'pho-ga/pho_noodles', chin: 'pho-ga/pho_noodles', ten: ['bánh phở', 'pho noodles'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ bánh phở mềm…', 'Wait until soft…'], ok: ['Mềm rồi, VỚT RA!', 'Soft! TAKE OUT!'], xong: ['Bánh phở mềm vừa.', 'The noodles are soft.'] },
+      { buoc: 5, vi: 'Chan', en: 'Serve', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315], sau: 'pho-ga/pho_ga_bowl', sauCo: 320, sauY: 40,
+        ke: [['pho-ga/pho_noodles', 'bánh phở', 'pho noodles', 1], ['pho-ga/chicken_shredded', 'gà', 'chicken', 1], ['pho-ga/spring_onion', 'hành lá', 'spring onion', 1], ['pho-ga/lime_leaf_sliced', 'lá chanh', 'lime leaves', 1], ['pho-ga/ginger', 'gừng', 'ginger', 0]],
+        sai: ['Gừng đã luộc cùng gà rồi.', 'The ginger was boiled with the chicken.'], xong: ['Mời các bạn ăn phở gà!', 'Enjoy your chicken phở!'] }
+    ]
+  },
   'banh-mi': {
     an: false,
     thanhPham: 'banh-mi/banh_mi_full',
