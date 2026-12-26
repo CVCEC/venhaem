@@ -122,7 +122,21 @@
     "pho-ga/pho_noodles": "assets/pho-ga/pho_noodles.png",
     "pho-ga/shallot": "assets/pho-ga/shallot.png",
     "pho-ga/shallot_charred": "assets/pho-ga/shallot_charred.png",
-    "pho-ga/spring_onion": "assets/pho-ga/spring_onion.png"
+    "pho-ga/spring_onion": "assets/pho-ga/spring_onion.png",
+    "bun-bo-hue/banana_flower": "assets/bun-bo-hue/banana_flower.png",
+    "bun-bo-hue/beef_bones": "assets/bun-bo-hue/beef_bones.png",
+    "bun-bo-hue/beef_shank": "assets/bun-bo-hue/beef_shank.png",
+    "bun-bo-hue/beef_shank_sliced": "assets/bun-bo-hue/beef_shank_sliced.png",
+    "bun-bo-hue/broth_red": "assets/bun-bo-hue/broth_red.png",
+    "bun-bo-hue/bun_bo_hue_bowl": "assets/bun-bo-hue/bun_bo_hue_bowl.png",
+    "bun-bo-hue/bun_thick": "assets/bun-bo-hue/bun_thick.png",
+    "bun-bo-hue/chili": "assets/bun-bo-hue/chili.png",
+    "bun-bo-hue/herbs": "assets/bun-bo-hue/herbs.png",
+    "bun-bo-hue/lemongrass": "assets/bun-bo-hue/lemongrass.png",
+    "bun-bo-hue/lemongrass_crushed": "assets/bun-bo-hue/lemongrass_crushed.png",
+    "bun-bo-hue/lime": "assets/bun-bo-hue/lime.png",
+    "bun-bo-hue/satay": "assets/bun-bo-hue/satay.png",
+    "bun-bo-hue/shrimp_paste": "assets/bun-bo-hue/shrimp_paste.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
