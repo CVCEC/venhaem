@@ -107,7 +107,22 @@
     "banh-mi/pate": "assets/banh-mi/pate.png",
     "banh-mi/pickles": "assets/banh-mi/pickles.png",
     "banh-mi/soy_sauce": "assets/banh-mi/soy_sauce.png",
-    "banh-mi/vinegar": "assets/banh-mi/vinegar.png"
+    "banh-mi/vinegar": "assets/banh-mi/vinegar.png",
+    "pho-ga/chicken_boiled": "assets/pho-ga/chicken_boiled.png",
+    "pho-ga/chicken_raw": "assets/pho-ga/chicken_raw.png",
+    "pho-ga/chicken_shredded": "assets/pho-ga/chicken_shredded.png",
+    "pho-ga/chili": "assets/pho-ga/chili.png",
+    "pho-ga/fish_sauce": "assets/pho-ga/fish_sauce.png",
+    "pho-ga/ginger": "assets/pho-ga/ginger.png",
+    "pho-ga/ginger_charred": "assets/pho-ga/ginger_charred.png",
+    "pho-ga/lime": "assets/pho-ga/lime.png",
+    "pho-ga/lime_leaf": "assets/pho-ga/lime_leaf.png",
+    "pho-ga/lime_leaf_sliced": "assets/pho-ga/lime_leaf_sliced.png",
+    "pho-ga/pho_ga_bowl": "assets/pho-ga/pho_ga_bowl.png",
+    "pho-ga/pho_noodles": "assets/pho-ga/pho_noodles.png",
+    "pho-ga/shallot": "assets/pho-ga/shallot.png",
+    "pho-ga/shallot_charred": "assets/pho-ga/shallot_charred.png",
+    "pho-ga/spring_onion": "assets/pho-ga/spring_onion.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
