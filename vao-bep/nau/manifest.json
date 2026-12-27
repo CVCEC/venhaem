@@ -136,7 +136,20 @@
     "bun-bo-hue/lemongrass_crushed": "assets/bun-bo-hue/lemongrass_crushed.png",
     "bun-bo-hue/lime": "assets/bun-bo-hue/lime.png",
     "bun-bo-hue/satay": "assets/bun-bo-hue/satay.png",
-    "bun-bo-hue/shrimp_paste": "assets/bun-bo-hue/shrimp_paste.png"
+    "bun-bo-hue/shrimp_paste": "assets/bun-bo-hue/shrimp_paste.png",
+    "mi-quang/chicken_pieces": "assets/mi-quang/chicken_pieces.png",
+    "mi-quang/chicken_yellow": "assets/mi-quang/chicken_yellow.png",
+    "mi-quang/cracker_broken": "assets/mi-quang/cracker_broken.png",
+    "mi-quang/fish_sauce": "assets/mi-quang/fish_sauce.png",
+    "mi-quang/herbs": "assets/mi-quang/herbs.png",
+    "mi-quang/mi_noodles": "assets/mi-quang/mi_noodles.png",
+    "mi-quang/mi_quang_bowl": "assets/mi-quang/mi_quang_bowl.png",
+    "mi-quang/peanuts": "assets/mi-quang/peanuts.png",
+    "mi-quang/quail_eggs": "assets/mi-quang/quail_eggs.png",
+    "mi-quang/quail_eggs_peeled": "assets/mi-quang/quail_eggs_peeled.png",
+    "mi-quang/sesame_cracker": "assets/mi-quang/sesame_cracker.png",
+    "mi-quang/shallot": "assets/mi-quang/shallot.png",
+    "mi-quang/turmeric": "assets/mi-quang/turmeric.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
