@@ -149,7 +149,22 @@
     "mi-quang/quail_eggs_peeled": "assets/mi-quang/quail_eggs_peeled.png",
     "mi-quang/sesame_cracker": "assets/mi-quang/sesame_cracker.png",
     "mi-quang/shallot": "assets/mi-quang/shallot.png",
-    "mi-quang/turmeric": "assets/mi-quang/turmeric.png"
+    "mi-quang/turmeric": "assets/mi-quang/turmeric.png",
+    "canh-chua/bean_sprouts": "assets/canh-chua/bean_sprouts.png",
+    "canh-chua/canh_chua_bowl": "assets/canh-chua/canh_chua_bowl.png",
+    "canh-chua/fish_cooked": "assets/canh-chua/fish_cooked.png",
+    "canh-chua/fish_raw": "assets/canh-chua/fish_raw.png",
+    "canh-chua/fish_sauce": "assets/canh-chua/fish_sauce.png",
+    "canh-chua/fried_garlic": "assets/canh-chua/fried_garlic.png",
+    "canh-chua/okra": "assets/canh-chua/okra.png",
+    "canh-chua/pineapple": "assets/canh-chua/pineapple.png",
+    "canh-chua/pineapple_sliced": "assets/canh-chua/pineapple_sliced.png",
+    "canh-chua/rau_ngo": "assets/canh-chua/rau_ngo.png",
+    "canh-chua/rice_cooked": "assets/canh-chua/rice_cooked.png",
+    "canh-chua/tamarind": "assets/canh-chua/tamarind.png",
+    "canh-chua/tamarind_water": "assets/canh-chua/tamarind_water.png",
+    "canh-chua/tomato": "assets/canh-chua/tomato.png",
+    "canh-chua/tomato_sliced": "assets/canh-chua/tomato_sliced.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"

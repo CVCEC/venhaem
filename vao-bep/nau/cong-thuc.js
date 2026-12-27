@@ -6,6 +6,31 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'canh-chua': {
+    an: false,
+    thanhPham: 'canh-chua/canh_chua_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Nước me', en: 'Tamarind', loai: 'tha', dich: 'bowl', khuay: true, sau: 'canh-chua/tamarind_water', sauCo: 220,
+        ke: [['canh-chua/tamarind', 'me', 'tamarind', 1], ['canh-chua/fried_garlic', 'tỏi phi', 'fried garlic', 0]],
+        sai: ['Tỏi phi rắc lên sau cùng.', 'The fried garlic goes on at the end.'], xong: ['Đã lọc được nước me chua.', 'The tamarind water is ready.'] },
+      { buoc: 1, vi: 'Đun sôi', en: 'Boil', loai: 'tha', dich: 'pot', dichCo: [470, 350],
+        ke: [['canh-chua/tamarind_water', 'nước me', 'tamarind water', 1], ['canh-chua/pineapple_sliced', 'dứa', 'pineapple', 1], ['canh-chua/tomato_sliced', 'cà chua', 'tomato', 1], ['canh-chua/bean_sprouts', 'giá', 'bean sprouts', 0]],
+        sai: ['Giá cho vào sau, kẻo nhũn.', 'Bean sprouts go in later.'], xong: ['Nồi canh sôi, thơm chua.', 'The soup is boiling.'] },
+      { buoc: 2, vi: 'Thả cá', en: 'Fish', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 220, dy: 60,
+        song: 'canh-chua/fish_raw', chin: 'canh-chua/fish_cooked', ten: ['cá', 'fish'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Chờ cá chín…', 'Wait until cooked…'], ok: ['Cá chín rồi!', 'The fish is cooked!'], xong: ['Cá chín mềm.', 'The fish is tender.'] },
+      { buoc: 3, vi: 'Thêm rau', en: 'Veg', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true,
+        ke: [['canh-chua/okra', 'đậu bắp', 'okra', 1], ['canh-chua/bean_sprouts', 'giá', 'bean sprouts', 1], ['canh-chua/fish_sauce', 'nước mắm', 'fish sauce', 1], ['canh-chua/rice_cooked', 'cơm', 'rice', 0]],
+        sai: ['Cơm để ăn kèm, không cho vào nồi.', 'The rice is served on the side.'], xong: ['Canh đã vừa ăn.', 'The soup is well seasoned.'] },
+      { buoc: 4, vi: 'Rắc', en: 'Sprinkle', loai: 'tha', dich: 'pot', dichCo: [470, 350], sau: 'canh-chua/canh_chua_bowl', sauCo: 300, sauY: 30,
+        ke: [['canh-chua/rau_ngo', 'rau ngổ', 'rice-paddy herb', 1], ['canh-chua/fried_garlic', 'tỏi phi', 'fried garlic', 1], ['canh-chua/tamarind', 'me', 'tamarind', 0]],
+        sai: ['Me đã có trong nước canh rồi.', 'The tamarind is already in the soup.'], xong: ['Canh chua thơm lừng.', 'The soup smells wonderful.'] },
+      { buoc: 5, vi: 'Ăn cơm', en: 'Eat', loai: 'tha', dich: 'tray', dichCo: [520, 300], dichY: 420, sau: 'canh-chua/canh_chua_bowl', sauCo: 260, sauY: 20,
+        ke: [['canh-chua/canh_chua_bowl', 'canh chua', 'sour soup', 1], ['canh-chua/rice_cooked', 'cơm nóng', 'hot rice', 1], ['canh-chua/okra', 'đậu bắp', 'okra', 0]],
+        sai: ['Đậu bắp đã ở trong canh rồi.', 'The okra is already in the soup.'], xong: ['Mời các bạn ăn canh chua với cơm nóng!', 'Enjoy the soup with hot rice!'] }
+    ]
+  },
   'mi-quang': {
     an: false,
     thanhPham: 'mi-quang/mi_quang_bowl',
