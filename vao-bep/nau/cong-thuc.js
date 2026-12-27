@@ -7,7 +7,7 @@
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
   'canh-chua': {
-    an: true,
+    an: false,
     thanhPham: 'canh-chua/canh_chua_bowl',
     ke: [],
     chang: [
