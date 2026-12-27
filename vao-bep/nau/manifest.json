@@ -164,7 +164,20 @@
     "canh-chua/tamarind": "assets/canh-chua/tamarind.png",
     "canh-chua/tamarind_water": "assets/canh-chua/tamarind_water.png",
     "canh-chua/tomato": "assets/canh-chua/tomato.png",
-    "canh-chua/tomato_sliced": "assets/canh-chua/tomato_sliced.png"
+    "canh-chua/tomato_sliced": "assets/canh-chua/tomato_sliced.png",
+    "xoi-gac/coconut_grated": "assets/xoi-gac/coconut_grated.png",
+    "xoi-gac/gac_flesh": "assets/xoi-gac/gac_flesh.png",
+    "xoi-gac/gac_fruit": "assets/xoi-gac/gac_fruit.png",
+    "xoi-gac/gac_halved": "assets/xoi-gac/gac_halved.png",
+    "xoi-gac/mold": "assets/xoi-gac/mold.png",
+    "xoi-gac/rice_red": "assets/xoi-gac/rice_red.png",
+    "xoi-gac/salt": "assets/xoi-gac/salt.png",
+    "xoi-gac/steamer": "assets/xoi-gac/steamer.png",
+    "xoi-gac/sticky_rice": "assets/xoi-gac/sticky_rice.png",
+    "xoi-gac/sticky_rice_soaked": "assets/xoi-gac/sticky_rice_soaked.png",
+    "xoi-gac/sugar": "assets/xoi-gac/sugar.png",
+    "xoi-gac/xoi_cooked": "assets/xoi-gac/xoi_cooked.png",
+    "xoi-gac/xoi_gac_plate": "assets/xoi-gac/xoi_gac_plate.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"

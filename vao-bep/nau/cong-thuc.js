@@ -6,6 +6,31 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'xoi-gac': {
+    an: false,
+    thanhPham: 'xoi-gac/xoi_gac_plate',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Ngâm', en: 'Soak', loai: 'tha', dich: 'water_bowl', sau: 'xoi-gac/sticky_rice_soaked', sauCo: 220,
+        ke: [['xoi-gac/sticky_rice', 'gạo nếp', 'glutinous rice', 1], ['xoi-gac/sugar', 'đường', 'sugar', 0]],
+        sai: ['Đường cho vào sau khi đồ xôi.', 'The sugar goes in after steaming.'], xong: ['Gạo nếp ngâm qua đêm.', 'The rice soaks overnight.'] },
+      { buoc: 1, vi: 'Bổ gấc', en: 'Cut gấc', loai: 'bien', cu: 'knife', lan: 3, nut: ['Bổ', 'Cut'], mau: '#D7263D',
+        ds: [{ tu: 'xoi-gac/gac_fruit', den: 'xoi-gac/gac_halved', vi: 'quả gấc', en: 'gấc fruit' }, { tu: 'xoi-gac/gac_halved', den: 'xoi-gac/gac_flesh', vi: 'thịt gấc', en: 'gấc flesh' }],
+        xong: ['Đã lấy phần thịt gấc đỏ.', 'The red flesh is scooped out.'] },
+      { buoc: 2, vi: 'Trộn', en: 'Mix', loai: 'tha', dich: 'bowl', khuay: true, sau: 'xoi-gac/rice_red', sauCo: 220,
+        ke: [['xoi-gac/sticky_rice_soaked', 'gạo nếp', 'glutinous rice', 1], ['xoi-gac/gac_flesh', 'gấc', 'gấc', 1], ['xoi-gac/salt', 'muối', 'salt', 1], ['xoi-gac/coconut_grated', 'dừa nạo', 'grated coconut', 0]],
+        sai: ['Dừa nạo cho vào sau khi đồ.', 'The coconut goes in after steaming.'], xong: ['Gạo đã nhuộm đỏ gấc.', 'The rice is red with gấc.'] },
+      { buoc: 3, vi: 'Đồ xôi', en: 'Steam', loai: 'nau', bep: 'steamer', bepCo: [400, 400], so: 1, co: 220, dy: 30,
+        song: 'xoi-gac/rice_red', chin: 'xoi-gac/xoi_cooked', ten: ['xôi', 'sticky rice'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ xôi chín…', 'Wait until cooked…'], ok: ['Xôi chín rồi, LẤY RA!', 'Cooked! TAKE OUT!'], xong: ['Xôi dẻo, đỏ bóng.', 'The rice is soft and shiny red.'] },
+      { buoc: 4, vi: 'Thêm', en: 'Add', loai: 'tha', dich: 'bowl', khuay: true, sau: 'xoi-gac/xoi_cooked', sauCo: 220,
+        ke: [['xoi-gac/sugar', 'đường', 'sugar', 1], ['xoi-gac/coconut_grated', 'dừa nạo', 'grated coconut', 1], ['xoi-gac/salt', 'muối', 'salt', 0]],
+        sai: ['Muối đã trộn từ trước rồi.', 'The salt is already in.'], xong: ['Xôi ngọt bùi.', 'Sweet and rich.'] },
+      { buoc: 5, vi: 'Khuôn', en: 'Mould', loai: 'tha', dich: 'xoi-gac/mold', dichCo: [340, 340], dichY: 400, sau: 'xoi-gac/xoi_gac_plate', sauCo: 340, sauY: 20,
+        ke: [['xoi-gac/xoi_cooked', 'xôi gấc', 'gấc sticky rice', 1], ['xoi-gac/gac_fruit', 'quả gấc', 'gấc fruit', 0]],
+        sai: ['Quả gấc đã lấy thịt rồi.', 'The gấc is already used.'], xong: ['Mời các bạn ăn xôi gấc!', 'Enjoy your xôi gấc!'] }
+    ]
+  },
   'canh-chua': {
     an: false,
     thanhPham: 'canh-chua/canh_chua_bowl',
