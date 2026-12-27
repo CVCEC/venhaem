@@ -7,7 +7,7 @@
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
   'xoi-gac': {
-    an: true,
+    an: false,
     thanhPham: 'xoi-gac/xoi_gac_plate',
     ke: [],
     chang: [
