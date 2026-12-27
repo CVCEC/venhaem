@@ -6,6 +6,31 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'mi-quang': {
+    an: false,
+    thanhPham: 'mi-quang/mi_quang_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Ướp', en: 'Marinate', loai: 'tha', dich: 'bowl', khuay: true,
+        ke: [['mi-quang/chicken_pieces', 'thịt gà', 'chicken', 1], ['mi-quang/turmeric', 'nghệ', 'turmeric', 1], ['mi-quang/shallot', 'hành khô', 'shallot', 1], ['mi-quang/fish_sauce', 'nước mắm', 'fish sauce', 1], ['mi-quang/peanuts', 'lạc rang', 'roasted peanuts', 0]],
+        sai: ['Lạc rang để rắc lên sau cùng.', 'The peanuts go on at the end.'], xong: ['Gà đã ngấm nghệ vàng.', 'The chicken is golden with turmeric.'] },
+      { buoc: 1, vi: 'Xào gà', en: 'Stir-fry', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', bepCo: [560, 380], so: 2, co: 120, dy: 20,
+        song: 'mi-quang/chicken_pieces', chin: 'mi-quang/chicken_yellow', ten: ['thịt gà', 'chicken'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ gà săn…', 'Wait until firm…'], ok: ['Săn rồi, LẤY RA!', 'Firm! TAKE OUT!'], xong: ['Gà săn, thêm chút nước.', 'Firm; add a little water.'] },
+      { buoc: 2, vi: 'Trứng cút', en: 'Quail eggs', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60,
+        song: 'mi-quang/quail_eggs', chin: 'mi-quang/quail_eggs_peeled', ten: ['trứng cút', 'quail eggs'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ trứng chín…', 'Wait until cooked…'], ok: ['Chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Trứng đã bóc vỏ.', 'The eggs are peeled.'] },
+      { buoc: 3, vi: 'Vào bát', en: 'Bowl', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315],
+        ke: [['mi-quang/herbs', 'rau sống', 'fresh herbs', 1], ['mi-quang/mi_noodles', 'mì', 'noodles', 1], ['mi-quang/fish_sauce', 'nước mắm', 'fish sauce', 0]],
+        sai: ['Nước mắm đã ướp gà rồi.', 'The fish sauce is in the chicken.'], xong: ['Rau và mì đã vào bát.', 'Greens and noodles are in.'] },
+      { buoc: 4, vi: 'Xếp', en: 'Top', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315],
+        ke: [['mi-quang/chicken_yellow', 'thịt gà', 'chicken', 1], ['mi-quang/quail_eggs_peeled', 'trứng cút', 'quail egg', 1], ['mi-quang/quail_eggs', 'trứng sống', 'raw eggs', 0]],
+        sai: ['Trứng phải luộc chín, bóc vỏ.', 'The eggs must be boiled and peeled.'], xong: ['Gà và trứng đã xếp lên.', 'Chicken and eggs on top.'] },
+      { buoc: 5, vi: 'Rắc', en: 'Sprinkle', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315], sau: 'mi-quang/mi_quang_bowl', sauCo: 320, sauY: 40,
+        ke: [['mi-quang/peanuts', 'lạc rang', 'roasted peanuts', 1], ['mi-quang/cracker_broken', 'bánh tráng mè', 'sesame cracker', 1], ['mi-quang/turmeric', 'nghệ', 'turmeric', 0]],
+        sai: ['Nghệ đã ướp gà rồi.', 'The turmeric is in the chicken.'], xong: ['Mời các bạn ăn mì Quảng!', 'Enjoy your mì Quảng!'] }
+    ]
+  },
   'bun-bo-hue': {
     an: false,
     thanhPham: 'bun-bo-hue/bun_bo_hue_bowl',
