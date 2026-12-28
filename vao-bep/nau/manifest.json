@@ -177,7 +177,19 @@
     "xoi-gac/sticky_rice_soaked": "assets/xoi-gac/sticky_rice_soaked.png",
     "xoi-gac/sugar": "assets/xoi-gac/sugar.png",
     "xoi-gac/xoi_cooked": "assets/xoi-gac/xoi_cooked.png",
-    "xoi-gac/xoi_gac_plate": "assets/xoi-gac/xoi_gac_plate.png"
+    "xoi-gac/xoi_gac_plate": "assets/xoi-gac/xoi_gac_plate.png",
+    "che-bap/che_bap_bowl": "assets/che-bap/che_bap_bowl.png",
+    "che-bap/coconut_cream": "assets/che-bap/coconut_cream.png",
+    "che-bap/coconut_milk": "assets/che-bap/coconut_milk.png",
+    "che-bap/corn": "assets/che-bap/corn.png",
+    "che-bap/corn_core": "assets/che-bap/corn_core.png",
+    "che-bap/corn_kernels": "assets/che-bap/corn_kernels.png",
+    "che-bap/corn_pudding": "assets/che-bap/corn_pudding.png",
+    "che-bap/pandan": "assets/che-bap/pandan.png",
+    "che-bap/pot_water": "assets/che-bap/pot_water.png",
+    "che-bap/salt": "assets/che-bap/salt.png",
+    "che-bap/sugar": "assets/che-bap/sugar.png",
+    "che-bap/tapioca_starch": "assets/che-bap/tapioca_starch.png"
   },
   "chua_co": {
     "bg_kitchen": "assets/bg_kitchen.png"
