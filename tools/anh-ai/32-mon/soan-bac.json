@@ -1,0 +1,1448 @@
+[
+ {
+  "id": "banh-cuon",
+  "vi": "Bánh cuốn",
+  "en": "Steamed rice rolls",
+  "region": "Hanoi",
+  "protein": "Pork",
+  "prefix": "banhcuon",
+  "introVi": "Bánh cuốn là lớp bánh bột gạo tráng thật mỏng trên nồi hơi, cuốn nhân thịt lợn xay và mộc nhĩ, rắc hành phi, ăn kèm giò lụa và nước chấm chua ngọt.",
+  "meaningVi": "Bánh cuốn là món ăn sáng quen thuộc của người Hà Nội và nhiều tỉnh miền Bắc. Ở quán, người bán tráng bánh ngay tại chỗ, bóc nhẹ từng lớp bánh mỏng khỏi tấm vải căng trên nồi hơi. Bánh cuốn Thanh Trì không có nhân, còn bánh cuốn nhân thịt thì có ở khắp nơi.",
+  "intro": "Bánh cuốn are paper-thin rice sheets steamed over a pot, rolled round minced pork and wood-ear mushroom, sprinkled with fried shallots and eaten with Vietnamese pork roll and sweet-sour dipping sauce.",
+  "meaning": "Bánh cuốn is a favourite breakfast in Hanoi and many northern provinces. At the shop, the cook makes the sheets on the spot, gently lifting each thin layer off a cloth stretched over a steaming pot. Bánh cuốn from Thanh Trì has no filling, while the pork-filled kind is found everywhere.",
+  "words": [
+   [
+    "bột gạo",
+    "rice flour"
+   ],
+   [
+    "thịt lợn xay",
+    "minced pork"
+   ],
+   [
+    "mộc nhĩ",
+    "wood-ear mushroom"
+   ],
+   [
+    "hành khô",
+    "shallot"
+   ],
+   [
+    "hành phi",
+    "crispy fried shallots"
+   ],
+   [
+    "giò lụa",
+    "Vietnamese pork roll (chả lụa in the South)"
+   ],
+   [
+    "nước chấm",
+    "dipping sauce"
+   ],
+   [
+    "tráng",
+    "to spread thinly (batter)"
+   ]
+  ],
+  "steps": [
+   [
+    "Pha bột gạo với nước và chút muối thật loãng.",
+    "Mix the rice flour with water and a little salt into a thin batter."
+   ],
+   [
+    "Xào thịt lợn xay với mộc nhĩ và hành khô.",
+    "Stir-fry the minced pork with wood-ear mushrooms and shallots."
+   ],
+   [
+    "Tráng một lớp bột mỏng lên vải căng trên nồi nước sôi.",
+    "Spread a thin layer of batter on a cloth stretched over a pot of boiling water."
+   ],
+   [
+    "Đậy vung khoảng nửa phút cho bánh chín.",
+    "Cover with the lid for about half a minute until the sheet is cooked."
+   ],
+   [
+    "Bóc bánh ra, đặt nhân vào giữa rồi cuốn lại.",
+    "Lift off the sheet, put filling in the middle and roll it up."
+   ],
+   [
+    "Rắc hành phi, ăn với giò lụa và nước chấm.",
+    "Sprinkle with fried shallots and eat with pork roll and dipping sauce."
+   ]
+  ],
+  "wordSlug": [
+   "chay-bot-gao",
+   "nem-thit-lon-xay",
+   "nem-moc-nhi",
+   "bolalot-hanh-kho",
+   "banhcuon-hanh-phi",
+   "banhcuon-gio-lua",
+   "buncha-nuoc-cham",
+   "banhcuon-trang"
+  ],
+  "wordImg": [
+   null,
+   null,
+   null,
+   null,
+   "small bowl of crispy golden fried shallots",
+   "sliced Vietnamese steamed pork roll",
+   null,
+   "thin rice batter spread on white steaming cloth"
+  ],
+  "stepImg": [
+   "Hands whisking rice flour and water into a thin white batter in a bowl",
+   "Hands stir-frying minced pork with chopped wood-ear mushrooms and shallots in a pan",
+   "Hand ladling thin rice batter onto a cloth stretched over a steaming pot",
+   "Hand placing a domed lid over the cloth-covered steaming pot, steam rising",
+   "Hands lifting a thin steamed rice sheet with a bamboo stick and rolling it round pork filling",
+   "Plate of rice rolls topped with fried shallots, pork roll slices and a bowl of dipping sauce"
+  ],
+  "sprites": [
+   [
+    "rice_flour",
+    "bag of white rice flour"
+   ],
+   [
+    "rice_batter",
+    "bowl of thin white rice batter"
+   ],
+   [
+    "minced_pork",
+    "raw minced pork on a plate"
+   ],
+   [
+    "dried_wood_ear",
+    "dried black wood-ear mushrooms"
+   ],
+   [
+    "chopped_wood_ear",
+    "soaked and finely chopped wood-ear mushrooms"
+   ],
+   [
+    "shallots",
+    "whole purple shallots"
+   ],
+   [
+    "sliced_shallots",
+    "thinly sliced shallots"
+   ],
+   [
+    "pork_filling",
+    "cooked minced pork and mushroom filling"
+   ],
+   [
+    "steaming_cloth_pot",
+    "pot with white cloth stretched over the top"
+   ],
+   [
+    "rice_sheet",
+    "thin translucent steamed rice sheet"
+   ],
+   [
+    "rolled_rice_roll",
+    "one rolled steamed rice roll with filling"
+   ],
+   [
+    "fried_shallots",
+    "small bowl of crispy fried shallots"
+   ],
+   [
+    "pork_roll_slices",
+    "slices of Vietnamese pork roll"
+   ],
+   [
+    "dipping_sauce",
+    "small bowl of sweet-sour fish sauce dip"
+   ],
+   [
+    "banh_cuon_plate",
+    "plate of bánh cuốn with shallots, pork roll and sauce"
+   ]
+  ]
+ },
+ {
+  "id": "banh-chung",
+  "vi": "Bánh chưng",
+  "en": "Square sticky rice cake",
+  "region": "Northern Vietnam",
+  "protein": "Pork",
+  "prefix": "banhchung",
+  "introVi": "Bánh chưng là bánh hình vuông làm từ gạo nếp, đậu xanh và thịt ba chỉ, được gói trong lá dong rồi luộc nhiều giờ liền. Khi bóc ra, bánh có màu xanh của lá, vị béo và thơm.",
+  "meaningVi": "Bánh chưng là món không thể thiếu trong ngày Tết Nguyên đán ở miền Bắc. Theo truyền thuyết Lang Liêu, bánh hình vuông tượng trưng cho đất. Cả nhà thường cùng gói bánh, thức canh nồi bánh trong đêm, rồi bày bánh lên bàn thờ để dâng tổ tiên.",
+  "intro": "Bánh chưng is a square cake of sticky rice, mung beans and pork belly, wrapped in dong leaves and boiled for many hours. When unwrapped, it is tinted green by the leaves, rich and fragrant.",
+  "meaning": "Bánh chưng is a must for Tết, the Lunar New Year, in northern Vietnam. In the legend of Lang Liêu, the square cake stands for the earth. The whole family often wraps the cakes together, stays up through the night to watch the pot, and then places the cakes on the altar for the ancestors.",
+  "words": [
+   [
+    "gạo nếp",
+    "sticky rice"
+   ],
+   [
+    "đậu xanh",
+    "mung beans"
+   ],
+   [
+    "thịt ba chỉ",
+    "pork belly"
+   ],
+   [
+    "lá dong",
+    "dong leaves (large green wrapping leaves)"
+   ],
+   [
+    "lạt",
+    "bamboo tying strips"
+   ],
+   [
+    "hạt tiêu",
+    "black pepper"
+   ],
+   [
+    "muối",
+    "salt"
+   ],
+   [
+    "gói",
+    "to wrap"
+   ]
+  ],
+  "steps": [
+   [
+    "Ngâm gạo nếp và đậu xanh qua đêm.",
+    "Soak the sticky rice and mung beans overnight."
+   ],
+   [
+    "Rửa sạch lá dong rồi lau khô.",
+    "Wash the dong leaves and wipe them dry."
+   ],
+   [
+    "Ướp thịt ba chỉ với muối và hạt tiêu.",
+    "Season the pork belly with salt and black pepper."
+   ],
+   [
+    "Xếp lá, rải gạo, đậu, thịt rồi phủ thêm gạo.",
+    "Lay out the leaves, add rice, beans and pork, then cover with more rice."
+   ],
+   [
+    "Gói bánh thật vuông rồi buộc chặt bằng lạt.",
+    "Wrap the cake into a neat square and tie it firmly with bamboo strips."
+   ],
+   [
+    "Luộc bánh trong nồi to khoảng mười tiếng.",
+    "Boil the cakes in a big pot for about ten hours."
+   ]
+  ],
+  "wordSlug": [
+   "xoigac-gao-nep",
+   "banhchung-dau-xanh",
+   "buncha-thit-ba-chi",
+   "banhchung-la-dong",
+   "banhchung-lat",
+   "bunmoc-hat-tieu",
+   "xoigac-muoi",
+   "banhchung-goi"
+  ],
+  "wordImg": [
+   null,
+   "bowl of yellow split peeled mung beans",
+   null,
+   "stack of large fresh green dong leaves",
+   "bundle of thin bamboo tying strips",
+   null,
+   null,
+   "square leaf-wrapped rice cake tied with strips"
+  ],
+  "stepImg": [
+   "Two bowls of sticky rice and yellow mung beans soaking in water",
+   "Hands wiping large green dong leaves dry with a cloth",
+   "Hands sprinkling salt and black pepper over strips of pork belly on a tray",
+   "Hands layering sticky rice, mung beans and pork belly on green leaves in a square mould",
+   "Hands tying a square green leaf-wrapped cake with thin bamboo strips",
+   "Square green cakes stacked in a large pot of boiling water over a fire"
+  ],
+  "sprites": [
+   [
+    "sticky_rice",
+    "bowl of raw white sticky rice"
+   ],
+   [
+    "soaked_sticky_rice",
+    "sticky rice soaked in water"
+   ],
+   [
+    "mung_beans",
+    "split peeled yellow mung beans"
+   ],
+   [
+    "pork_belly",
+    "raw strip of pork belly"
+   ],
+   [
+    "seasoned_pork",
+    "pork belly pieces sprinkled with pepper"
+   ],
+   [
+    "dong_leaves",
+    "fresh large green dong leaves"
+   ],
+   [
+    "clean_leaves",
+    "washed dong leaves wiped dry"
+   ],
+   [
+    "bamboo_strips",
+    "bundle of thin bamboo tying strips"
+   ],
+   [
+    "square_mould",
+    "square wooden cake mould"
+   ],
+   [
+    "open_layers",
+    "leaves layered with rice, beans and pork"
+   ],
+   [
+    "tied_cake",
+    "square green cake tied with bamboo strips"
+   ],
+   [
+    "cooked_banh_chung",
+    "cooked square bánh chưng"
+   ],
+   [
+    "banh_chung_slices",
+    "bánh chưng cut into eight triangle slices"
+   ]
+  ]
+ },
+ {
+  "id": "cha-ca",
+  "vi": "Chả cá Lã Vọng",
+  "en": "Turmeric fish with dill",
+  "region": "Hanoi",
+  "protein": "Fish",
+  "prefix": "chaca",
+  "introVi": "Chả cá Lã Vọng là cá ướp nghệ và riềng, nướng vàng rồi đảo trên chảo mỡ nóng với thì là và hành lá. Món được ăn với bún, lạc rang, rau mùi và mắm tôm.",
+  "meaningVi": "Chả cá Lã Vọng gắn với phố Chả Cá ở phố cổ Hà Nội, con phố được đặt tên theo chính món ăn này. Thực khách thường tự đảo cá với rau thơm trên chảo nóng đặt ngay trên bàn. Đây là món người Hà Nội hay mời bạn bè và khách phương xa.",
+  "intro": "Chả cá Lã Vọng is fish marinated with turmeric and galangal, grilled until golden, then tossed in a hot oiled pan with dill and spring onions. It is eaten with rice noodles, roasted peanuts, coriander and shrimp paste.",
+  "meaning": "Chả cá Lã Vọng is linked to Chả Cá Street in Hanoi's Old Quarter, a street named after the dish itself. Diners usually toss the fish with herbs themselves in a hot pan set right on the table. It is a dish Hanoians love to share with friends and visitors from afar.",
+  "words": [
+   [
+    "cá",
+    "fish"
+   ],
+   [
+    "nghệ",
+    "turmeric"
+   ],
+   [
+    "riềng",
+    "galangal"
+   ],
+   [
+    "thì là",
+    "dill"
+   ],
+   [
+    "hành lá",
+    "spring onion"
+   ],
+   [
+    "bún",
+    "rice vermicelli"
+   ],
+   [
+    "lạc rang",
+    "roasted peanuts (đậu phộng in the South)"
+   ],
+   [
+    "mắm tôm",
+    "fermented shrimp paste"
+   ]
+  ],
+  "steps": [
+   [
+    "Lọc cá thành những miếng vừa ăn.",
+    "Cut the fish into bite-sized pieces."
+   ],
+   [
+    "Ướp cá với nghệ, riềng và nước mắm khoảng một giờ.",
+    "Marinate the fish with turmeric, galangal and fish sauce for about an hour."
+   ],
+   [
+    "Nướng cá trên than đến khi vàng đều.",
+    "Grill the fish over charcoal until evenly golden."
+   ],
+   [
+    "Cho cá vào chảo mỡ nóng cùng thì là và hành lá.",
+    "Put the fish in a hot oiled pan with dill and spring onions."
+   ],
+   [
+    "Pha mắm tôm với chanh, đường và ớt.",
+    "Mix the shrimp paste with lime juice, sugar and chilli."
+   ],
+   [
+    "Ăn cá với bún, lạc rang và rau mùi.",
+    "Eat the fish with rice noodles, roasted peanuts and coriander."
+   ]
+  ],
+  "wordSlug": [
+   "canhchua-ca",
+   "comga-nghe",
+   "chaca-rieng",
+   "chaca-thi-la",
+   "bunmoc-hanh-la",
+   "bunmoc-bun",
+   "chay-lac-rang",
+   "chaca-mam-tom"
+  ],
+  "wordImg": [
+   null,
+   null,
+   "fresh galangal root, whole and sliced",
+   "bunch of fresh green dill",
+   null,
+   null,
+   null,
+   "small bowl of purple fermented shrimp paste"
+  ],
+  "stepImg": [
+   "Hands cutting a white fish fillet into bite-sized pieces on a wooden board",
+   "Hands mixing fish pieces with yellow turmeric and grated galangal in a bowl",
+   "Yellow fish pieces in a grill basket over glowing charcoal",
+   "Grilled fish sizzling in a hot pan with fresh dill and spring onions",
+   "Hand squeezing lime into a small bowl of shrimp paste with chilli",
+   "Table with fish and dill in a pan, rice noodles, peanuts and coriander"
+  ],
+  "sprites": [
+   [
+    "fish_fillet",
+    "raw white fish fillet"
+   ],
+   [
+    "fish_pieces",
+    "raw fish cut into bite-sized pieces"
+   ],
+   [
+    "turmeric_root",
+    "fresh orange turmeric root"
+   ],
+   [
+    "galangal",
+    "fresh galangal root"
+   ],
+   [
+    "marinated_fish",
+    "yellow turmeric-marinated fish pieces"
+   ],
+   [
+    "grill_basket",
+    "bamboo grill clamp for fish"
+   ],
+   [
+    "grilled_fish",
+    "golden grilled fish pieces"
+   ],
+   [
+    "dill",
+    "bunch of fresh dill"
+   ],
+   [
+    "spring_onion",
+    "bunch of spring onions"
+   ],
+   [
+    "fish_with_dill",
+    "fish tossed with wilted dill and spring onion"
+   ],
+   [
+    "shrimp_paste",
+    "small bowl of purple shrimp paste"
+   ],
+   [
+    "shrimp_paste_dip",
+    "frothy shrimp paste dip with lime and chilli"
+   ],
+   [
+    "rice_vermicelli",
+    "nest of white rice vermicelli"
+   ],
+   [
+    "roasted_peanuts",
+    "bowl of roasted peanuts"
+   ],
+   [
+    "cha_ca_plate",
+    "bowl of chả cá with dill, noodles and peanuts"
+   ]
+  ]
+ },
+ {
+  "id": "bun-thang",
+  "vi": "Bún thang",
+  "en": "Hanoi noodle soup with egg and chicken",
+  "region": "Hanoi",
+  "protein": "Chicken",
+  "prefix": "bunthang",
+  "introVi": "Bún thang là bát bún với nước dùng gà trong, bên trên xếp trứng tráng thái sợi, gà luộc xé nhỏ, giò lụa thái chỉ, hành lá và rau răm. Có thể thêm chút mắm tôm cho đậm vị.",
+  "meaningVi": "Bún thang là món bún cầu kỳ của người Hà Nội, cần nhiều thứ được thái nhỏ và xếp khéo trên mặt bát. Nhiều nhà nấu bún thang sau Tết để dùng gà luộc, giò lụa còn lại từ mâm cỗ. Một bát bún thang ngon cần nước dùng trong và màu sắc hài hoà.",
+  "intro": "Bún thang is a bowl of rice noodles in clear chicken broth, topped with thin omelette strips, shredded boiled chicken, finely cut pork roll, spring onions and Vietnamese coriander. A little shrimp paste can be added for a deeper taste.",
+  "meaning": "Bún thang is an elaborate Hanoi noodle dish that needs many ingredients finely cut and neatly arranged on top. Many families cook it after Tết to use up the boiled chicken and pork roll left from the feast. A good bowl has a clear broth and colours in harmony.",
+  "words": [
+   [
+    "gà luộc",
+    "boiled chicken"
+   ],
+   [
+    "trứng",
+    "egg"
+   ],
+   [
+    "giò lụa",
+    "Vietnamese pork roll (chả lụa in the South)"
+   ],
+   [
+    "bún",
+    "rice vermicelli"
+   ],
+   [
+    "xương lợn",
+    "pork bones"
+   ],
+   [
+    "hành lá",
+    "spring onion"
+   ],
+   [
+    "rau răm",
+    "Vietnamese coriander"
+   ],
+   [
+    "mắm tôm",
+    "fermented shrimp paste"
+   ]
+  ],
+  "steps": [
+   [
+    "Luộc gà với gừng rồi xé thịt thành sợi.",
+    "Boil the chicken with ginger, then shred the meat."
+   ],
+   [
+    "Ninh xương lợn với nước luộc gà làm nước dùng.",
+    "Simmer pork bones in the chicken stock to make the broth."
+   ],
+   [
+    "Tráng trứng thật mỏng rồi thái thành sợi nhỏ.",
+    "Make a very thin omelette, then cut it into fine strips."
+   ],
+   [
+    "Thái giò lụa và hành lá thành sợi nhỏ.",
+    "Cut the pork roll and spring onions into thin strips."
+   ],
+   [
+    "Trụng bún qua nước sôi rồi cho vào bát.",
+    "Dip the noodles in boiling water, then put them in a bowl."
+   ],
+   [
+    "Xếp gà, trứng, giò lên bún rồi chan nước dùng.",
+    "Arrange chicken, egg and pork roll on the noodles, then ladle over broth."
+   ]
+  ],
+  "wordSlug": [
+   "phoga-ga-luoc",
+   "nem-trung",
+   "banhcuon-gio-lua",
+   "bunmoc-bun",
+   "bunmoc-xuong-lon",
+   "bunmoc-hanh-la",
+   "comga-rau-ram",
+   "chaca-mam-tom"
+  ],
+  "wordImg": [
+   null,
+   null,
+   "sliced Vietnamese steamed pork roll",
+   null,
+   null,
+   null,
+   null,
+   "small bowl of purple fermented shrimp paste"
+  ],
+  "stepImg": [
+   "Hands shredding boiled chicken meat into thin strips on a plate",
+   "Pot of pork bones simmering in clear golden broth on a stove",
+   "Hand lifting a very thin yellow omelette from a pan",
+   "Hands slicing pork roll and spring onions into thin strips on a board",
+   "Hands dipping rice noodles in boiling water with a bamboo strainer",
+   "Hands ladling clear broth over noodles topped with chicken, egg and pork roll strips"
+  ],
+  "sprites": [
+   [
+    "whole_chicken",
+    "raw whole chicken"
+   ],
+   [
+    "boiled_chicken",
+    "golden boiled chicken"
+   ],
+   [
+    "shredded_chicken",
+    "pile of shredded chicken"
+   ],
+   [
+    "pork_bones",
+    "raw pork bones"
+   ],
+   [
+    "clear_broth",
+    "bowl of clear golden broth"
+   ],
+   [
+    "eggs",
+    "two raw eggs"
+   ],
+   [
+    "thin_omelette",
+    "very thin round yellow omelette"
+   ],
+   [
+    "omelette_strips",
+    "fine yellow omelette strips"
+   ],
+   [
+    "pork_roll",
+    "whole Vietnamese pork roll in banana leaf"
+   ],
+   [
+    "pork_roll_strips",
+    "thin strips of pork roll"
+   ],
+   [
+    "chopped_spring_onion",
+    "finely cut spring onion"
+   ],
+   [
+    "vietnamese_coriander",
+    "sprig of Vietnamese coriander"
+   ],
+   [
+    "rice_vermicelli",
+    "nest of white rice vermicelli"
+   ],
+   [
+    "shrimp_paste",
+    "small dish of shrimp paste"
+   ],
+   [
+    "bun_thang_bowl",
+    "bowl of bún thang with colourful toppings"
+   ]
+  ]
+ },
+ {
+  "id": "bun-rieu",
+  "vi": "Bún riêu cua",
+  "en": "Crab and tomato noodle soup",
+  "region": "Northern Vietnam",
+  "protein": "Seafood",
+  "prefix": "bunrieu",
+  "introVi": "Bún riêu cua là bún ăn với nước dùng nấu từ cua đồng giã nhỏ, có cà chua chua nhẹ và những mảng riêu cua nổi trên mặt. Món thường ăn kèm đậu phụ rán, rau sống và mắm tôm.",
+  "meaningVi": "Cua đồng là thứ quen thuộc ở các vùng ruộng lúa miền Bắc, nên bún riêu cua là món ăn bình dị của nhiều gia đình. Món được bán từ sáng đến chiều ở chợ và quán vỉa hè. Vị chua thanh của cà chua làm món này rất được ưa chuộng vào mùa hè.",
+  "intro": "Bún riêu cua is rice noodles in a broth made from pounded freshwater crabs, lightly sour with tomato, with soft crab curds floating on top. It is usually served with fried tofu, fresh herbs and shrimp paste.",
+  "meaning": "Freshwater crabs are common in the rice fields of the north, so bún riêu cua is a simple dish in many homes. It is sold from morning till afternoon at markets and pavement stalls. The light sourness of tomato makes it especially popular in summer.",
+  "words": [
+   [
+    "cua đồng",
+    "freshwater paddy crab"
+   ],
+   [
+    "giã",
+    "to pound"
+   ],
+   [
+    "cà chua",
+    "tomato"
+   ],
+   [
+    "đậu phụ",
+    "tofu (đậu hũ in the South)"
+   ],
+   [
+    "bún",
+    "rice vermicelli"
+   ],
+   [
+    "rau sống",
+    "fresh herbs and greens"
+   ],
+   [
+    "mắm tôm",
+    "fermented shrimp paste"
+   ],
+   [
+    "hành khô",
+    "shallot"
+   ]
+  ],
+  "steps": [
+   [
+    "Rửa sạch cua đồng rồi bóc mai lấy gạch cua.",
+    "Wash the crabs, then lift off the shells and save the crab roe."
+   ],
+   [
+    "Giã nhỏ cua, lọc lấy nước và bỏ bã.",
+    "Pound the crabs, strain out the liquid and discard the shells."
+   ],
+   [
+    "Đun nước cua nhỏ lửa để riêu cua nổi lên.",
+    "Heat the crab liquid gently until the crab curds float up."
+   ],
+   [
+    "Phi hành khô rồi xào cà chua với gạch cua.",
+    "Fry shallots, then stir-fry the tomatoes with the crab roe."
+   ],
+   [
+    "Cho cà chua và đậu phụ rán vào nồi nước cua.",
+    "Add the tomatoes and fried tofu to the crab broth."
+   ],
+   [
+    "Chan nước dùng lên bún, ăn với rau sống.",
+    "Ladle the broth over the noodles and eat with fresh herbs."
+   ]
+  ],
+  "wordSlug": [
+   "bunrieu-cua-dong",
+   "bunrieu-gia",
+   "chay-ca-chua",
+   "chay-dau-phu",
+   "bunmoc-bun",
+   "buncha-rau-song",
+   "chaca-mam-tom",
+   "bolalot-hanh-kho"
+  ],
+  "wordImg": [
+   "small brown freshwater paddy crabs",
+   "stone mortar and pestle with crushed crab",
+   null,
+   null,
+   null,
+   null,
+   "small bowl of purple fermented shrimp paste",
+   null
+  ],
+  "stepImg": [
+   "Hands lifting the shell off a small paddy crab over a bowl of roe",
+   "Hands pounding crabs in a stone mortar, then pouring through a strainer",
+   "Pot of crab broth with soft brown crab curds floating on the surface",
+   "Hands stir-frying tomato wedges with orange crab roe in a pan",
+   "Hands adding fried tofu cubes and tomatoes into the pot of crab broth",
+   "Hands ladling red crab broth over rice noodles, plate of fresh herbs beside"
+  ],
+  "sprites": [
+   [
+    "paddy_crabs",
+    "pile of small brown freshwater crabs"
+   ],
+   [
+    "crab_roe",
+    "small bowl of orange crab roe"
+   ],
+   [
+    "cleaned_crabs",
+    "crabs with shells removed"
+   ],
+   [
+    "pounded_crab",
+    "crushed crab in a stone mortar"
+   ],
+   [
+    "crab_liquid",
+    "bowl of strained cloudy crab liquid"
+   ],
+   [
+    "crab_curds",
+    "soft brown crab curds in broth"
+   ],
+   [
+    "shallots",
+    "whole purple shallots"
+   ],
+   [
+    "tomatoes",
+    "two ripe red tomatoes"
+   ],
+   [
+    "tomato_wedges",
+    "tomato wedges"
+   ],
+   [
+    "tofu_block",
+    "white block of tofu"
+   ],
+   [
+    "fried_tofu",
+    "golden fried tofu cubes"
+   ],
+   [
+    "rice_vermicelli",
+    "nest of white rice vermicelli"
+   ],
+   [
+    "fresh_herbs",
+    "plate of fresh herbs and lettuce"
+   ],
+   [
+    "shrimp_paste",
+    "small dish of shrimp paste"
+   ],
+   [
+    "bun_rieu_bowl",
+    "bowl of bún riêu cua with tomato and tofu"
+   ]
+  ]
+ },
+ {
+  "id": "xoi-xeo",
+  "vi": "Xôi xéo",
+  "en": "Sticky rice with mung bean",
+  "region": "Hanoi",
+  "protein": "Vegetarian",
+  "prefix": "xoixeo",
+  "introVi": "Xôi xéo là xôi nếp màu vàng nghệ, phủ lên trên những lát đậu xanh thái mỏng, rưới mỡ hành và rắc hành phi giòn thơm. Đây là món xôi mặn giản dị, dễ mua ở nhiều góc phố Hà Nội.",
+  "meaningVi": "Xôi xéo là món quà sáng quen thuộc của người Hà Nội, thường được gói trong lá chuối hoặc lá sen để mang đi. Món rẻ, no lâu và dễ ăn nên nhiều người chọn trước giờ đi làm, đi học. Có người ăn thêm chả, trứng hoặc thịt kho.",
+  "intro": "Xôi xéo is turmeric-yellow sticky rice topped with thin slices of mung bean, drizzled with spring-onion oil and sprinkled with crispy fried shallots. It is a simple savoury sticky rice, easy to find on many Hanoi street corners.",
+  "meaning": "Xôi xéo is a familiar Hanoi breakfast, often wrapped in banana or lotus leaves to take away. It is cheap, filling and easy to eat, so many people pick it up before work or school. Some add pork roll, egg or braised pork.",
+  "words": [
+   [
+    "gạo nếp",
+    "sticky rice"
+   ],
+   [
+    "nghệ",
+    "turmeric"
+   ],
+   [
+    "đậu xanh",
+    "mung beans"
+   ],
+   [
+    "chõ",
+    "rice steamer"
+   ],
+   [
+    "đồ xôi",
+    "to steam sticky rice"
+   ],
+   [
+    "hành khô",
+    "shallot"
+   ],
+   [
+    "hành phi",
+    "crispy fried shallots"
+   ],
+   [
+    "mỡ hành",
+    "spring-onion oil"
+   ]
+  ],
+  "steps": [
+   [
+    "Ngâm gạo nếp với nước nghệ qua đêm.",
+    "Soak the sticky rice in turmeric water overnight."
+   ],
+   [
+    "Đồ chín đậu xanh, giã nhuyễn rồi nắm thành nắm.",
+    "Steam the mung beans, mash them and press them into a ball."
+   ],
+   [
+    "Cho gạo vào chõ, đồ xôi đến khi dẻo.",
+    "Put the rice in the steamer and steam until soft and sticky."
+   ],
+   [
+    "Phi hành khô trong dầu đến khi vàng giòn.",
+    "Fry the shallots in oil until golden and crisp."
+   ],
+   [
+    "Dùng dao thái mỏng nắm đậu xanh thành lát.",
+    "Use a knife to cut the mung bean ball into thin slices."
+   ],
+   [
+    "Xới xôi, phủ đậu, rưới mỡ hành, rắc hành phi.",
+    "Scoop the rice, top with mung bean, spring-onion oil and fried shallots."
+   ]
+  ],
+  "wordSlug": [
+   "xoigac-gao-nep",
+   "comga-nghe",
+   "banhchung-dau-xanh",
+   "xoigac-cho",
+   "xoigac-do-xoi",
+   "bolalot-hanh-kho",
+   "banhcuon-hanh-phi",
+   "comtam-mo-hanh"
+  ],
+  "wordImg": [
+   null,
+   null,
+   "bowl of yellow split peeled mung beans",
+   null,
+   null,
+   null,
+   "small bowl of crispy golden fried shallots",
+   null
+  ],
+  "stepImg": [
+   "Bowl of sticky rice soaking in bright yellow turmeric water",
+   "Hands pressing mashed yellow mung beans into a round ball",
+   "Yellow sticky rice steaming in a traditional steamer, steam rising",
+   "Sliced shallots frying golden in a small pan of oil",
+   "Hand slicing a round mung bean ball into thin slices with a knife",
+   "Hands topping yellow sticky rice on a banana leaf with mung bean and fried shallots"
+  ],
+  "sprites": [
+   [
+    "sticky_rice",
+    "bowl of raw white sticky rice"
+   ],
+   [
+    "turmeric_root",
+    "fresh orange turmeric root"
+   ],
+   [
+    "turmeric_water",
+    "bowl of yellow turmeric water"
+   ],
+   [
+    "yellow_soaked_rice",
+    "sticky rice soaked yellow"
+   ],
+   [
+    "mung_beans",
+    "split peeled yellow mung beans"
+   ],
+   [
+    "steamed_mung_beans",
+    "soft steamed mung beans"
+   ],
+   [
+    "mung_bean_ball",
+    "round ball of mashed mung bean"
+   ],
+   [
+    "rice_steamer",
+    "traditional Vietnamese sticky rice steamer"
+   ],
+   [
+    "yellow_sticky_rice",
+    "cooked glossy yellow sticky rice"
+   ],
+   [
+    "sliced_shallots",
+    "thinly sliced shallots"
+   ],
+   [
+    "fried_shallots",
+    "crispy golden fried shallots"
+   ],
+   [
+    "mung_bean_slices",
+    "thin slices of mung bean"
+   ],
+   [
+    "spring_onion_oil",
+    "small bowl of spring-onion oil"
+   ],
+   [
+    "banana_leaf",
+    "square of green banana leaf"
+   ],
+   [
+    "xoi_xeo",
+    "portion of xôi xéo on banana leaf"
+   ]
+  ]
+ },
+ {
+  "id": "banh-tom",
+  "vi": "Bánh tôm Hồ Tây",
+  "en": "West Lake shrimp fritters",
+  "region": "Hanoi",
+  "protein": "Seafood",
+  "prefix": "banhtom",
+  "introVi": "Bánh tôm Hồ Tây làm từ khoai lang thái sợi trộn bột, đặt tôm nguyên con lên trên rồi rán vàng giòn. Bánh ăn kèm rau sống, đu đủ xanh ngâm chua và nước chấm.",
+  "meaningVi": "Bánh tôm gắn với Hồ Tây, hồ lớn nhất trong nội thành Hà Nội, nơi xưa kia có nhiều tôm. Người Hà Nội hay rủ nhau ra ven hồ ăn bánh tôm và ngắm cảnh, nhất là vào những ngày se lạnh. Đây là món ăn chơi hơn là bữa chính.",
+  "intro": "Bánh tôm Hồ Tây are fritters of shredded sweet potato in batter, topped with whole shrimp and fried until golden and crisp. They are eaten with fresh herbs, pickled green papaya and dipping sauce.",
+  "meaning": "Bánh tôm is linked to West Lake (Hồ Tây), the largest lake in central Hanoi, which once had plenty of shrimp. Hanoians like to meet by the lake to eat the fritters and enjoy the view, especially on cool days. It is more of a snack than a main meal.",
+  "words": [
+   [
+    "khoai lang",
+    "sweet potato"
+   ],
+   [
+    "tôm",
+    "shrimp"
+   ],
+   [
+    "bột mì",
+    "wheat flour"
+   ],
+   [
+    "bột nghệ",
+    "turmeric powder"
+   ],
+   [
+    "rán",
+    "to fry"
+   ],
+   [
+    "rau sống",
+    "fresh herbs and greens"
+   ],
+   [
+    "đu đủ xanh",
+    "green papaya"
+   ],
+   [
+    "nước chấm",
+    "dipping sauce"
+   ]
+  ],
+  "steps": [
+   [
+    "Gọt khoai lang rồi thái thành sợi nhỏ.",
+    "Peel the sweet potato and cut it into thin strips."
+   ],
+   [
+    "Pha bột mì với nước, chút bột nghệ và muối.",
+    "Mix wheat flour with water, a little turmeric powder and salt."
+   ],
+   [
+    "Trộn khoai lang sợi với bột cho thật đều.",
+    "Toss the sweet potato strips evenly in the batter."
+   ],
+   [
+    "Dàn khoai thành bánh tròn rồi đặt tôm lên trên.",
+    "Spread the potato into a round fritter and place a shrimp on top."
+   ],
+   [
+    "Rán bánh trong dầu nóng đến khi vàng giòn.",
+    "Fry the fritter in hot oil until golden and crisp."
+   ],
+   [
+    "Ăn bánh với rau sống, đu đủ xanh và nước chấm.",
+    "Eat with fresh herbs, green papaya and dipping sauce."
+   ]
+  ],
+  "wordSlug": [
+   "banhtom-khoai-lang",
+   "goicuon-tom",
+   "banhtom-bot-mi",
+   "chay-bot-nghe",
+   "nem-ran",
+   "buncha-rau-song",
+   "comga-du-du-xanh",
+   "buncha-nuoc-cham"
+  ],
+  "wordImg": [
+   "whole orange-fleshed sweet potato",
+   null,
+   "bowl of white wheat flour",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "stepImg": [
+   "Hands peeling a sweet potato and cutting it into thin strips on a board",
+   "Hand whisking wheat flour, water and turmeric powder into a yellow batter",
+   "Hands tossing sweet potato strips in yellow batter in a bowl",
+   "Hands pressing battered sweet potato into a round fritter and placing a shrimp on top",
+   "Shrimp fritter frying golden in a pan of hot oil",
+   "Plate of golden shrimp fritters with fresh herbs, pickled papaya and dipping sauce"
+  ],
+  "sprites": [
+   [
+    "sweet_potato",
+    "whole sweet potato"
+   ],
+   [
+    "peeled_sweet_potato",
+    "peeled sweet potato"
+   ],
+   [
+    "sweet_potato_strips",
+    "pile of thin sweet potato strips"
+   ],
+   [
+    "wheat_flour",
+    "bowl of wheat flour"
+   ],
+   [
+    "turmeric_powder",
+    "small dish of turmeric powder"
+   ],
+   [
+    "yellow_batter",
+    "bowl of yellow batter"
+   ],
+   [
+    "coated_strips",
+    "sweet potato strips coated in batter"
+   ],
+   [
+    "shrimp",
+    "whole raw shrimp with shells"
+   ],
+   [
+    "raw_fritter",
+    "round raw fritter with shrimp on top"
+   ],
+   [
+    "fried_fritter",
+    "golden crispy shrimp fritter"
+   ],
+   [
+    "pickled_papaya",
+    "bowl of pickled green papaya slices"
+   ],
+   [
+    "fresh_herbs",
+    "plate of fresh herbs and lettuce"
+   ],
+   [
+    "dipping_sauce",
+    "small bowl of fish sauce dip"
+   ],
+   [
+    "banh_tom_plate",
+    "plate of bánh tôm with herbs and sauce"
+   ]
+  ]
+ },
+ {
+  "id": "chao-suon",
+  "vi": "Cháo sườn",
+  "en": "Pork rib rice porridge",
+  "region": "Hanoi",
+  "protein": "Pork",
+  "prefix": "chaosuon",
+  "introVi": "Cháo sườn là cháo nấu từ gạo xay nhuyễn với nước ninh sườn lợn, mịn và sánh. Bát cháo được rắc ruốc, hành lá, hạt tiêu và ăn kèm quẩy giòn.",
+  "meaningVi": "Cháo sườn là món ăn sáng và quà chiều quen thuộc trên các phố của Hà Nội. Cháo mềm, ấm và dễ ăn nên hợp với cả trẻ nhỏ, người già và người mới ốm dậy. Vào ngày lạnh, một bát cháo sườn nóng với quẩy là món được nhiều người tìm.",
+  "intro": "Cháo sườn is porridge made from finely ground rice cooked in pork rib broth until silky and thick. The bowl is topped with pork floss, spring onions and black pepper and served with crispy fried dough sticks.",
+  "meaning": "Cháo sườn is a familiar breakfast and afternoon snack on Hanoi's streets. It is soft, warm and easy to eat, so it suits young children, older people and anyone getting over an illness. On cold days, a hot bowl with fried dough sticks is what many people look for.",
+  "words": [
+   [
+    "sườn lợn",
+    "pork ribs"
+   ],
+   [
+    "gạo",
+    "rice"
+   ],
+   [
+    "ninh",
+    "to simmer"
+   ],
+   [
+    "ruốc",
+    "pork floss"
+   ],
+   [
+    "quẩy",
+    "fried dough sticks"
+   ],
+   [
+    "hành lá",
+    "spring onion"
+   ],
+   [
+    "hạt tiêu",
+    "black pepper"
+   ],
+   [
+    "nước mắm",
+    "fish sauce"
+   ]
+  ],
+  "steps": [
+   [
+    "Rửa sườn lợn rồi chần qua nước sôi.",
+    "Wash the pork ribs, then blanch them in boiling water."
+   ],
+   [
+    "Ninh sườn với nước khoảng một giờ cho ngọt.",
+    "Simmer the ribs in water for about an hour for a sweet broth."
+   ],
+   [
+    "Xay nhuyễn gạo đã ngâm với chút nước.",
+    "Grind the soaked rice with a little water until smooth."
+   ],
+   [
+    "Đổ bột gạo vào nồi nước sườn, khuấy đều tay.",
+    "Pour the ground rice into the rib broth, stirring all the time."
+   ],
+   [
+    "Nấu cháo nhỏ lửa, nêm muối và nước mắm.",
+    "Cook the porridge on low heat and season with salt and fish sauce."
+   ],
+   [
+    "Múc cháo ra bát, rắc ruốc, hành lá và hạt tiêu.",
+    "Ladle into bowls and top with pork floss, spring onions and pepper."
+   ]
+  ],
+  "wordSlug": [
+   "chaosuon-suon-lon",
+   "comga-gao",
+   "chaosuon-ninh",
+   "chaosuon-ruoc",
+   "chaosuon-quay",
+   "bunmoc-hanh-la",
+   "bunmoc-hat-tieu",
+   "bunmoc-nuoc-mam"
+  ],
+  "wordImg": [
+   "raw pork ribs cut into pieces",
+   null,
+   "pot of pork ribs simmering in broth",
+   "small bowl of fluffy pork floss",
+   "two golden fried dough sticks",
+   null,
+   null,
+   null
+  ],
+  "stepImg": [
+   "Hands lowering pork ribs into a pot of boiling water with a strainer",
+   "Pot of pork ribs simmering gently in clear broth on a stove",
+   "Soaked rice and water being blended smooth in a blender",
+   "Hand stirring white rice paste into a pot of rib broth with a ladle",
+   "Hand adding fish sauce to a pot of smooth bubbling porridge",
+   "Bowl of rib porridge topped with pork floss, spring onions, pepper and dough sticks"
+  ],
+  "sprites": [
+   [
+    "pork_ribs",
+    "raw pork ribs cut into pieces"
+   ],
+   [
+    "blanched_ribs",
+    "blanched pork ribs"
+   ],
+   [
+    "rib_broth",
+    "bowl of clear pork rib broth"
+   ],
+   [
+    "rice_grains",
+    "bowl of raw white rice"
+   ],
+   [
+    "soaked_rice",
+    "rice soaked in water"
+   ],
+   [
+    "rice_paste",
+    "bowl of smooth white rice paste"
+   ],
+   [
+    "smooth_porridge",
+    "pot of thick smooth rice porridge"
+   ],
+   [
+    "tender_ribs",
+    "soft cooked pork ribs"
+   ],
+   [
+    "fish_sauce",
+    "bottle of fish sauce"
+   ],
+   [
+    "pork_floss",
+    "small bowl of fluffy pork floss"
+   ],
+   [
+    "chopped_spring_onion",
+    "finely cut spring onion"
+   ],
+   [
+    "black_pepper",
+    "small dish of ground black pepper"
+   ],
+   [
+    "dough_sticks",
+    "pair of golden fried dough sticks"
+   ],
+   [
+    "sliced_dough_sticks",
+    "fried dough sticks cut into pieces"
+   ],
+   [
+    "chao_suon_bowl",
+    "bowl of cháo sườn with floss and dough sticks"
+   ]
+  ]
+ },
+ {
+  "id": "banh-da-cua",
+  "vi": "Bánh đa cua",
+  "en": "Hải Phòng crab noodle soup",
+  "region": "Hải Phòng",
+  "protein": "Seafood",
+  "prefix": "banhdacua",
+  "introVi": "Bánh đa cua là món đặc sản của Hải Phòng: sợi bánh đa đỏ nấu trong nước dùng cua đồng, ăn với rau muống, chả lá lốt và gạch cua xào thơm.",
+  "meaningVi": "Bánh đa cua là niềm tự hào của người Hải Phòng, thành phố cảng ở miền Bắc. Sợi bánh đa đỏ dai, có màu nâu đỏ rất riêng. Người Hải Phòng hay ăn bánh đa cua vào bữa sáng, và người đi xa thường nhớ món này đầu tiên khi nghĩ về quê.",
+  "intro": "Bánh đa cua is a speciality of Hải Phòng: red rice noodles in a freshwater-crab broth, eaten with water spinach, pork rolled in lá lốt leaves and fragrant fried crab roe.",
+  "meaning": "Bánh đa cua is the pride of Hải Phòng, a port city in the north. The red noodles are chewy, with a reddish-brown colour all their own. People in Hải Phòng often eat it for breakfast, and those who live far away usually miss it first when they think of home.",
+  "words": [
+   [
+    "bánh đa đỏ",
+    "red rice noodles"
+   ],
+   [
+    "cua đồng",
+    "freshwater paddy crab"
+   ],
+   [
+    "giã",
+    "to pound"
+   ],
+   [
+    "cà chua",
+    "tomato"
+   ],
+   [
+    "hành khô",
+    "shallot"
+   ],
+   [
+    "lá lốt",
+    "lá lốt leaf (wild betel leaf)"
+   ],
+   [
+    "rau muống",
+    "water spinach (morning glory)"
+   ],
+   [
+    "nước mắm",
+    "fish sauce"
+   ]
+  ],
+  "steps": [
+   [
+    "Giã nhỏ cua đồng, lọc lấy nước và bỏ bã.",
+    "Pound the freshwater crabs, strain out the liquid and discard the shells."
+   ],
+   [
+    "Đun nước cua nhỏ lửa, nêm chút nước mắm.",
+    "Heat the crab liquid gently and season with a little fish sauce."
+   ],
+   [
+    "Phi hành khô rồi xào cà chua với gạch cua.",
+    "Fry shallots, then stir-fry the tomatoes with the crab roe."
+   ],
+   [
+    "Luộc bánh đa đỏ cho mềm rồi xả nước lạnh.",
+    "Boil the red noodles until soft, then rinse in cold water."
+   ],
+   [
+    "Cuốn thịt băm trong lá lốt rồi rán chín.",
+    "Roll minced pork in lá lốt leaves and fry until cooked."
+   ],
+   [
+    "Xếp bánh đa, rau muống, chả vào bát rồi chan nước cua.",
+    "Put noodles, water spinach and pork rolls in a bowl, then ladle over crab broth."
+   ]
+  ],
+  "wordSlug": [
+   "banhdacua-banh-da-do",
+   "bunrieu-cua-dong",
+   "bunrieu-gia",
+   "chay-ca-chua",
+   "bolalot-hanh-kho",
+   "bolalot-la-lot",
+   "chay-rau-muong",
+   "bunmoc-nuoc-mam"
+  ],
+  "wordImg": [
+   "bundle of dried reddish-brown rice noodles",
+   "small brown freshwater paddy crabs",
+   "stone mortar and pestle with crushed crab",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "stepImg": [
+   "Hands pounding small crabs in a stone mortar and pouring through a strainer",
+   "Hand adding fish sauce to a pot of crab broth with curds rising",
+   "Hands stir-frying tomato and orange crab roe with shallots in a pan",
+   "Hands rinsing cooked reddish-brown noodles in a strainer under cold water",
+   "Hands rolling minced pork in green lá lốt leaves, some frying in a pan",
+   "Hands ladling crab broth over red noodles, water spinach and leaf-wrapped pork rolls"
+  ],
+  "sprites": [
+   [
+    "dried_red_noodles",
+    "bundle of dried reddish-brown rice noodles"
+   ],
+   [
+    "cooked_red_noodles",
+    "soft cooked red rice noodles"
+   ],
+   [
+    "paddy_crabs",
+    "pile of small brown freshwater crabs"
+   ],
+   [
+    "crab_roe",
+    "small bowl of orange crab roe"
+   ],
+   [
+    "pounded_crab",
+    "crushed crab in a stone mortar"
+   ],
+   [
+    "crab_liquid",
+    "bowl of strained cloudy crab liquid"
+   ],
+   [
+    "crab_curds",
+    "soft brown crab curds in broth"
+   ],
+   [
+    "sliced_shallots",
+    "thinly sliced shallots"
+   ],
+   [
+    "tomato_wedges",
+    "tomato wedges"
+   ],
+   [
+    "la_lot_leaves",
+    "fresh heart-shaped lá lốt leaves"
+   ],
+   [
+    "minced_pork",
+    "raw minced pork"
+   ],
+   [
+    "raw_la_lot_rolls",
+    "raw pork rolls wrapped in lá lốt leaves"
+   ],
+   [
+    "fried_la_lot_rolls",
+    "fried lá lốt pork rolls"
+   ],
+   [
+    "water_spinach",
+    "bunch of water spinach"
+   ],
+   [
+    "banh_da_cua_bowl",
+    "bowl of bánh đa cua with crab, greens and rolls"
+   ]
+  ]
+ }
+]
