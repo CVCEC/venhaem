@@ -1,2 +1,319 @@
-Ẩm thực Việt – Vào Bếp: 253 câu · cần tạo 0 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Không còn câu nào cần tạo.
+Ẩm thực Việt – Vào Bếp: 566 câu · cần tạo 313 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 14.8 giây; backend=onnx
+  pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
+1/313 Ngọc Huyền 2.79s -18dB | Cắt bắp bò thành miếng vuông, ướp với sả và gia vị.
+2/313 Ngọc Huyền 2.02s -18dB | Hấp đậu xanh chín rồi nghiền mịn với đường.
+3/313 Ngọc Huyền 1.99s -18dB | Xào tôm và thịt lợn xay với hành khô.
+4/313 Ngọc Huyền 1.99s -18dB | Pha mắm tôm với chanh, đường và ớt.
+5/313 Ngọc Huyền 1.98s -18dB | Chần sợi cao lầu và giá qua nước sôi.
+6/313 Ngọc Huyền 0.58s -19dB | mỡ lợn
+7/313 Ngọc Huyền 1.84s -18dB | Phết một lớp bột mỏng lên lá chuối.
+8/313 Ngọc Huyền 0.46s -18dB | chén
+9/313 Ngọc Huyền 1.17s -18dB | Cách làm Bánh da lợn.
+10/313 Ngọc Huyền 2.52s -18dB | Vớt bánh, để nguội rồi cắt thành từng khoanh tròn.
+11/313 Ngọc Huyền 2.39s -18dB | Pha mắm nêm với dứa băm, tỏi, ớt và đường.
+12/313 Ngọc Huyền 1.87s -18dB | Phi hành lá với dầu nóng làm mỡ hành.
+13/313 Ngọc Huyền 0.64s -19dB | lá dong
+14/313 Ngọc Huyền 1.82s -18dB | Bánh cuốn
+15/313 Ngọc Huyền 2.07s -18dB | Xào thịt lợn xay với hành khô cho thơm.
+16/313 Ngọc Huyền 1.99s -18dB | Bóc lá, chấm bánh với nước mắm ớt.
+17/313 Ngọc Huyền 2.06s -18dB | Trộn bột gạo với nước cốt dừa và bột nghệ.
+18/313 Ngọc Huyền 1.35s -18dB | Luộc trứng vịt rồi bóc vỏ.
+19/313 Ngọc Huyền 2.04s -18dB | Rim thịt đến khi chín mềm và thấm màu.
+20/313 Ngọc Huyền 0.99s -19dB | Chả cá Lã Vọng
+21/313 Ngọc Huyền 2.70s -18dB | Ướp thịt với tỏi, nước mắm, đường và ngũ vị hương.
+22/313 Ngọc Huyền 2.39s -18dB | Cuốn bánh với rau sống, chấm nước mắm chua ngọt.
+23/313 Ngọc Huyền 1.06s -19dB | Cách làm Chả giò.
+24/313 Ngọc Huyền 2.20s -18dB | Ăn thịt kho trứng với cơm trắng và dưa giá.
+25/313 Ngọc Huyền 2.29s -18dB | Xếp rau sống, dưa chuột và bún vào bát.
+26/313 Ngọc Huyền 0.77s -19dB | bánh đa đỏ
+27/313 Ngọc Huyền 2.23s -18dB | Rải nhân lên bột rồi gấp lá thành bánh dẹt.
+28/313 Ngọc Huyền 1.78s -18dB | Nướng bánh tráng rồi bóp thành miếng nhỏ.
+29/313 Ngọc Huyền 1.61s -18dB | Quét lòng đỏ trứng lên mặt bánh.
+30/313 Ngọc Huyền 2.62s -18dB | Luộc chín tôm và gan lợn, thái gan thành lát mỏng.
+31/313 Ngọc Huyền 2.54s -18dB | Đổ từng lớp bột mỏng vào khuôn, hấp chín từng lớp.
+32/313 Ngọc Huyền 2.05s -18dB | Để bánh nguội hẳn rồi cắt thành miếng vừa ăn.
+33/313 Ngọc Huyền 2.94s -18dB | Rắc hành lá, đậy nắp, rán đến khi bánh vàng giòn.
+34/313 Ngọc Huyền 2.32s -18dB | Ăn cá với bún, lạc rang và rau mùi.
+35/313 Ngọc Huyền 2.06s -18dB | Kho đến khi nước sánh lại và cá thấm màu.
+36/313 Ngọc Huyền 2.44s -18dB | Trộn bột mì với mỡ lợn và nước làm vỏ bánh.
+37/313 Ngọc Huyền 0.87s -18dB | Cách làm Bánh tét.
+38/313 Ngọc Huyền 1.71s -18dB | Nướng cá trên than đến khi vàng đều.
+39/313 Ngọc Huyền 1.01s -18dB | Cách làm Bánh chưng.
+40/313 Ngọc Huyền 1.62s -18dB | Cách làm Bánh ít lá gai.
+41/313 Ngọc Huyền 0.43s -18dB | hến
+42/313 Ngọc Huyền 1.96s -18dB | Đặt khuôn đất lên than hoa cho thật nóng.
+43/313 Ngọc Huyền 1.18s -19dB | Cách làm Bún chả cá.
+44/313 Ngọc Huyền 1.63s -18dB | Pha bột gạo với nước thành bột lỏng.
+45/313 Ngọc Huyền 1.65s -18dB | Rưới mỡ hành lên từng tấm bánh hỏi.
+46/313 Ngọc Huyền 0.77s -19dB | Chè ba màu
+47/313 Ngọc Huyền 1.20s -18dB | Cách làm Bánh đa cua.
+48/313 Ngọc Huyền 2.66s -18dB | Ăn bánh với rau sống, đu đủ xanh và nước chấm.
+49/313 Ngọc Huyền 0.49s -20dB | giã
+50/313 Ngọc Huyền 2.46s -18dB | Ướp thịt với nước mắm, đường, hành khô và tỏi.
+51/313 Ngọc Huyền 2.29s -18dB | Luộc hến rồi đãi lấy ruột, giữ lại nước.
+52/313 Ngọc Huyền 0.53s -19dB | khuôn đất
+53/313 Ngọc Huyền 0.71s -19dB | Cá kho tộ
+54/313 Ngọc Huyền 1.09s -19dB | Bánh ít lá gai
+55/313 Ngọc Huyền 1.68s -18dB | Hoà bột gạo với nước thành bột lỏng.
+56/313 Ngọc Huyền 1.20s -18dB | Cách làm Bún riêu cua.
+57/313 Ngọc Huyền 0.77s -18dB | khuôn bánh khọt
+58/313 Ngọc Huyền 2.74s -18dB | Cuốn bánh hỏi, thịt và rau sống, chấm nước mắm.
+59/313 Ngọc Huyền 0.97s -18dB | Cách làm Bánh căn.
+60/313 Ngọc Huyền 0.40s -16dB | ruốc
+61/313 Ngọc Huyền 1.63s -18dB | Bào nhỏ khoai môn và cà rốt.
+62/313 Ngọc Huyền 0.81s -18dB | Bún thịt nướng
+63/313 Ngọc Huyền 2.27s -19dB | Hấp bánh chín, ăn với nước mắm pha ngọt.
+64/313 Ngọc Huyền 0.61s -19dB | trứng muối
+65/313 Ngọc Huyền 1.53s -18dB | Thái thịt thành từng lát thật mỏng.
+66/313 Ngọc Huyền 1.57s -18dB | Bọc nhân đậu xanh trong miếng bột.
+67/313 Ngọc Huyền 0.61s -19dB | bột mì
+68/313 Ngọc Huyền 1.86s -18dB | Ninh xương cá với hành để lấy nước dùng.
+69/313 Ngọc Huyền 2.11s -18dB | Rán bánh trong dầu nóng đến khi vàng giòn.
+70/313 Ngọc Huyền 2.17s -18dB | Chan nước dùng lên bún, ăn với rau sống.
+71/313 Ngọc Huyền 1.33s -18dB | Cách làm Chả cá Lã Vọng.
+72/313 Ngọc Huyền 2.66s -18dB | Xếp gà, trứng, giò lên bún rồi chan nước dùng.
+73/313 Ngọc Huyền 1.44s -18dB | Cơm hến
+74/313 Ngọc Huyền 1.00s -19dB | Bánh tôm Hồ Tây
+75/313 Ngọc Huyền 1.93s -18dB | Ngâm gạo nếp và đậu xanh qua đêm.
+76/313 Ngọc Huyền 1.06s -18dB | Cách làm Bánh cuốn.
+77/313 Ngọc Huyền 2.52s -18dB | Quết thịt cá làm chả cá, chiên hoặc hấp chín.
+78/313 Ngọc Huyền 0.52s -19dB | gói
+79/313 Ngọc Huyền 3.04s -18dB | Chia bột làm hai phần, trộn với đậu xanh và nước lá dứa.
+80/313 Ngọc Huyền 0.91s -18dB | lòng đỏ trứng
+81/313 Ngọc Huyền 0.93s -18dB | Cách làm Bún thang.
+82/313 Ngọc Huyền 2.18s -18dB | Luộc thịt ba chỉ với chút muối đến khi chín.
+83/313 Ngọc Huyền 1.97s -18dB | Luộc gà với gừng rồi xé thịt thành sợi.
+84/313 Ngọc Huyền 0.62s -19dB | nước màu
+85/313 Ngọc Huyền 1.80s -18dB | Chấm cuốn vào mắm nêm rồi ăn ngay.
+86/313 Ngọc Huyền 0.78s -20dB | hấp
+87/313 Ngọc Huyền 2.49s -18dB | Rắc hành phi, ăn với giò lụa và nước chấm.
+88/313 Ngọc Huyền 1.90s -18dB | Cho bánh vào lò nướng đến khi vàng đều.
+89/313 Ngọc Huyền 1.40s -18dB | mắm tôm
+90/313 Ngọc Huyền 1.19s -19dB | Cách làm Chè ba màu.
+91/313 Ngọc Huyền 0.65s -19dB | dưa giá
+92/313 Ngọc Huyền 1.24s -18dB | Cách làm Bún thịt nướng.
+93/313 Ngọc Huyền 2.06s -18dB | Dùng dao thái mỏng nắm đậu xanh thành lát.
+94/313 Ngọc Huyền 2.36s -18dB | Hấp chín đậu xanh rồi xay mịn với nước cốt dừa.
+95/313 Ngọc Huyền 2.60s -18dB | Đồ chín đậu xanh, giã nhuyễn rồi nắm thành nắm.
+96/313 Ngọc Huyền 0.87s -19dB | Bún chả cá
+97/313 Ngọc Huyền 2.53s -18dB | Nấu nước chấm sánh từ tương, gan và lạc rang.
+98/313 Ngọc Huyền 1.93s -18dB | Ninh sườn với nước khoảng một giờ cho ngọt.
+99/313 Ngọc Huyền 0.62s -19dB | nước dừa
+100/313 Ngọc Huyền 0.66s -19dB | đậu xanh
+101/313 Ngọc Huyền 2.09s -18dB | Luộc bánh đa đỏ cho mềm rồi xả nước lạnh.
+102/313 Ngọc Huyền 2.97s -18dB | Thái mỏng thịt ba chỉ rồi ướp với sả, tỏi, nước mắm.
+103/313 Ngọc Huyền 1.30s -18dB | Cách làm Bánh canh cá lóc.
+104/313 Ngọc Huyền 2.13s -18dB | Rửa rau sống, thái dưa chuột thành que.
+105/313 Ngọc Huyền 2.25s -18dB | Đun nước cua nhỏ lửa để riêu cua nổi lên.
+106/313 Ngọc Huyền 3.05s -18dB | Múc ra bát, rắc hành lá, rau mùi, hạt tiêu và ớt.
+107/313 Ngọc Huyền 2.79s -18dB | Đổ nước dừa, thêm hoa hồi, quế rồi hầm lửa nhỏ.
+108/313 Ngọc Huyền 2.12s -18dB | Viên bột, ấn dẹt rồi đặt nhân vào giữa.
+109/313 Ngọc Huyền 2.45s -18dB | Ướp thịt cá với nghệ, hành khô và nước mắm.
+110/313 Ngọc Huyền 1.72s -18dB | Chan nước mắm pha ngọt rồi xúc ăn.
+111/313 Ngọc Huyền 0.84s -19dB | Bánh đa cua
+112/313 Ngọc Huyền 1.81s -18dB | Cắt thịt ba chỉ thành miếng vuông to.
+113/313 Ngọc Huyền 0.59s -20dB | khoai lang
+114/313 Ngọc Huyền 0.55s -19dB | trứng vịt
+115/313 Ngọc Huyền 1.73s -18dB | Rửa sạch lá dong rồi lau khô.
+116/313 Ngọc Huyền 2.83s -18dB | Ướp thịt ba chỉ với sả, tỏi, nước mắm và đường.
+117/313 Ngọc Huyền 2.30s -18dB | Gỡ bánh chín ra, rưới mỡ hành lên trên.
+118/313 Ngọc Huyền 2.18s -18dB | Làm sạch cá rồi cắt thành từng khúc vừa ăn.
+119/313 Ngọc Huyền 0.59s -19dB | bánh hỏi
+120/313 Ngọc Huyền 1.97s -18dB | Trụng bún qua nước sôi rồi cho vào bát.
+121/313 Ngọc Huyền 0.84s -19dB | Bún riêu cua
+122/313 Ngọc Huyền 0.45s -18dB | khuôn
+123/313 Ngọc Huyền 1.04s -18dB | cán
+124/313 Ngọc Huyền 2.44s -18dB | Rưới nước cốt dừa, thêm đá bào rồi ăn ngay.
+125/313 Ngọc Huyền 0.63s -19dB | đậu đỏ
+126/313 Ngọc Huyền 1.33s -18dB | Cách làm Hủ tiếu Nam Vang.
+127/313 Ngọc Huyền 2.28s -18dB | Nhào bột năng với nước sôi thành khối dẻo.
+128/313 Ngọc Huyền 2.55s -18dB | Ướp thịt ba chỉ với muối, tiêu và hành khô.
+129/313 Ngọc Huyền 1.32s -18dB | Cách làm Bánh tôm Hồ Tây.
+130/313 Ngọc Huyền 0.83s -18dB | ngũ vị hương
+131/313 Ngọc Huyền 1.87s -18dB | Thái chả cá rồi xếp lên bát bún.
+132/313 Ngọc Huyền 0.57s -19dB | giò lụa
+133/313 Ngọc Huyền 0.67s -20dB | đá bào
+134/313 Ngọc Huyền 2.93s -18dB | Cắt chả giò, ăn với bún, rau sống và nước mắm.
+135/313 Ngọc Huyền 1.83s -18dB | Gọt khoai lang rồi thái thành sợi nhỏ.
+136/313 Ngọc Huyền 0.38s -19dB | lạt
+137/313 Ngọc Huyền 0.81s -18dB | Thịt kho trứng
+138/313 Ngọc Huyền 2.12s -18dB | Ngâm miến và mộc nhĩ cho mềm rồi thái nhỏ.
+139/313 Ngọc Huyền 1.98s -18dB | Đổ bột vào từng chén nhỏ rồi hấp chín.
+140/313 Ngọc Huyền 2.42s -18dB | Nấu chín đậu xanh, trộn với dừa nạo và đường.
+141/313 Ngọc Huyền 1.70s -18dB | Xay nhuyễn gạo đã ngâm với chút nước.
+142/313 Ngọc Huyền 0.70s -19dB | hành phi
+143/313 Ngọc Huyền 1.61s -18dB | Rang lạc cho vàng rồi giã dập.
+144/313 Ngọc Huyền 1.95s -18dB | Xếp cá vào tộ đất rồi đun lửa nhỏ.
+145/313 Ngọc Huyền 2.00s -18dB | Cuốn thịt băm trong lá lốt rồi rán chín.
+146/313 Ngọc Huyền 0.33s -15dB | thạch
+147/313 Ngọc Huyền 2.22s -18dB | Bóc vỏ tôm, ướp với chút muối và tiêu.
+148/313 Ngọc Huyền 2.73s -18dB | Rắc hạt tiêu, hành lá, ớt rồi ăn với cơm nóng.
+149/313 Ngọc Huyền 0.71s -19dB | Xôi xéo
+150/313 Ngọc Huyền 2.28s -18dB | Giã nhỏ cua, lọc lấy nước và bỏ bã.
+151/313 Ngọc Huyền 0.54s -19dB | cơm nguội
+152/313 Ngọc Huyền 0.66s -19dB | Bò kho
+153/313 Ngọc Huyền 1.72s -18dB | Nêm nhân với nước mắm và hạt tiêu.
+154/313 Ngọc Huyền 0.71s -19dB | Bánh bột lọc
+155/313 Ngọc Huyền 2.66s -18dB | Bọc nhân đậu xanh và một lòng đỏ trứng muối vào vỏ.
+156/313 Ngọc Huyền 0.58s -19dB | hủ tiếu
+157/313 Ngọc Huyền 0.83s -19dB | Bánh da lợn
+158/313 Ngọc Huyền 0.36s -18dB | hẹ
+159/313 Ngọc Huyền 0.96s -19dB | Cách làm Bánh khọt.
+160/313 Ngọc Huyền 2.09s -18dB | Tráng trứng thật mỏng rồi thái thành sợi nhỏ.
+161/313 Ngọc Huyền 1.08s -18dB | Cách làm Bánh bột lọc.
+162/313 Ngọc Huyền 2.61s -18dB | Nấu bí đỏ, cà chua trong nước dùng đến khi mềm.
+163/313 Ngọc Huyền 2.24s -18dB | Nấu đậu xanh chín nhừ rồi xay với sầu riêng.
+164/313 Ngọc Huyền 1.39s -19dB | Bánh nậm
+165/313 Ngọc Huyền 2.31s -18dB | Múc bò kho ra bát, ăn với bánh mì nóng.
+166/313 Ngọc Huyền 1.89s -18dB | Xào ruột hến với hành và mắm ruốc.
+167/313 Ngọc Huyền 0.99s -19dB | Bánh canh cá lóc
+168/313 Ngọc Huyền 1.89s -18dB | Để thạch đông lại rồi cắt thành sợi nhỏ.
+169/313 Ngọc Huyền 1.58s -18dB | Quết thịt cho thật dẻo và dính.
+170/313 Ngọc Huyền 0.67s -19dB | mắm nêm
+171/313 Ngọc Huyền 0.88s -19dB | Cách làm Bánh nậm.
+172/313 Ngọc Huyền 0.60s -19dB | Bánh tét
+173/313 Ngọc Huyền 2.47s -18dB | Chan nước sốt thịt, rắc tóp mỡ rồi trộn đều.
+174/313 Ngọc Huyền 0.62s -19dB | dầu điều
+175/313 Ngọc Huyền 2.18s -18dB | Xay lá dứa với nước rồi lọc lấy nước xanh.
+176/313 Ngọc Huyền 1.34s -18dB | bột nếp
+177/313 Ngọc Huyền 1.66s -18dB | Cách làm Bánh tráng cuốn thịt heo.
+178/313 Ngọc Huyền 2.12s -18dB | Rắc tôm chấy và mỡ hành lên mặt bánh.
+179/313 Ngọc Huyền 0.61s -19dB | Nem lụi
+180/313 Ngọc Huyền 2.58s -18dB | Xếp lá, rải gạo, đậu, thịt rồi phủ thêm gạo.
+181/313 Ngọc Huyền 0.68s -19dB | Bánh bèo
+182/313 Ngọc Huyền 2.37s -18dB | Pha bột mì với nước, chút bột nghệ và muối.
+183/313 Ngọc Huyền 2.23s -18dB | Chan nước hến nóng, thêm ớt rồi ăn ngay.
+184/313 Ngọc Huyền 1.90s -18dB | Cho thịt bò vào đảo đến khi săn lại.
+185/313 Ngọc Huyền 0.43s -18dB | ninh
+186/313 Ngọc Huyền 1.00s -18dB | Cách làm Bánh pía.
+187/313 Ngọc Huyền 1.91s -18dB | Ướp thịt ba chỉ với muối và hạt tiêu.
+188/313 Ngọc Huyền 0.51s -18dB | tộ đất
+189/313 Ngọc Huyền 2.35s -18dB | Cho gạo vào chõ, đồ xôi đến khi dẻo.
+190/313 Ngọc Huyền 0.98s -18dB | Cách làm Bò kho.
+191/313 Ngọc Huyền 2.23s -18dB | Làm nóng khuôn bánh khọt rồi quét một lớp dầu.
+192/313 Ngọc Huyền 0.85s -18dB | bột rau câu
+193/313 Ngọc Huyền 1.72s -18dB | Rửa sạch rau thơm rồi thái nhỏ.
+194/313 Ngọc Huyền 2.40s -18dB | Khi thịt mềm thì cho cà rốt vào nấu chín.
+195/313 Ngọc Huyền 0.51s -19dB | nhào
+196/313 Ngọc Huyền 0.94s -18dB | Cách làm Bánh hỏi.
+197/313 Ngọc Huyền 1.98s -18dB | Nướng thịt trên than hoa đến khi vàng thơm.
+198/313 Ngọc Huyền 0.75s -18dB | lá chuối
+199/313 Ngọc Huyền 2.63s -18dB | Trộn bột năng, bột gạo, đường và nước cốt dừa.
+200/313 Ngọc Huyền 0.63s -19dB | sườn lợn
+201/313 Ngọc Huyền 1.97s -18dB | Thái bí đỏ và cà chua thành miếng vừa.
+202/313 Ngọc Huyền 2.83s -18dB | Ướp cá với nước màu, nước mắm, hành khô và tiêu.
+203/313 Ngọc Huyền 1.82s -18dB | Rửa sườn lợn rồi chần qua nước sôi.
+204/313 Ngọc Huyền 0.58s -20dB | bí đỏ
+205/313 Ngọc Huyền 1.96s -18dB | Cuốn thịt và rau trong bánh tráng thật chặt.
+206/313 Ngọc Huyền 2.03s -18dB | Trộn khoai lang sợi với bột cho thật đều.
+207/313 Ngọc Huyền 1.95s -18dB | Giã tôm rồi rang khô làm tôm chấy.
+208/313 Ngọc Huyền 2.79s -18dB | Thêm thịt nướng, lạc rang, mỡ hành rồi rưới nước mắm.
+209/313 Ngọc Huyền 1.43s -18dB | Bún thang
+210/313 Ngọc Huyền 2.74s -19dB | Trộn cơm nguội với hến, rau, lạc rang và tóp mỡ.
+211/313 Ngọc Huyền 1.81s -18dB | Trụng hủ tiếu và giá trong nước sôi.
+212/313 Ngọc Huyền 1.40s -18dB | Quấn thịt quanh từng que sả.
+213/313 Ngọc Huyền 2.09s -18dB | Ninh xương lợn với nước luộc gà làm nước dùng.
+214/313 Ngọc Huyền 0.64s -19dB | sầu riêng
+215/313 Ngọc Huyền 2.44s -18dB | Trộn thịt lợn xay với tỏi, nước mắm và đường.
+216/313 Ngọc Huyền 2.00s -18dB | Cán mỏng vỏ rồi cuộn gấp nhiều lần tạo lớp.
+217/313 Ngọc Huyền 1.00s -19dB | Cách làm Cao lầu.
+218/313 Ngọc Huyền 2.65s -18dB | Xào tôm và thịt ba chỉ với hành khô, nước mắm.
+219/313 Ngọc Huyền 2.02s -18dB | Xếp rau sống, mì và thịt vào bát.
+220/313 Ngọc Huyền 0.67s -19dB | Chả giò
+221/313 Ngọc Huyền 2.30s -18dB | Pha bột gạo với nước và chút muối thật loãng.
+222/313 Ngọc Huyền 1.69s -18dB | Nhào bột nếp với lá gai và đường.
+223/313 Ngọc Huyền 1.53s -18dB | Lọc cá thành những miếng vừa ăn.
+224/313 Ngọc Huyền 2.05s -18dB | Cuộn lá thành hình trụ rồi buộc chặt bằng lạt.
+225/313 Ngọc Huyền 0.67s -18dB | Bánh pía
+226/313 Ngọc Huyền 3.26s -18dB | Xếp tôm, thịt, gan, trứng cút và hẹ lên hủ tiếu.
+227/313 Ngọc Huyền 1.84s -18dB | Thêm trứng cút hoặc tôm rồi đậy nắp.
+228/313 Ngọc Huyền 2.44s -18dB | Đổ bột gạo vào nồi nước sườn, khuấy đều tay.
+229/313 Ngọc Huyền 1.94s -18dB | Gói bánh thật vuông rồi buộc chặt bằng lạt.
+230/313 Ngọc Huyền 1.40s -18dB | Đổ bột vào từng lỗ khuôn.
+231/313 Ngọc Huyền 1.28s -18dB | Cách làm Thịt kho trứng.
+232/313 Ngọc Huyền 2.38s -18dB | Cho cá vào chảo mỡ nóng cùng thì là và hành lá.
+233/313 Ngọc Huyền 2.35s -18dB | Rán chả giò trong dầu nóng đến khi vàng giòn.
+234/313 Ngọc Huyền 2.30s -18dB | Cuốn nem với bánh tráng, rau sống rồi chấm.
+235/313 Ngọc Huyền 2.24s -18dB | Cho cá xào vào nồi, nêm lại cho vừa.
+236/313 Ngọc Huyền 2.99s -18dB | Xếp bánh đa, rau muống, chả vào bát rồi chan nước cua.
+237/313 Ngọc Huyền 1.02s -18dB | Cách làm Xôi xéo.
+238/313 Ngọc Huyền 1.50s -18dB | Bánh chưng
+239/313 Ngọc Huyền 1.99s -18dB | Hấp lại bánh hỏi cho mềm và nóng.
+240/313 Ngọc Huyền 1.28s -18dB | Bánh tráng cuốn thịt heo
+241/313 Ngọc Huyền 0.63s -19dB | tóp mỡ
+242/313 Ngọc Huyền 2.46s -18dB | Chan nước dùng nóng, rắc tỏi phi rồi ăn ngay.
+243/313 Ngọc Huyền 0.62s -19dB | lá gai
+244/313 Ngọc Huyền 2.89s -18dB | Chan nước dùng, rắc hành lá, ăn với mắm ruốc, ớt.
+245/313 Ngọc Huyền 2.45s -18dB | Giã nhỏ cua đồng, lọc lấy nước và bỏ bã.
+246/313 Ngọc Huyền 3.01s -18dB | Xới xôi, phủ đậu, rưới mỡ hành, rắc hành phi.
+247/313 Ngọc Huyền 2.43s -18dB | Nấu sợi bánh canh trong nước luộc cá đến khi chín.
+248/313 Ngọc Huyền 2.20s -18dB | Đun nước cua nhỏ lửa, nêm chút nước mắm.
+249/313 Ngọc Huyền 0.68s -19dB | lò nướng
+250/313 Ngọc Huyền 2.06s -18dB | Nướng nem trên than hoa đến khi vàng thơm.
+251/313 Ngọc Huyền 0.71s -19dB | Cháo sườn
+252/313 Ngọc Huyền 0.66s -19dB | Bánh khọt
+253/313 Ngọc Huyền 2.06s -18dB | Đặt nhân lên bánh tráng rồi cuốn chặt tay.
+254/313 Ngọc Huyền 1.79s -18dB | Thái thịt xá xíu thành từng lát mỏng.
+255/313 Ngọc Huyền 0.71s -19dB | Bánh hỏi
+256/313 Ngọc Huyền 2.09s -18dB | Nấu nước lá dứa với bột rau câu làm thạch.
+257/313 Ngọc Huyền 0.50s -19dB | cá lóc
+258/313 Ngọc Huyền 0.62s -19dB | tôm chấy
+259/313 Ngọc Huyền 2.43s -18dB | Ướp cá với nghệ, riềng và nước mắm khoảng một giờ.
+260/313 Ngọc Huyền 2.14s -18dB | Phi hành khô rồi xào cà chua với gạch cua.
+261/313 Ngọc Huyền 2.47s -18dB | Trộn thịt lợn xay với rau củ, miến và trứng.
+262/313 Ngọc Huyền 2.83s -18dB | Trải lá chuối, rải gạo nếp, đặt đậu xanh và thịt.
+263/313 Ngọc Huyền 1.79s -18dB | Gói bánh trong lá chuối thành hình chóp.
+264/313 Ngọc Huyền 0.48s -19dB | tráng
+265/313 Ngọc Huyền 0.55s -19dB | cua đồng
+266/313 Ngọc Huyền 0.63s -20dB | chả cá
+267/313 Ngọc Huyền 1.83s -18dB | Xào thịt cá đến khi săn và vàng.
+268/313 Ngọc Huyền 2.47s -18dB | Luộc cá lóc, gỡ lấy thịt, giữ lại nước.
+269/313 Ngọc Huyền 1.20s -18dB | Cách làm Cá kho tộ.
+270/313 Ngọc Huyền 0.47s -18dB | riềng
+271/313 Ngọc Huyền 1.92s -18dB | Ninh đậu đỏ với đường đến khi đậu mềm.
+272/313 Ngọc Huyền 1.93s -18dB | Hấp bánh khoảng một giờ đến khi chín dẻo.
+273/313 Ngọc Huyền 0.93s -18dB | Cách làm Nem lụi.
+274/313 Ngọc Huyền 2.67s -18dB | Xếp bánh vào nồi to, luộc sáu đến tám tiếng.
+275/313 Ngọc Huyền 0.76s -19dB | xoài xanh
+276/313 Ngọc Huyền 2.47s -18dB | Khuấy bột gạo với nước trên bếp đến khi sánh.
+277/313 Ngọc Huyền 1.11s -18dB | Cách làm Cháo sườn.
+278/313 Ngọc Huyền 2.01s -18dB | Gói bánh trong lá chuối thành hình chữ nhật.
+279/313 Ngọc Huyền 0.57s -20dB | Cao lầu
+280/313 Ngọc Huyền 0.85s -19dB | sợi cao lầu
+281/313 Ngọc Huyền 2.34s -18dB | Phi sả, tỏi với dầu điều cho thơm và đỏ.
+282/313 Ngọc Huyền 2.25s -18dB | Cho cà chua và đậu phụ rán vào nồi nước cua.
+283/313 Ngọc Huyền 2.57s -18dB | Múc cháo ra bát, rắc ruốc, hành lá và hạt tiêu.
+284/313 Ngọc Huyền 0.91s -18dB | thịt xá xíu
+285/313 Ngọc Huyền 1.91s -18dB | Đậy vung khoảng nửa phút cho bánh chín.
+286/313 Ngọc Huyền 2.32s -18dB | Xếp đậu đỏ, đậu xanh và thạch thành ba lớp.
+287/313 Ngọc Huyền 2.42s -18dB | Bóc bánh ra, đặt nhân vào giữa rồi cuốn lại.
+288/313 Ngọc Huyền 0.62s -19dB | gan lợn
+289/313 Ngọc Huyền 1.83s -18dB | Bánh căn
+290/313 Ngọc Huyền 2.11s -18dB | Phi hành khô trong dầu đến khi vàng giòn.
+291/313 Ngọc Huyền 1.52s -18dB | bánh canh
+292/313 Ngọc Huyền 1.90s -18dB | Thái giò lụa và hành lá thành sợi nhỏ.
+293/313 Ngọc Huyền 2.23s -18dB | Đảo thịt cho săn rồi đổ nước dừa vào nồi.
+294/313 Ngọc Huyền 2.20s -18dB | Ăn bánh với nước mắm và xoài xanh thái sợi.
+295/313 Ngọc Huyền 2.44s -18dB | Đổ bột vào khuôn, đặt một con tôm lên trên.
+296/313 Ngọc Huyền 2.32s -18dB | Dàn khoai thành bánh tròn rồi đặt tôm lên trên.
+297/313 Ngọc Huyền 0.41s -18dB | quẩy
+298/313 Ngọc Huyền 2.20s -18dB | Xào thịt lợn xay với mộc nhĩ và hành khô.
+299/313 Ngọc Huyền 1.57s -18dB | Luộc lá gai rồi giã thật nhuyễn.
+300/313 Ngọc Huyền 1.75s -18dB | Luộc bánh trong nồi to khoảng mười tiếng.
+301/313 Ngọc Huyền 0.63s -19dB | khoai môn
+302/313 Ngọc Huyền 2.26s -18dB | Rửa sạch cua đồng rồi bóc mai lấy gạch cua.
+303/313 Ngọc Huyền 1.07s -19dB | Cách làm Bánh bèo.
+304/313 Ngọc Huyền 2.52s -18dB | Tráng một lớp bột mỏng lên vải căng trên nồi nước sôi.
+305/313 Ngọc Huyền 0.53s -19dB | thì là
+306/313 Ngọc Huyền 1.77s -18dB | Ngâm gạo nếp với nước nghệ qua đêm.
+307/313 Ngọc Huyền 0.98s -19dB | Hủ tiếu Nam Vang
+308/313 Ngọc Huyền 1.88s -18dB | Thắng đường với chút nước để làm nước màu.
+309/313 Ngọc Huyền 1.04s -18dB | Cách làm Cơm hến.
+310/313 Ngọc Huyền 2.45s -18dB | Cho trứng vào, kho lửa nhỏ đến khi thịt mềm.
+311/313 Ngọc Huyền 2.44s -18dB | Nấu cháo nhỏ lửa, nêm muối và nước mắm.
+312/313 Ngọc Huyền 1.56s -18dB | Hấp bánh đến khi vỏ trong veo.
+313/313 Ngọc Huyền 2.14s -18dB | Ninh xương lợn với củ cải trắng lấy nước dùng.
+Lần này: Hải Đăng 0, Ngọc Huyền 313.
