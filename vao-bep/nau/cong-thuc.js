@@ -6,6 +6,30 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'che-bap': {
+    an: false,
+    thanhPham: 'che-bap/che_bap_bowl',
+    ke: [],
+    chang: [
+      { buoc: 0, vi: 'Tách hạt', en: 'Kernels', loai: 'bien', cu: 'knife', lan: 3, nut: ['Tách', 'Cut'], mau: '#F6C445',
+        ds: [{ tu: 'che-bap/corn', den: 'che-bap/corn_kernels', vi: 'bắp', en: 'corn' }], xong: ['Hạt bắp đã tách khỏi lõi.', 'The kernels are off the cob.'] },
+      { buoc: 1, vi: 'Đun lõi', en: 'Stock', loai: 'tha', dich: 'pot', dichCo: [470, 350], sau: 'che-bap/pot_water', sauCo: 300, sauY: 10,
+        ke: [['che-bap/corn_core', 'lõi bắp', 'corn cob', 1], ['che-bap/pandan', 'lá dứa', 'pandan leaf', 1], ['che-bap/coconut_milk', 'nước cốt dừa', 'coconut milk', 0]],
+        sai: ['Nước cốt dừa đun riêng sau.', 'The coconut milk is warmed separately.'], xong: ['Nước bắp thơm lá dứa.', 'The stock smells of pandan.'] },
+      { buoc: 2, vi: 'Nấu bắp', en: 'Cook', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60,
+        song: 'che-bap/corn_kernels', chin: 'che-bap/corn_kernels', ten: ['hạt bắp', 'corn kernels'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Chờ bắp mềm…', 'Wait until soft…'], ok: ['Bắp mềm rồi!', 'Soft now!'], xong: ['Hạt bắp đã mềm.', 'The kernels are soft.'] },
+      { buoc: 3, vi: 'Khuấy', en: 'Thicken', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true, sau: 'che-bap/corn_pudding', sauCo: 300, sauY: 10,
+        ke: [['che-bap/sugar', 'đường', 'sugar', 1], ['che-bap/tapioca_starch', 'bột năng', 'tapioca starch', 1], ['che-bap/salt', 'muối', 'salt', 0]],
+        sai: ['Muối cho vào nước cốt dừa.', 'The salt goes into the coconut milk.'], xong: ['Chè sánh rồi.', 'The chè is thick.'] },
+      { buoc: 4, vi: 'Nước cốt', en: 'Coconut', loai: 'tha', dich: 'pot', dichCo: [400, 300], khuay: true, sau: 'che-bap/coconut_cream', sauCo: 240, sauY: 10,
+        ke: [['che-bap/coconut_milk', 'nước cốt dừa', 'coconut milk', 1], ['che-bap/salt', 'muối', 'salt', 1], ['che-bap/sugar', 'đường', 'sugar', 0]],
+        sai: ['Đường đã cho vào chè rồi.', 'The sugar is already in the chè.'], xong: ['Nước cốt dừa béo thơm.', 'The coconut cream is ready.'] },
+      { buoc: 5, vi: 'Múc chè', en: 'Serve', loai: 'tha', dich: 'bowl', sau: 'che-bap/che_bap_bowl', sauCo: 300, sauY: 20,
+        ke: [['che-bap/corn_pudding', 'chè bắp', 'corn chè', 1], ['che-bap/coconut_cream', 'nước cốt dừa', 'coconut cream', 1], ['che-bap/pandan', 'lá dứa', 'pandan leaf', 0]],
+        sai: ['Lá dứa chỉ để nấu nước.', 'The pandan was only for the stock.'], xong: ['Mời các bạn ăn chè bắp!', 'Enjoy your chè bắp!'] }
+    ]
+  },
   'xoi-gac': {
     an: false,
     thanhPham: 'xoi-gac/xoi_gac_plate',
