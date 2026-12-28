@@ -6,6 +6,136 @@
      nau  – thả vào nồi/chảo/vỉ (bep), chờ thanh canh giờ tới vùng vàng rồi chạm; lat: true thì lật một lần.
    Tranh riêng của món ở assets/<mã món>/ (ghi trong manifest.json, tên "<mã món>/<tên>"). an: true = chưa đủ tranh, chưa hiện thẻ trò chơi. */
 window.VAOBEP_CONG_THUC = {
+  'bun-moc': {
+    an: false, thanhPham: 'bun-moc/bun_moc_bowl', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Ninh xương', en: 'Simmer', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 220, dy: 60,
+        song: 'bun-moc/pork_bones', chin: 'bun-moc/pork_bones', ten: ['xương lợn', 'pork bones'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Chờ nước dùng trong…', 'Wait for a clear broth…'], ok: ['Nước trong rồi!', 'The broth is clear!'], xong: ['Nồi nước dùng thơm ngọt.', 'The broth is ready.'] },
+      { buoc: 1, vi: 'Trộn', en: 'Mix', loai: 'tha', dich: 'bowl', khuay: true,
+        ke: [['bun-moc/pork_paste', 'giò sống', 'raw pork paste', 1], ['bun-moc/woodear', 'mộc nhĩ', 'wood-ear mushroom', 1], ['bun-moc/shiitake', 'nấm hương', 'shiitake', 1], ['bun-moc/bun', 'bún', 'rice vermicelli', 0]],
+        sai: ['Bún để cho vào bát sau cùng.', 'The noodles go in the bowl at the end.'], xong: ['Nhân mọc đã trộn đều.', 'The mixture is ready.'] },
+      { buoc: 2, vi: 'Viên mọc', en: 'Roll', loai: 'bien', lan: 3, nut: ['Viên', 'Roll'], mau: '#F2B8B5',
+        ds: [{ tu: 'bun-moc/pork_paste', den: 'bun-moc/pork_balls_raw', vi: 'giò sống', en: 'pork paste' }], xong: ['Đã viên thành mọc nhỏ.', 'Small balls are rolled.'] },
+      { buoc: 3, vi: 'Thả mọc', en: 'Cook', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 200, dy: 60,
+        song: 'bun-moc/pork_balls_raw', chin: 'bun-moc/pork_balls_cooked', ten: ['mọc', 'pork balls'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ mọc nổi lên…', 'Wait until they float…'], ok: ['Mọc chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Mọc chín, nổi lên rồi.', 'The balls are cooked.'] },
+      { buoc: 4, vi: 'Nêm', en: 'Season', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true,
+        ke: [['bun-moc/fish_sauce', 'nước mắm', 'fish sauce', 1], ['bun-moc/pepper', 'hạt tiêu', 'pepper', 1], ['bun-moc/spring_onion', 'hành lá', 'spring onion', 0]],
+        sai: ['Hành lá rắc vào bát sau cùng.', 'The spring onion goes on at the end.'], xong: ['Nước dùng vừa ăn.', 'The broth is well seasoned.'] },
+      { buoc: 5, vi: 'Chan', en: 'Serve', loai: 'tha', dich: 'bowl_pho', dichCo: [460, 315], sau: 'bun-moc/bun_moc_bowl', sauCo: 320, sauY: 40,
+        ke: [['bun-moc/bun', 'bún', 'rice vermicelli', 1], ['bun-moc/pork_balls_cooked', 'mọc', 'pork balls', 1], ['bun-moc/spring_onion_chopped', 'hành lá', 'spring onion', 1], ['bun-moc/pork_bones', 'xương lợn', 'pork bones', 0]],
+        sai: ['Xương chỉ để ninh nước dùng.', 'The bones were only for the broth.'], xong: ['Mời các bạn ăn bún mọc!', 'Enjoy your bún mọc!'] }
+    ]
+  },
+  'com-ga': {
+    an: false, thanhPham: 'com-ga/com_ga_plate', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Luộc gà', en: 'Poach', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 230, dy: 60,
+        song: 'com-ga/chicken_raw', chin: 'com-ga/chicken_boiled', ten: ['gà', 'chicken'], nut: ['Vớt ra', 'Take out'],
+        cho: ['⏳ Chờ gà chín…', 'Wait until cooked…'], ok: ['Gà chín rồi, VỚT RA!', 'Cooked! TAKE OUT!'], xong: ['Gà chín, giữ lại nước luộc.', 'Cooked; the broth is kept.'] },
+      { buoc: 1, vi: 'Xào gạo', en: 'Fry rice', loai: 'tha', dich: 'pan_empty', dichCo: [560, 380], dichY: 400, khuay: true,
+        ke: [['com-ga/rice_raw', 'gạo', 'uncooked rice', 1], ['com-ga/chicken_fat', 'mỡ gà', 'chicken fat', 1], ['com-ga/turmeric', 'nghệ', 'turmeric', 1], ['com-ga/papaya', 'đu đủ xanh', 'green papaya', 0]],
+        sai: ['Đu đủ để làm dưa chua.', 'The papaya is for the pickle.'], xong: ['Gạo vàng óng, thơm mỡ gà.', 'The rice is golden.'] },
+      { buoc: 2, vi: 'Nấu cơm', en: 'Cook rice', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 220, dy: 60,
+        song: 'com-ga/rice_raw', chin: 'com-ga/rice_yellow', ten: ['cơm', 'rice'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Chờ cơm chín…', 'Wait until cooked…'], ok: ['Cơm chín rồi!', 'The rice is cooked!'], xong: ['Cơm vàng thơm nước gà.', 'Golden rice cooked in broth.'] },
+      { buoc: 3, vi: 'Xé gà', en: 'Shred', loai: 'bien', lan: 4, nut: ['Xé', 'Shred'], mau: '#F3D9A4',
+        ds: [{ tu: 'com-ga/chicken_boiled', den: 'com-ga/chicken_shredded', vi: 'gà luộc', en: 'boiled chicken' }, { tu: 'com-ga/chicken_shredded', den: 'com-ga/chicken_shredded', vi: 'hành tây, rau răm', en: 'onion, rau răm' }],
+        xong: ['Gà đã bóp với hành tây và rau răm.', 'Tossed with onion and rau răm.'] },
+      { buoc: 4, vi: 'Bào đu đủ', en: 'Pickle', loai: 'bien', cu: 'knife', lan: 3, nut: ['Bào', 'Shred'], mau: '#9BCB6B',
+        ds: [{ tu: 'com-ga/papaya', den: 'com-ga/papaya_shredded', vi: 'đu đủ xanh', en: 'green papaya' }], xong: ['Dưa đu đủ giòn chua.', 'The papaya pickle is ready.'] },
+      { buoc: 5, vi: 'Bày đĩa', en: 'Plate', loai: 'tha', dich: 'plate_done', dichCo: [440, 300], dichY: 420, sau: 'com-ga/com_ga_plate', sauCo: 360, sauY: 20,
+        ke: [['com-ga/rice_yellow', 'cơm', 'rice', 1], ['com-ga/chicken_shredded', 'gà', 'chicken', 1], ['com-ga/papaya_shredded', 'dưa đu đủ', 'papaya pickle', 1], ['com-ga/chili_sauce', 'tương ớt', 'chili sauce', 1], ['com-ga/salt', 'muối', 'salt', 0]],
+        sai: ['Muối đã cho khi luộc gà rồi.', 'The salt went in with the chicken.'], xong: ['Mời các bạn ăn cơm gà!', 'Enjoy your chicken rice!'] }
+    ]
+  },
+  'pho-cuon': {
+    an: false, thanhPham: 'pho-cuon/pho_cuon_plate', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Thái, ướp', en: 'Slice', loai: 'bien', cu: 'knife', lan: 3, nut: ['Thái', 'Slice'], mau: '#C9545A',
+        ds: [{ tu: 'pho-cuon/beef_raw', den: 'pho-cuon/beef_sliced', vi: 'thịt bò', en: 'beef' }, { tu: 'pho-cuon/garlic', den: 'pho-cuon/beef_sliced', vi: 'tỏi, nước mắm', en: 'garlic, fish sauce' }],
+        xong: ['Thịt bò đã thái mỏng và ướp.', 'The beef is sliced and marinated.'] },
+      { buoc: 1, vi: 'Xào bò', en: 'Stir-fry', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', bepCo: [560, 380], so: 2, co: 120, dy: 20,
+        song: 'pho-cuon/beef_sliced', chin: 'pho-cuon/beef_stirfried', ten: ['thịt bò', 'beef'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ bò chín tới…', 'Wait until just cooked…'], ok: ['Chín tới rồi, LẤY RA!', 'Done! TAKE OUT!'], xong: ['Bò xào mềm, thơm.', 'Tender and fragrant.'] },
+      { buoc: 2, vi: 'Đặt nhân', en: 'Fill', loai: 'tha', dich: 'pho-cuon/pho_sheet', dichCo: [440, 320], dichY: 420,
+        ke: [['pho-cuon/lettuce', 'xà lách', 'lettuce', 1], ['pho-cuon/herbs', 'rau thơm', 'herbs', 1], ['pho-cuon/beef_stirfried', 'thịt bò', 'beef', 1], ['pho-cuon/lime', 'chanh', 'lime', 0]],
+        sai: ['Chanh để pha nước chấm.', 'The lime is for the dipping sauce.'], xong: ['Rau và bò đã lên bánh.', 'Herbs and beef are on the sheet.'] },
+      { buoc: 3, vi: 'Cuốn', en: 'Roll', loai: 'bien', lan: 4, nut: ['Cuốn', 'Roll'], mau: '#F4F1EA',
+        ds: [{ tu: 'pho-cuon/pho_sheet', den: 'pho-cuon/pho_cuon_roll', vi: 'phở cuốn', en: 'phở roll' }], xong: ['Cuốn chặt, nhân không rơi.', 'Rolled tight.'] },
+      { buoc: 4, vi: 'Nước chấm', en: 'Sauce', loai: 'tha', dich: 'bowl', khuay: true, sau: 'pho-cuon/pho_cuon_plate', sauCo: 360, sauY: 20,
+        ke: [['pho-cuon/lime', 'chanh', 'lime', 1], ['pho-cuon/sugar', 'đường', 'sugar', 1], ['pho-cuon/fish_sauce', 'nước mắm', 'fish sauce', 1], ['pho-cuon/coriander', 'rau mùi', 'coriander', 0]],
+        sai: ['Rau mùi để cuốn, không pha.', 'Coriander goes in the roll.'], xong: ['Mời các bạn ăn phở cuốn!', 'Enjoy your phở rolls!'] }
+    ]
+  },
+  'bo-la-lot': {
+    an: false, thanhPham: 'bo-la-lot/bo_la_lot_plate', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Rửa lá', en: 'Wash', loai: 'tha', dich: 'water_bowl', sau: 'bo-la-lot/la_lot_wet', sauCo: 240,
+        ke: [['bo-la-lot/la_lot', 'lá lốt', 'betel leaves', 1], ['bo-la-lot/beef_mince', 'thịt bò', 'minced beef', 0]],
+        sai: ['Chỉ rửa lá thôi nhé.', 'Only the leaves are washed.'], xong: ['Lá lốt sạch, để ráo.', 'The leaves are clean.'] },
+      { buoc: 1, vi: 'Ướp', en: 'Marinate', loai: 'tha', dich: 'bowl', khuay: true, sau: 'bo-la-lot/beef_marinated', sauCo: 240,
+        ke: [['bo-la-lot/beef_mince', 'thịt bò xay', 'minced beef', 1], ['bo-la-lot/lemongrass', 'sả', 'lemongrass', 1], ['bo-la-lot/garlic', 'tỏi', 'garlic', 1], ['bo-la-lot/shallot', 'hành khô', 'shallot', 1], ['bo-la-lot/peanuts', 'lạc rang', 'peanuts', 0]],
+        sai: ['Lạc rang rắc lên sau cùng.', 'The peanuts go on at the end.'], xong: ['Thịt đã ngấm sả, tỏi.', 'The beef is marinated.'] },
+      { buoc: 2, vi: 'Đặt thịt', en: 'Fill', loai: 'tha', dich: 'bo-la-lot/la_lot', dichCo: [360, 300], dichY: 420,
+        ke: [['bo-la-lot/beef_marinated', 'thịt ướp', 'marinated beef', 1], ['bo-la-lot/bun', 'bún', 'vermicelli', 0]],
+        sai: ['Bún ăn kèm sau.', 'The noodles are served on the side.'], xong: ['Thịt đã lên mặt sau lá.', 'Beef is on the leaf.'] },
+      { buoc: 3, vi: 'Cuốn', en: 'Roll', loai: 'bien', lan: 3, nut: ['Cuốn', 'Roll'], mau: '#4F8A3C',
+        ds: [{ tu: 'bo-la-lot/la_lot', den: 'bo-la-lot/roll_raw', vi: 'lá lốt', en: 'betel leaf' }], xong: ['Cuộn nhỏ, chặt tay.', 'Small tight rolls.'] },
+      { buoc: 4, vi: 'Áp chảo', en: 'Pan-fry', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', bepCo: [560, 380], so: 2, co: 140, dy: 20, lat: true,
+        song: 'bo-la-lot/roll_raw', chin: 'bo-la-lot/roll_cooked', ten: ['bò lá lốt', 'betel rolls'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ lá bóng thơm…', 'Wait until glossy…'], ok: ['Thơm rồi, LẤY RA!', 'Fragrant! TAKE OUT!'], xong: ['Lá bóng, dậy mùi thơm.', 'Glossy and fragrant.'] },
+      { buoc: 5, vi: 'Bày', en: 'Serve', loai: 'tha', dich: 'plate_done', dichCo: [440, 300], dichY: 420, sau: 'bo-la-lot/bo_la_lot_plate', sauCo: 360, sauY: 20,
+        ke: [['bo-la-lot/roll_cooked', 'bò lá lốt', 'betel rolls', 1], ['bo-la-lot/peanuts', 'lạc rang', 'peanuts', 1], ['bo-la-lot/bun', 'bún', 'vermicelli', 1], ['bo-la-lot/herbs', 'rau sống', 'herbs', 1], ['bo-la-lot/lemongrass', 'sả', 'lemongrass', 0]],
+        sai: ['Sả đã ướp vào thịt rồi.', 'The lemongrass is in the beef.'], xong: ['Mời các bạn ăn bò lá lốt!', 'Enjoy your bò lá lốt!'] }
+    ]
+  },
+  'com-chay': {
+    an: false, thanhPham: 'com-chay/com_chay_tray', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Nấu cơm', en: 'Rice', loai: 'nau', bep: 'pot', bepCo: [470, 350], so: 1, co: 220, dy: 60,
+        song: 'com-chay/rice_raw', chin: 'com-chay/rice_cooked', ten: ['cơm', 'rice'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Chờ cơm chín…', 'Wait until cooked…'], ok: ['Cơm chín rồi!', 'The rice is cooked!'], xong: ['Cơm trắng dẻo thơm.', 'Fluffy white rice.'] },
+      { buoc: 1, vi: 'Rán đậu', en: 'Fry tofu', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', bepCo: [560, 380], so: 2, co: 120, dy: 20, lat: true,
+        song: 'com-chay/tofu', chin: 'com-chay/tofu_fried', ten: ['đậu phụ', 'tofu'], nut: ['Lấy ra', 'Take out'],
+        cho: ['⏳ Chờ đậu vàng…', 'Wait until golden…'], ok: ['Vàng rồi, LẤY RA!', 'Golden! TAKE OUT!'], xong: ['Đậu vàng đều các mặt.', 'Golden on every side.'] },
+      { buoc: 2, vi: 'Sốt cà', en: 'Tomato', loai: 'tha', dich: 'pan_frying', dichCo: [560, 380], dichY: 400, khuay: true, sau: 'com-chay/tofu_tomato', sauCo: 300, sauY: 20,
+        ke: [['com-chay/tomato_sliced', 'cà chua', 'tomato', 1], ['com-chay/soy_sauce', 'xì dầu', 'soy sauce', 1], ['com-chay/tofu_fried', 'đậu phụ', 'tofu', 1], ['com-chay/mushrooms', 'nấm', 'mushroom', 0]],
+        sai: ['Nấm để nấu canh.', 'The mushrooms are for the soup.'], xong: ['Đậu sốt cà chua thơm ngon.', 'Tofu in tomato sauce.'] },
+      { buoc: 3, vi: 'Xào rau', en: 'Greens', loai: 'tha', dich: 'pan_frying', dichCo: [560, 380], dichY: 400, khuay: true, sau: 'com-chay/morning_glory_fried', sauCo: 300, sauY: 20,
+        ke: [['com-chay/morning_glory', 'rau muống', 'morning glory', 1], ['com-chay/garlic', 'tỏi', 'garlic', 1], ['com-chay/tomato', 'cà chua', 'tomato', 0]],
+        sai: ['Cà chua đã xào với đậu rồi.', 'The tomato went with the tofu.'], xong: ['Rau muống xanh giòn.', 'Crisp green morning glory.'] },
+      { buoc: 4, vi: 'Nấu canh', en: 'Soup', loai: 'tha', dich: 'pot', dichCo: [470, 350], khuay: true, sau: 'com-chay/veg_soup', sauCo: 280, sauY: 20,
+        ke: [['com-chay/mushrooms', 'nấm', 'mushroom', 1], ['com-chay/soy_sauce', 'xì dầu', 'soy sauce', 1], ['com-chay/chopsticks', 'đũa', 'chopsticks', 0]],
+        sai: ['Đũa để dọn mâm.', 'The chopsticks are for the table.'], xong: ['Canh nấm thanh ngọt.', 'A light mushroom soup.'] },
+      { buoc: 5, vi: 'Dọn mâm', en: 'Serve', loai: 'tha', dich: 'tray', dichCo: [520, 300], dichY: 420, sau: 'com-chay/com_chay_tray', sauCo: 380, sauY: 10,
+        ke: [['com-chay/rice_cooked', 'cơm', 'rice', 1], ['com-chay/tofu_tomato', 'đậu sốt cà', 'tofu in tomato', 1], ['com-chay/morning_glory_fried', 'rau muống xào', 'morning glory', 1], ['com-chay/veg_soup', 'canh', 'soup', 1], ['com-chay/chopsticks', 'đũa', 'chopsticks', 1], ['com-chay/tofu', 'đậu sống', 'raw tofu', 0]],
+        sai: ['Đậu phải rán chín trước.', 'The tofu must be fried first.'], xong: ['Mời cả nhà ăn cơm!', 'Please, everyone, let’s eat!'] }
+    ]
+  },
+  'banh-xeo-chay': {
+    an: false, thanhPham: 'banh-xeo-chay/banh_xeo_plate', ke: [],
+    chang: [
+      { buoc: 0, vi: 'Pha bột', en: 'Batter', loai: 'tha', dich: 'bowl', khuay: true, sau: 'banh-xeo-chay/batter', sauCo: 240,
+        ke: [['banh-xeo-chay/rice_flour', 'bột gạo', 'rice flour', 1], ['banh-xeo-chay/turmeric_powder', 'bột nghệ', 'turmeric powder', 1], ['banh-xeo-chay/coconut_milk', 'nước cốt dừa', 'coconut milk', 1], ['banh-xeo-chay/bean_sprouts', 'giá', 'bean sprouts', 0]],
+        sai: ['Giá cho vào khi gập bánh.', 'Bean sprouts go in when folding.'], xong: ['Bột vàng mịn.', 'A smooth yellow batter.'] },
+      { buoc: 1, vi: 'Xào nhân', en: 'Filling', loai: 'tha', dich: 'pan_frying', dichCo: [560, 380], dichY: 400, khuay: true, sau: 'banh-xeo-chay/tofu_mushroom_fried', sauCo: 300, sauY: 20,
+        ke: [['banh-xeo-chay/mushrooms', 'nấm', 'mushroom', 1], ['banh-xeo-chay/tofu', 'đậu phụ', 'tofu', 1], ['banh-xeo-chay/lettuce', 'rau sống', 'lettuce', 0]],
+        sai: ['Rau sống để cuốn bánh.', 'The lettuce is for wrapping.'], xong: ['Nhân nấm đậu thơm.', 'The filling is fragrant.'] },
+      { buoc: 2, vi: 'Đun chảo', en: 'Heat', loai: 'bien', nen: 'grill', nenCo: [440, 385], lan: 3, nut: ['Đun', 'Heat'], mau: '#F6B21A',
+        ds: [{ tu: 'pan_empty', den: 'pan_frying', vi: 'chảo', en: 'frying pan' }], xong: ['Chảo đã nóng dầu.', 'The pan is hot.'] },
+      { buoc: 3, vi: 'Đổ bột', en: 'Pour', loai: 'nau', bep: 'pan_empty', bepDang: 'pan_frying', bepCo: [560, 380], so: 1, co: 300, dy: 20,
+        song: 'banh-xeo-chay/ladle_batter', chin: 'banh-xeo-chay/pancake_flat', ten: ['bột', 'batter'], nut: ['Được rồi', 'Done'],
+        cho: ['⏳ Xèo xèo… chờ bánh giòn', 'Sizzle… wait until crisp'], ok: ['Giòn rồi!', 'Crispy!'], xong: ['Bánh kêu xèo xèo, vàng giòn.', 'It sizzles and turns crisp.'] },
+      { buoc: 4, vi: 'Gập bánh', en: 'Fold', loai: 'tha', dich: 'banh-xeo-chay/pancake_flat', dichCo: [420, 300], dichY: 420, sau: 'banh-xeo-chay/pancake_folded', sauCo: 340, sauY: 20,
+        ke: [['banh-xeo-chay/tofu_mushroom_fried', 'nhân', 'filling', 1], ['banh-xeo-chay/bean_sprouts', 'giá', 'bean sprouts', 1], ['banh-xeo-chay/rice_flour', 'bột gạo', 'rice flour', 0]],
+        sai: ['Bột gạo đã pha rồi.', 'The flour is already in the batter.'], xong: ['Bánh đã gập đôi.', 'Folded in half.'] },
+      { buoc: 5, vi: 'Cuốn, chấm', en: 'Wrap', loai: 'tha', dich: 'plate_done', dichCo: [440, 300], dichY: 420, sau: 'banh-xeo-chay/banh_xeo_plate', sauCo: 360, sauY: 20,
+        ke: [['banh-xeo-chay/pancake_folded', 'bánh xèo', 'bánh xèo', 1], ['banh-xeo-chay/lettuce', 'rau sống', 'lettuce', 1], ['banh-xeo-chay/dipping_sauce', 'nước chấm chay', 'vegetarian sauce', 1], ['banh-xeo-chay/turmeric_powder', 'bột nghệ', 'turmeric', 0]],
+        sai: ['Bột nghệ đã pha vào bột rồi.', 'The turmeric is in the batter.'], xong: ['Mời các bạn ăn bánh xèo chay!', 'Enjoy your bánh xèo!'] }
+    ]
+  },
   'che-bap': {
     an: false,
     thanhPham: 'che-bap/che_bap_bowl',
